@@ -156,7 +156,7 @@ export function ProjectCard({
         <div className="flex items-center gap-2 pt-1 border-t border-slate-100">
           <button
             onClick={() => onOpenDetails(project)}
-            className="flex-1 py-2.5 px-3 bg-slate-900 hover:bg-blue-600 active:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-xs"
+            className="flex-1 py-2.5 px-3 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-xs"
           >
             <Play className="h-3 w-3 fill-current" />
             <span>Launch Interactive Demo</span>

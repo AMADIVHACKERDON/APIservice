@@ -49,7 +49,7 @@ export function TestimonialCarousel() {
           {/* Author Details */}
           <div className="flex items-center justify-between pt-6 border-t border-slate-100">
             <div className="flex items-center gap-3.5">
-              <div className="w-12 h-12 rounded-full bg-slate-900 text-white flex items-center justify-center font-bold text-sm shadow-xs font-mono">
+              <div className="w-12 h-12 rounded-full bg-blue-600 text-white flex items-center justify-center font-bold text-sm shadow-xs font-mono">
                 {item.avatarText}
               </div>
               <div>

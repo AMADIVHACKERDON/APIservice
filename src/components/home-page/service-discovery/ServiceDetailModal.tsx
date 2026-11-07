@@ -29,23 +29,23 @@ export function ServiceDetailModal({
       {/* Modal Dialog */}
       <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 max-h-[90vh] flex flex-col">
         {/* Header */}
-        <div className="p-6 bg-slate-900 text-white flex items-start justify-between">
+        <div className="p-6 bg-slate-50 border-b border-slate-200 text-slate-900 flex items-start justify-between">
           <div className="flex items-center gap-4">
             <div className="h-12 w-12 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-sm">
               <IconHelper name={service.iconName} className="h-6 w-6" />
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-blue-400">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
                 {service.category} Discipline
               </span>
-              <h3 className="text-xl font-bold tracking-tight text-white">
+              <h3 className="text-xl font-bold tracking-tight text-slate-900">
                 {service.title}
               </h3>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-slate-400 hover:text-white hover:bg-slate-800 rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
             aria-label="Close dialog"
           >
             <X className="h-5 w-5" />

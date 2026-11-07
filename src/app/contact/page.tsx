@@ -133,20 +133,20 @@ export default function ContactPage() {
           {/* Right Direct Links & Labs Info (5 cols) */}
           <div className="lg:col-span-5 space-y-6">
             {/* Quick Brief Wizard Card */}
-            <div className="p-6 bg-gradient-to-tr from-slate-900 to-blue-950 text-white rounded-2xl border border-slate-800 space-y-4 shadow-lg">
+            <div className="p-6 bg-gradient-to-br from-blue-50 to-indigo-50 border border-blue-200 rounded-2xl space-y-4 shadow-sm">
               <div className="flex items-center gap-2">
-                <FileText className="h-5 w-5 text-blue-400" />
-                <span className="text-xs font-bold uppercase tracking-wider text-blue-300">
+                <FileText className="h-5 w-5 text-blue-600" />
+                <span className="text-xs font-bold uppercase tracking-wider text-blue-700">
                   Prefer a Guided Process?
                 </span>
               </div>
-              <h4 className="text-lg font-bold">Use Our 6-Step Project Brief Wizard</h4>
-              <p className="text-xs text-slate-300 leading-relaxed">
+              <h4 className="text-lg font-bold text-slate-900">Use Our 6-Step Project Brief Wizard</h4>
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Specify features, timelines, and budget ranges with zero technical jargon. We will generate an architecture scope for you.
               </p>
               <button
                 onClick={() => openProjectModal(null)}
-                className="w-full py-2.5 bg-blue-600 hover:bg-blue-500 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-md"
+                className="w-full py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white rounded-xl text-xs font-bold transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm shadow-blue-500/20"
               >
                 <span>Launch Project Brief Wizard</span>
                 <ArrowRight className="h-3.5 w-3.5" />

@@ -181,9 +181,14 @@ export function Header({
                               <Icon className="h-3.5 w-3.5" />
                             </div>
                             <div className="flex-1 min-w-0">
-                              <span className="text-xs font-bold text-slate-900 group-hover:text-blue-600 transition-colors block truncate">
-                                {f.name}
-                              </span>
+                              <div className="flex items-center justify-between gap-1">
+                                <span className="text-xs font-bold text-slate-900 group-hover:text-blue-600 transition-colors truncate">
+                                  {f.name}
+                                </span>
+                                <span className="text-[9px] font-bold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded border border-blue-200 shrink-0">
+                                  {f.targetMarket.region}
+                                </span>
+                              </div>
                               <span className="text-[10px] text-slate-500 block truncate">
                                 {f.tagline}
                               </span>

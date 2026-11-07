@@ -166,13 +166,26 @@ export function ServiceDiscoverySection({
                 <IconHelper name={activeFieldMeta.iconName} className="h-6 w-6" />
               </div>
               <div className="space-y-1">
-                <div className="flex items-center gap-2">
+                <div className="flex items-center gap-2 flex-wrap">
                   <h3 className="text-lg font-bold text-slate-900">{activeFieldMeta.name}</h3>
+                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800 border border-blue-200">
+                    Target Market: {activeFieldMeta.targetMarket.region}
+                  </span>
                   <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${activeFieldMeta.accentColor.badge}`}>
                     {activeFieldMeta.stats.value}
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 max-w-2xl">{activeFieldMeta.description}</p>
+                <div className="text-[11px] text-slate-600 bg-white/80 p-2.5 rounded-xl border border-slate-200/80 max-w-2xl space-y-1 mt-1">
+                  <p>
+                    <strong className="text-slate-800">Target Audience Focus: </strong>
+                    <span>{activeFieldMeta.targetMarket.focus}</span>
+                  </p>
+                  <p className="text-slate-500">
+                    <strong className="text-slate-700">Strategic Regional Value: </strong>
+                    <span>{activeFieldMeta.targetMarket.strategicValue}</span>
+                  </p>
+                </div>
                 <p className="text-[11px] text-blue-600 font-medium pt-1">
                   💡 <span className="font-semibold">IoT & System Link:</span> {activeFieldMeta.bridgeToIoT}
                 </p>
@@ -181,7 +194,7 @@ export function ServiceDiscoverySection({
 
             <button
               onClick={scrollToProjects}
-              className="shrink-0 px-4 py-2 bg-slate-900 hover:bg-blue-600 text-white text-xs font-semibold rounded-xl transition-colors flex items-center gap-2 cursor-pointer shadow-xs self-start md:self-center"
+              className="shrink-0 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center gap-2 cursor-pointer shadow-xs self-start md:self-center"
             >
               <span>See Hosted Projects in {activeFieldMeta.shortTitle}</span>
               <ArrowRight className="h-3.5 w-3.5" />

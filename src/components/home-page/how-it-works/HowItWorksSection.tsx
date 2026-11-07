@@ -46,7 +46,7 @@ export function HowItWorksSection({ onOpenProjectModal }: HowItWorksSectionProps
         <div className="text-center pt-4">
           <button
             onClick={onOpenProjectModal}
-            className="inline-flex items-center gap-2 px-6 py-3 bg-slate-900 hover:bg-slate-800 text-white text-xs sm:text-sm font-semibold rounded-xl shadow-sm transition-colors cursor-pointer"
+            className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs sm:text-sm font-semibold rounded-xl shadow-sm shadow-blue-500/20 transition-all cursor-pointer"
           >
             <span>Start Step 1: Submit Your Project Brief</span>
             <ArrowRight className="h-4 w-4" />

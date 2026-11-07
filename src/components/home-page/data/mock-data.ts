@@ -35,6 +35,12 @@ export interface ServiceItem {
   starting_price_hint: string;
 }
 
+export interface TargetMarket {
+  region: string;
+  focus: string;
+  strategicValue: string;
+}
+
 export interface CoreField {
   id: CoreFieldId;
   name: string;
@@ -53,6 +59,7 @@ export interface CoreField {
   subDisciplines: ServiceItem[];
   bridgeToIoT: string;
   stats: { label: string; value: string };
+  targetMarket: TargetMarket;
 }
 
 export interface ProjectItem {
@@ -588,8 +595,8 @@ export const CORE_FIELDS: CoreField[] = [
     category: "Web Development",
     name: "Web Development",
     shortTitle: "Web Dev",
-    tagline: "High-Performance Software, Mobile Apps & SaaS Systems",
-    description: "The digital foundation. We engineer responsive web applications, mobile platforms, intuitive UI/UX systems, and robust APIs that serve as the control centers for modern operations.",
+    tagline: "High-Performance Platforms & Fintech Web Infrastructure for South America",
+    description: "The digital foundation. Tailored for South American digital transformation, cross-border e-commerce, and high-growth fintech corridors. We engineer high-performance SaaS platforms, responsive mobile portals, and secure payment APIs that serve as mission control centers.",
     iconName: "Globe",
     accentColor: {
       bg: "bg-blue-500/10",
@@ -601,14 +608,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "Web Development"),
     bridgeToIoT: "Our web platforms serve as the responsive control centers and multi-tenant portals that visualize and command IoT hardware fleets in real time.",
     stats: { label: "Sub-Disciplines", value: "6 Capabilities" },
+    targetMarket: {
+      region: "South America",
+      focus: "High-growth fintech hubs, cross-border e-commerce platforms, multilingual web portals, and scalable cloud-native SaaS across Brazil, Argentina, Colombia, and Chile.",
+      strategicValue: "Modernizing regional commerce with high-conversion web applications, real-time payment integrations, and resilient digital infrastructure.",
+    },
   },
   {
     id: "cybersecurity",
     category: "Cybersecurity",
     name: "Cybersecurity",
     shortTitle: "Security",
-    tagline: "Safety, Compliance, Zero-Trust & Active Surveillance",
-    description: "End-to-end security posture. We protect systems with rigorous compliance audits (SOC 2, ISO 27001), zero-trust architecture, multi-factor IAM, firewalls, and 24/7 threat intelligence surveillance.",
+    tagline: "Zero-Trust Architecture & Essential Eight Compliance for Australia",
+    description: "End-to-end security posture. Purpose-built for Australian corporate governance and Critical Infrastructure mandates. We protect systems through ACSC Essential Eight compliance auditing, zero-trust perimeter defense, multi-factor IAM, and sovereign 24/7 threat surveillance.",
     iconName: "ShieldCheck",
     accentColor: {
       bg: "bg-emerald-500/10",
@@ -620,14 +632,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "Cybersecurity"),
     bridgeToIoT: "Hardware and cloud gateways require hardened cryptographic handshakes and mutual TLS (mTLS) to secure sensor payloads against tampering.",
     stats: { label: "Defense Layers", value: "4 Safeguards" },
+    targetMarket: {
+      region: "Australia",
+      focus: "ACSC Essential Eight compliance frameworks, Critical Infrastructure Act readiness, and zero-trust security for financial, mining, and governmental sectors.",
+      strategicValue: "Ensuring sovereign compliance, mutual TLS cryptographic defense, and bulletproof data governance across Australia.",
+    },
   },
   {
     id: "iot",
     category: "IoT",
     name: "IoT (Internet of Things)",
     shortTitle: "IoT",
-    tagline: "Cloud Gateways, Automation & Real-Time Sensor Telemetry",
-    description: "The convergence layer. We bridge web platforms into physical devices via resilient cloud infrastructure, event-driven automation, secure mTLS device handshakes, and sub-second telemetry streams.",
+    tagline: "Industrial Edge Telematics & Smart Factory Automation for Asia",
+    description: "The convergence layer. Engineered for Asia's mega-scale smart manufacturing corridors, electronics supply chains, and high-density port logistics. We build resilient cloud-to-device MQTT 5.0 pipelines, sub-second telemetry streams, and edge automation systems.",
     iconName: "Wifi",
     accentColor: {
       bg: "bg-cyan-500/10",
@@ -639,14 +656,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "IoT"),
     bridgeToIoT: "The pivotal milestone where web software engineering converges with real-world sensors, turning continuous physical measurements into actionable digital intelligence.",
     stats: { label: "IoT Domains", value: "4 Key Pillars" },
+    targetMarket: {
+      region: "Asia",
+      focus: "Smart manufacturing corridors, high-density port telematics, semiconductor supply chains, and urban IoT infrastructure across East and Southeast Asia.",
+      strategicValue: "Bridging massive hardware production with cloud analytics through ultra-low latency telemetry and edge automation.",
+    },
   },
   {
     id: "robotics",
     category: "Robotics",
     name: "Robotics",
     shortTitle: "Robotics",
-    tagline: "Autonomous Navigation, Motion Control & Fleet Operations",
-    description: "Physical intelligence in action. We design industrial motion control, embedded Micro-ROS motor kinematics, LiDAR SLAM obstacle evasion, and ultra-low latency browser tele-operation consoles.",
+    tagline: "Autonomous Field Systems & Rugged Agriculture Rovers for Africa",
+    description: "Physical intelligence in action. Targeted at Africa's agricultural automation, infrastructure logistics, and mining automation. We engineer rugged ROS 2 autonomous navigation, solar-ready micro-mobility rovers, and off-grid browser tele-operation consoles that thrive in demanding environments.",
     iconName: "Bot",
     accentColor: {
       bg: "bg-amber-500/10",
@@ -658,14 +680,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "Robotics"),
     bridgeToIoT: "Robotics represents the physical actuation arm of IoT—translating sensor streams into autonomous movement, grasping, and robotic coordination.",
     stats: { label: "Robotic Suites", value: "2 Systems" },
+    targetMarket: {
+      region: "Africa",
+      focus: "Precision agricultural rovers, last-mile logistical drones, mining automation, and off-grid remote operations across Africa.",
+      strategicValue: "Deploying resilient, low-maintenance autonomous robotics solving real-world infrastructure and food-security challenges.",
+    },
   },
   {
     id: "ml",
     category: "ML",
     name: "ML (Machine Learning)",
     shortTitle: "ML",
-    tagline: "Predictive Analytics, Anomaly Detection & High-Scale MLOps",
-    description: "Data-driven foresight. We build predictive modeling pipelines, automated feature lakes, time-series anomaly detection, and continuous MLOps deployment cycles for continuous system optimization.",
+    tagline: "Extreme-Environment Predictive Telemetry & Climate Modeling for Antarctica",
+    description: "Data-driven foresight under extreme conditions. Purpose-tailored for Antarctic scientific expeditions, polar climate research stations, and remote environmental monitoring. We build time-series anomaly detection, acoustic ice-shelf telemetry models, and ultra-low bandwidth predictive algorithms.",
     iconName: "BarChart3",
     accentColor: {
       bg: "bg-violet-500/10",
@@ -677,14 +704,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "ML"),
     bridgeToIoT: "Processes high-frequency time-series streams from IoT sensor nodes to detect micro-vibration anomalies, predict wear, and avoid downtime.",
     stats: { label: "ML Pipelines", value: "2 Core Engines" },
+    targetMarket: {
+      region: "Antarctica",
+      focus: "Polar climate research stations, extreme sub-zero telemetry analysis, ice shelf acoustic anomaly detection, and satellite-constrained predictive modeling.",
+      strategicValue: "Extracting mission-critical insights from extreme sub-zero sensor streams with sparse connectivity and zero room for error.",
+    },
   },
   {
     id: "ai",
     category: "AI",
     name: "AI (Artificial Intelligence)",
     shortTitle: "AI",
-    tagline: "Generative AI, Autonomous Multi-Agents & Vision Systems",
-    description: "Cognitive computational power. We architect enterprise LLM pipelines with deterministic RAG guardrails, cooperating multi-agent teams with tool execution, and edge computer vision.",
+    tagline: "EU AI Act-Compliant Generative AI & Autonomous Agent Systems for Europe",
+    description: "Cognitive computational power with sovereign European compliance. We design enterprise LLM systems with deterministic GDPR-native RAG guardrails, explainable neural architectures, and cooperating multi-agent teams with tool execution tailored for European industry.",
     iconName: "Sparkles",
     accentColor: {
       bg: "bg-purple-500/10",
@@ -696,14 +728,19 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "AI"),
     bridgeToIoT: "Integrates lightweight neural models directly onto edge devices and cloud controllers for real-time vision, voice commands, and autonomous edge reasoning.",
     stats: { label: "AI Engines", value: "3 Modules" },
+    targetMarket: {
+      region: "Europe",
+      focus: "EU AI Act compliance, sovereign enterprise LLMs, multi-agent process automation, and privacy-preserving neural architectures across the European Union and UK.",
+      strategicValue: "Delivering advanced autonomous intelligence and multi-agent workflows with strict adherence to European ethical and data privacy regulations.",
+    },
   },
   {
     id: "hardware",
     category: "Hardware",
-    name: "Hardware",
+    name: "Embedded Hardware",
     shortTitle: "Hardware",
-    tagline: "Custom PCB Design, Firmware & Rugged Enclosures",
-    description: "The silicon foundation. We engineer multi-layer PCB circuits, write bare-metal and FreeRTOS firmware for ESP32/STM32 microcontrollers, and design weatherproof IP67 field enclosures.",
+    tagline: "Mission-Critical Silicon, Multi-Layer PCB & Aerospace Enclosures for North America",
+    description: "The silicon foundation. Tailored for North American deep-tech innovators, aerospace, and medical device standards (FCC/CE/ITAR). We engineer multi-layer PCB circuits, write bare-metal and FreeRTOS firmware for ESP32/STM32 microcontrollers, and design ruggedized IP67 field enclosures.",
     iconName: "Layers",
     accentColor: {
       bg: "bg-orange-500/10",
@@ -715,6 +752,11 @@ export const CORE_FIELDS: CoreField[] = [
     subDisciplines: SERVICES_CATALOG.filter((s) => s.category === "Hardware"),
     bridgeToIoT: "The physical starting point. Every cloud dashboard and IoT telemetry pipeline begins with precision silicon, low-power PCB routing, and reliable sensor hardware.",
     stats: { label: "Hardware Labs", value: "3 Disciplines" },
+    targetMarket: {
+      region: "North America",
+      focus: "Aerospace electronics, medical device prototypes, industrial robotics hardware, and advanced semiconductor packaging across the US and Canada.",
+      strategicValue: "Accelerating deep-tech commercialization from prototype to FCC/CE-certified silicon and high-reliability embedded hardware.",
+    },
   },
 ];
 

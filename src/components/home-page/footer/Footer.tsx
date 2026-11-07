@@ -12,9 +12,9 @@ interface FooterProps {
 
 export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterProps) {
   return (
-    <footer className="bg-slate-900 text-white border-t border-slate-800">
+    <footer className="bg-slate-50 text-slate-700 border-t border-slate-200">
       <div className="container-custom pt-16 pb-12">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-slate-800">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 lg:gap-8 pb-14 border-b border-slate-200">
           {/* Col 1: Brand & Bio (4 cols) */}
           <div className="lg:col-span-4 space-y-5">
             <Link href="/" className="flex items-center gap-3 group inline-flex">
@@ -22,30 +22,30 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
                 <Cpu className="h-5 w-5" />
               </div>
               <div>
-                <span className="font-extrabold text-xl tracking-tight text-white block group-hover:text-blue-400 transition-colors">
+                <span className="font-extrabold text-xl tracking-tight text-slate-900 block group-hover:text-blue-600 transition-colors">
                   The NextTechGen Foundation
                 </span>
-                <span className="text-[10px] uppercase font-bold tracking-widest text-blue-400">
+                <span className="text-[10px] uppercase font-bold tracking-widest text-blue-600">
                   7 Core Technology Disciplines
                 </span>
               </div>
             </Link>
 
-            <p className="text-xs text-slate-400 leading-relaxed max-w-sm">
+            <p className="text-xs text-slate-500 leading-relaxed max-w-sm">
               Advancing technological frontiers from high-performance web applications and cybersecurity to connected IoT, robotics, ML, AI, and custom hardware engineering.
             </p>
 
-            <div className="space-y-2 text-xs text-slate-400">
+            <div className="space-y-2 text-xs text-slate-600">
               <div className="flex items-center gap-2.5">
-                <Mail className="h-4 w-4 text-blue-400 shrink-0" />
+                <Mail className="h-4 w-4 text-blue-600 shrink-0" />
                 <span>foundation@nexttechgen.org</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <Phone className="h-4 w-4 text-blue-400 shrink-0" />
+                <Phone className="h-4 w-4 text-blue-600 shrink-0" />
                 <span>+1 (800) 555-0199 (Mon - Fri, 9am - 6pm UTC)</span>
               </div>
               <div className="flex items-center gap-2.5">
-                <MapPin className="h-4 w-4 text-blue-400 shrink-0" />
+                <MapPin className="h-4 w-4 text-blue-600 shrink-0" />
                 <span>Global Engineering Hubs & Hardware Prototyping Labs</span>
               </div>
             </div>
@@ -53,64 +53,71 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
 
           {/* Col 2: The 7 Core Fields (2 cols) */}
           <div className="lg:col-span-2 space-y-3.5">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900">
               7 Core Fields
             </h4>
-            <ul className="space-y-2 text-xs text-slate-400">
+            <ul className="space-y-2 text-xs text-slate-600">
               <li>
                 <Link
                   href="/fields?category=Web%20Development"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  Web Development
+                  <span>Web Development</span>
+                  <span className="text-[10px] text-slate-400">South America</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=Cybersecurity"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  Cybersecurity
+                  <span>Cybersecurity</span>
+                  <span className="text-[10px] text-slate-400">Australia</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=IoT"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  IoT (Internet of Things)
+                  <span>IoT</span>
+                  <span className="text-[10px] text-slate-400">Asia</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=Robotics"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  Robotics
+                  <span>Robotics</span>
+                  <span className="text-[10px] text-slate-400">Africa</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=ML"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  ML (Machine Learning)
+                  <span>Machine Learning</span>
+                  <span className="text-[10px] text-slate-400">Antarctica</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=AI"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  AI (Artificial Intelligence)
+                  <span>Artificial Intelligence</span>
+                  <span className="text-[10px] text-slate-400">Europe</span>
                 </Link>
               </li>
               <li>
                 <Link
                   href="/fields?category=Hardware"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center justify-between gap-1"
                 >
-                  Hardware
+                  <span>Embedded Hardware</span>
+                  <span className="text-[10px] text-slate-400">North America</span>
                 </Link>
               </li>
             </ul>
@@ -118,23 +125,23 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
 
           {/* Col 3: Foundation Programs (3 cols) */}
           <div className="lg:col-span-3 space-y-3.5">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900">
               Navigation & Programs
             </h4>
-            <ul className="space-y-2 text-xs text-slate-400">
+            <ul className="space-y-2 text-xs text-slate-600">
               <li>
                 <Link
                   href="/evolution"
-                  className="hover:text-blue-400 transition-colors text-left flex items-center gap-1"
+                  className="hover:text-blue-600 transition-colors text-left flex items-center gap-1"
                 >
                   <span>Web → IoT Strategic Journey</span>
-                  <ArrowRight className="h-3 w-3 text-blue-400" />
+                  <ArrowRight className="h-3 w-3 text-blue-600" />
                 </Link>
               </li>
               <li>
                 <Link
                   href="/projects"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   Active Hosted Projects
                 </Link>
@@ -142,7 +149,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
               <li>
                 <Link
                   href="/case-studies"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   Featured Case Studies
                 </Link>
@@ -150,7 +157,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
               <li>
                 <Link
                   href="/how-it-works"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   How It Works & Process
                 </Link>
@@ -158,7 +165,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
               <li>
                 <Link
                   href="/about"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   About the Foundation
                 </Link>
@@ -166,7 +173,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
               <li>
                 <Link
                   href="/insights"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   Engineering Research & Insights
                 </Link>
@@ -174,7 +181,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
               <li>
                 <Link
                   href="/contact"
-                  className="hover:text-blue-400 transition-colors text-left block"
+                  className="hover:text-blue-600 transition-colors text-left block"
                 >
                   Contact & Consultation
                 </Link>
@@ -184,17 +191,17 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
 
           {/* Col 4: Newsletter & Community (3 cols) */}
           <div className="lg:col-span-3 space-y-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-300">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-900">
               NextTechGen Dispatch
             </h4>
-            <p className="text-xs text-slate-400 leading-relaxed">
+            <p className="text-xs text-slate-500 leading-relaxed">
               Receive quarterly technical briefs on web software, edge IoT gateways, robotics telematics, and hardware schematics.
             </p>
 
             <NewsletterForm />
 
             <div className="pt-2">
-              <span className="text-[10px] uppercase font-bold tracking-wider text-slate-400 block mb-2">
+              <span className="text-[10px] uppercase font-bold tracking-wider text-slate-500 block mb-2">
                 Connect With Us
               </span>
               <div className="flex items-center gap-2">
@@ -202,7 +209,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
                   href="https://github.com/AMADIVHACKERDON"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
+                  className="p-2 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 hover:text-slate-900 transition-colors shadow-xs"
                   aria-label="GitHub"
                 >
                   <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
@@ -213,7 +220,7 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
                   href="https://twitter.com"
                   target="_blank"
                   rel="noreferrer"
-                  className="p-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 hover:text-white transition-colors"
+                  className="p-2 rounded-lg bg-white border border-slate-200 hover:bg-slate-100 text-slate-600 hover:text-slate-900 transition-colors shadow-xs"
                   aria-label="Twitter / X"
                 >
                   <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
@@ -227,20 +234,20 @@ export function Footer({ onOpenProjectModal, onOpenConsultationModal }: FooterPr
 
         {/* Bottom Legal & Copyright Bar */}
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-          <p>
+          <p className="text-slate-500">
             © {new Date().getFullYear()} The NextTechGen Foundation. All rights reserved.
           </p>
           <div className="flex items-center gap-6">
-            <Link href="/about" className="hover:text-slate-300 transition-colors">
+            <Link href="/about" className="hover:text-slate-900 transition-colors">
               About Foundation
             </Link>
-            <Link href="/contact" className="hover:text-slate-300 transition-colors">
+            <Link href="/contact" className="hover:text-slate-900 transition-colors">
               Contact & Inquiries
             </Link>
-            <a href="#" className="hover:text-slate-300 transition-colors">
+            <a href="#" className="hover:text-slate-900 transition-colors">
               Zero-Trust Security
             </a>
-            <a href="#" className="hover:text-slate-300 transition-colors">
+            <a href="#" className="hover:text-slate-900 transition-colors">
               Open Science Policy
             </a>
           </div>

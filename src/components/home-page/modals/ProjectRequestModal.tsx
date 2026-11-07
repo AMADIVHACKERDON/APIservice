@@ -125,23 +125,23 @@ export function ProjectRequestModal({
       {/* Modal Card */}
       <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[94vh]">
         {/* Top Header */}
-        <div className="p-5 sm:p-6 bg-slate-900 text-white flex items-center justify-between">
+        <div className="p-5 sm:p-6 bg-slate-50 border-b border-slate-200 text-slate-900 flex items-center justify-between">
           <div className="flex items-center gap-3">
             <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-xs">
               <Layers className="h-5 w-5" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-blue-400">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-blue-600">
                 Guided Project Brief
               </span>
-              <h3 className="text-lg font-bold text-white tracking-tight">
+              <h3 className="text-lg font-bold text-slate-900 tracking-tight">
                 {currentStep === 7 ? "Request Submitted" : "Define Your Service Requirements"}
               </h3>
             </div>
           </div>
           <button
             onClick={handleResetAndClose}
-            className="p-1.5 text-slate-400 hover:text-white rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
             aria-label="Close brief"
           >
             <X className="h-5 w-5" />

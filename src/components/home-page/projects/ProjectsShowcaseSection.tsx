@@ -116,20 +116,20 @@ export function ProjectsShowcaseSection({
                 onClick={() => setSelectedFilter(type)}
                 className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all flex items-center gap-2 cursor-pointer ${
                   isActive
-                    ? "bg-slate-900 text-white shadow-md shadow-slate-900/10 ring-1 ring-slate-900"
+                    ? "bg-blue-600 text-white shadow-sm shadow-blue-500/25"
                     : "bg-slate-50 text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
                 }`}
               >
                 <Icon
                   className={`h-4 w-4 ${
-                    isActive ? "text-blue-400" : "text-slate-400"
+                    isActive ? "text-white" : "text-slate-400"
                   }`}
                 />
                 <span>{label}</span>
                 <span
                   className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full ${
                     isActive
-                      ? "bg-slate-700 text-slate-200"
+                      ? "bg-blue-700 text-blue-100"
                       : "bg-slate-200/80 text-slate-600"
                   }`}
                 >
@@ -164,7 +164,7 @@ export function ProjectsShowcaseSection({
           </div>
           <button
             onClick={onStartSimilarProject}
-            className="px-4 py-2.5 bg-slate-900 hover:bg-blue-600 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer shrink-0"
+            className="px-4 py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-2 cursor-pointer shrink-0 shadow-sm shadow-blue-500/20"
           >
             <span>Start a Project Brief</span>
             <ArrowRight className="h-3.5 w-3.5" />

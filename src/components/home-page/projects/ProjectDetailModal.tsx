@@ -111,25 +111,25 @@ export function ProjectDetailModal({
       {/* Modal Container */}
       <div className="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[92vh]">
         {/* Modal Top Bar */}
-        <div className="p-5 sm:p-6 bg-slate-900 text-white flex items-center justify-between border-b border-slate-800 shrink-0">
+        <div className="p-5 sm:p-6 bg-slate-50 text-slate-900 flex items-center justify-between border-b border-slate-200 shrink-0">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <span className="text-[10px] uppercase font-bold tracking-widest text-blue-400 bg-blue-900/50 px-2 py-0.5 rounded border border-blue-500/30">
+              <span className="text-[10px] uppercase font-bold tracking-widest text-blue-700 bg-blue-100 px-2 py-0.5 rounded border border-blue-200">
                 {project.fieldCategory} • {project.subDisciplineTitle}
               </span>
-              <span className="text-[11px] font-semibold text-emerald-400 flex items-center gap-1 bg-emerald-500/10 px-2 py-0.5 rounded border border-emerald-500/20">
-                <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+              <span className="text-[11px] font-semibold text-emerald-700 flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+                <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 {project.status}
               </span>
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-white tracking-tight">
+            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
               {project.title}
             </h2>
           </div>
 
           <button
             onClick={onClose}
-            className="p-2 text-slate-400 hover:text-white rounded-xl transition-colors cursor-pointer"
+            className="p-2 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-xl transition-colors cursor-pointer"
             aria-label="Close modal"
           >
             <X className="h-5 w-5" />
@@ -139,15 +139,15 @@ export function ProjectDetailModal({
         {/* Modal Scrollable Body */}
         <div className="p-6 overflow-y-auto space-y-8">
           {/* INTERACTIVE LIVE FRONTEND SIMULATOR */}
-          <div className="bg-slate-950 rounded-2xl border border-slate-800 p-5 sm:p-6 text-white space-y-5 shadow-inner">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-800 pb-3">
+          <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6 text-slate-900 space-y-5 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-300">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-800">
                   Live Interactive Frontend Demo Sandbox
                 </span>
               </div>
-              <span className="text-[11px] text-slate-400 font-mono">
+              <span className="text-[11px] text-slate-500 font-mono">
                 Hosted via NextTechGen Edge
               </span>
             </div>
@@ -156,60 +156,60 @@ export function ProjectDetailModal({
             {project.previewType === "fleet-telematics" && (
               <div className="space-y-4">
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Active Endpoints
                     </span>
-                    <div className="text-lg font-bold text-blue-400 font-mono">2,480 Nodes</div>
+                    <div className="text-lg font-bold text-blue-600 font-mono">2,480 Nodes</div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       System Health
                     </span>
-                    <div className="text-lg font-bold text-emerald-400 font-mono">99.98%</div>
+                    <div className="text-lg font-bold text-emerald-600 font-mono">99.98%</div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Stream Rate
                     </span>
-                    <div className="text-lg font-bold text-cyan-400 font-mono">14.2k msg/s</div>
+                    <div className="text-lg font-bold text-cyan-600 font-mono">14.2k msg/s</div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Avg Response
                     </span>
-                    <div className="text-lg font-bold text-amber-400 font-mono">18ms</div>
+                    <div className="text-lg font-bold text-amber-600 font-mono">18ms</div>
                   </div>
                 </div>
 
-                <div className="p-4 bg-slate-900 rounded-xl border border-slate-800 space-y-3">
-                  <span className="text-xs font-semibold text-slate-300">
+                <div className="p-4 bg-white rounded-xl border border-slate-200 space-y-3 shadow-xs">
+                  <span className="text-xs font-semibold text-slate-800">
                     Interactive Device Command Dispatch:
                   </span>
                   <div className="flex flex-wrap gap-2">
                     <button
                       onClick={() => handleSendCommand("CALIBRATE_SENSORS")}
-                      className="px-3 py-1.5 bg-blue-600 hover:bg-blue-500 text-white rounded-lg text-xs font-mono transition-colors cursor-pointer"
+                      className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-mono transition-colors cursor-pointer shadow-xs"
                     >
                       Trigger Auto-Calibration
                     </button>
                     <button
                       onClick={() => handleSendCommand("FLUSH_EDGE_BUFFERS")}
-                      className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-lg text-xs font-mono transition-colors cursor-pointer"
+                      className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-mono border border-slate-200 transition-colors cursor-pointer"
                     >
                       Flush MQTT Buffer
                     </button>
                     <button
                       onClick={() => handleSendCommand("PING_FLEET_GATEWAYS")}
-                      className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 text-slate-200 rounded-lg text-xs font-mono transition-colors cursor-pointer"
+                      className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-mono border border-slate-200 transition-colors cursor-pointer"
                     >
                       Ping All Gateways
                     </button>
                   </div>
 
-                  <div className="p-2.5 bg-slate-950 rounded-lg font-mono text-[11px] text-slate-300 space-y-1">
+                  <div className="p-2.5 bg-slate-100 rounded-lg font-mono text-[11px] text-slate-700 border border-slate-200 space-y-1">
                     {commandLog.map((log, i) => (
-                      <div key={i} className="text-emerald-400">
+                      <div key={i} className="text-emerald-700 font-semibold">
                         {log}
                       </div>
                     ))}
@@ -222,46 +222,46 @@ export function ProjectDetailModal({
             {project.previewType === "sensor-stream" && (
               <div className="space-y-4">
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Temperature
                     </span>
-                    <div className="text-lg font-bold text-amber-400 font-mono">
+                    <div className="text-lg font-bold text-amber-600 font-mono">
                       {telemetryValues.temp} °C
                     </div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Vibration RMS
                     </span>
-                    <div className="text-lg font-bold text-cyan-400 font-mono">
+                    <div className="text-lg font-bold text-cyan-600 font-mono">
                       {telemetryValues.vibe} g
                     </div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Barometric Press.
                     </span>
-                    <div className="text-lg font-bold text-blue-400 font-mono">
+                    <div className="text-lg font-bold text-blue-600 font-mono">
                       {telemetryValues.pressure} hPa
                     </div>
                   </div>
-                  <div className="p-3 bg-slate-900 rounded-xl border border-slate-800">
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Packets Ingested
                     </span>
-                    <div className="text-lg font-bold text-emerald-400 font-mono">
+                    <div className="text-lg font-bold text-emerald-600 font-mono">
                       {telemetryValues.packets}
                     </div>
                   </div>
                 </div>
 
-                <div className="p-3 bg-slate-900/80 rounded-xl border border-slate-800 flex items-center justify-between text-xs font-mono text-slate-300">
+                <div className="p-3 bg-white rounded-xl border border-slate-200 flex items-center justify-between text-xs font-mono text-slate-700 shadow-xs">
                   <span className="flex items-center gap-2">
-                    <Activity className="h-4 w-4 text-emerald-400 animate-pulse" />
+                    <Activity className="h-4 w-4 text-emerald-600 animate-pulse" />
                     Sub-second MQTT 5.0 websocket stream active (TLS 1.3 encrypted)
                   </span>
-                  <span className="text-blue-400">Node: ESP32S3-7FA4</span>
+                  <span className="text-blue-600 font-semibold">Node: ESP32S3-7FA4</span>
                 </div>
               </div>
             )}
@@ -269,11 +269,11 @@ export function ProjectDetailModal({
             {/* 3. Security Audit Simulator */}
             {project.previewType === "security-audit" && (
               <div className="space-y-4">
-                <div className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800">
-                  <span className="text-xs font-mono font-semibold text-slate-300">
+                <div className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                  <span className="text-xs font-mono font-semibold text-slate-800">
                     Overall Zero-Trust Compliance Score
                   </span>
-                  <span className="text-sm font-bold text-emerald-400 font-mono">
+                  <span className="text-sm font-bold text-emerald-600 font-mono">
                     {auditScores.tls && auditScores.rbac && auditScores.firewall && auditScores.mfa
                       ? "100% Passed"
                       : "85% Warning"}
@@ -281,40 +281,40 @@ export function ProjectDetailModal({
                 </div>
 
                 <div className="grid sm:grid-cols-2 gap-3 text-xs">
-                  <label className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer">
-                    <span className="text-slate-300 font-medium">mTLS Hardware Handshake</span>
+                  <label className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 cursor-pointer shadow-xs hover:border-slate-300">
+                    <span className="text-slate-700 font-medium">mTLS Hardware Handshake</span>
                     <input
                       type="checkbox"
                       checked={auditScores.tls}
                       onChange={(e) => setAuditScores({ ...auditScores, tls: e.target.checked })}
-                      className="rounded accent-emerald-500 h-4 w-4"
+                      className="rounded accent-emerald-600 h-4 w-4"
                     />
                   </label>
-                  <label className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer">
-                    <span className="text-slate-300 font-medium">Role-Based Access (RBAC)</span>
+                  <label className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 cursor-pointer shadow-xs hover:border-slate-300">
+                    <span className="text-slate-700 font-medium">Role-Based Access (RBAC)</span>
                     <input
                       type="checkbox"
                       checked={auditScores.rbac}
                       onChange={(e) => setAuditScores({ ...auditScores, rbac: e.target.checked })}
-                      className="rounded accent-emerald-500 h-4 w-4"
+                      className="rounded accent-emerald-600 h-4 w-4"
                     />
                   </label>
-                  <label className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer">
-                    <span className="text-slate-300 font-medium">Cloudflare WAF Perimeter</span>
+                  <label className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 cursor-pointer shadow-xs hover:border-slate-300">
+                    <span className="text-slate-700 font-medium">Cloudflare WAF Perimeter</span>
                     <input
                       type="checkbox"
                       checked={auditScores.firewall}
                       onChange={(e) => setAuditScores({ ...auditScores, firewall: e.target.checked })}
-                      className="rounded accent-emerald-500 h-4 w-4"
+                      className="rounded accent-emerald-600 h-4 w-4"
                     />
                   </label>
-                  <label className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800 cursor-pointer">
-                    <span className="text-slate-300 font-medium">Hardware Biometric MFA</span>
+                  <label className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 cursor-pointer shadow-xs hover:border-slate-300">
+                    <span className="text-slate-700 font-medium">Hardware Biometric MFA</span>
                     <input
                       type="checkbox"
                       checked={auditScores.mfa}
                       onChange={(e) => setAuditScores({ ...auditScores, mfa: e.target.checked })}
-                      className="rounded accent-emerald-500 h-4 w-4"
+                      className="rounded accent-emerald-600 h-4 w-4"
                     />
                   </label>
                 </div>
@@ -324,7 +324,7 @@ export function ProjectDetailModal({
             {/* 4. Robot Tele-Operation Simulator */}
             {project.previewType === "robot-sim" && (
               <div className="space-y-4">
-                <div className="grid grid-cols-6 gap-1 bg-slate-900 p-3 rounded-xl border border-slate-800 max-w-sm mx-auto">
+                <div className="grid grid-cols-6 gap-1 bg-white p-3 rounded-xl border border-slate-200 max-w-sm mx-auto shadow-xs">
                   {Array.from({ length: 36 }).map((_, i) => {
                     const row = Math.floor(i / 6);
                     const col = i % 6;
@@ -336,10 +336,10 @@ export function ProjectDetailModal({
                         key={i}
                         className={`h-8 w-8 rounded flex items-center justify-center text-[10px] font-bold ${
                           isRobot
-                            ? "bg-amber-500 text-slate-950 shadow-md shadow-amber-500/50"
+                            ? "bg-amber-400 text-slate-900 shadow-xs"
                             : isObstacle
-                            ? "bg-red-950/80 text-red-400 border border-red-800/60"
-                            : "bg-slate-950 text-slate-700 border border-slate-800/40"
+                            ? "bg-rose-50 text-rose-600 border border-rose-200"
+                            : "bg-slate-50 text-slate-400 border border-slate-200"
                         }`}
                       >
                         {isRobot ? "🤖" : isObstacle ? "⚠️" : ""}
@@ -351,25 +351,25 @@ export function ProjectDetailModal({
                 <div className="flex items-center justify-center gap-2">
                   <button
                     onClick={() => moveRobot(0, -1, 0)}
-                    className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-xs font-mono font-bold cursor-pointer"
+                    className="px-3 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-lg text-xs font-mono font-bold cursor-pointer shadow-xs"
                   >
                     ▲ North
                   </button>
                   <button
                     onClick={() => moveRobot(-1, 0, 270)}
-                    className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-xs font-mono font-bold cursor-pointer"
+                    className="px-3 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-lg text-xs font-mono font-bold cursor-pointer shadow-xs"
                   >
                     ◀ West
                   </button>
                   <button
                     onClick={() => moveRobot(1, 0, 90)}
-                    className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-xs font-mono font-bold cursor-pointer"
+                    className="px-3 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-lg text-xs font-mono font-bold cursor-pointer shadow-xs"
                   >
                     ▶ East
                   </button>
                   <button
                     onClick={() => moveRobot(0, 1, 180)}
-                    className="px-3 py-1.5 bg-slate-800 hover:bg-slate-700 rounded-lg text-xs font-mono font-bold cursor-pointer"
+                    className="px-3 py-1.5 bg-white hover:bg-slate-100 text-slate-700 border border-slate-200 rounded-lg text-xs font-mono font-bold cursor-pointer shadow-xs"
                   >
                     ▼ South
                   </button>
@@ -381,9 +381,9 @@ export function ProjectDetailModal({
             {project.previewType === "ml-forecast" && (
               <div className="space-y-4">
                 <div className="space-y-2">
-                  <div className="flex items-center justify-between text-xs font-mono text-slate-300">
+                  <div className="flex items-center justify-between text-xs font-mono text-slate-700">
                     <span>Vibration Anomaly Trigger Sensitivity:</span>
-                    <span className="font-bold text-violet-400">{mlThreshold}%</span>
+                    <span className="font-bold text-violet-600">{mlThreshold}%</span>
                   </div>
                   <input
                     type="range"
@@ -391,30 +391,30 @@ export function ProjectDetailModal({
                     max={99}
                     value={mlThreshold}
                     onChange={(e) => setMlThreshold(+e.target.value)}
-                    className="w-full accent-violet-500 cursor-pointer"
+                    className="w-full accent-violet-600 cursor-pointer"
                   />
                 </div>
 
-                <div className="p-3 bg-slate-900 rounded-xl border border-slate-800 grid grid-cols-3 gap-2 text-center">
+                <div className="p-3 bg-white rounded-xl border border-slate-200 grid grid-cols-3 gap-2 text-center shadow-xs">
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Forecast Horizon
                     </span>
-                    <div className="text-base font-bold text-violet-400 font-mono">14 Days</div>
+                    <div className="text-base font-bold text-violet-600 font-mono">14 Days</div>
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Estimated RUL
                     </span>
-                    <div className="text-base font-bold text-emerald-400 font-mono">
+                    <div className="text-base font-bold text-emerald-600 font-mono">
                       {mlThreshold > 80 ? "420 Hours" : "210 Hours"}
                     </div>
                   </div>
                   <div>
-                    <span className="text-[10px] text-slate-400 uppercase font-mono">
+                    <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Confidence
                     </span>
-                    <div className="text-base font-bold text-blue-400 font-mono">94.8%</div>
+                    <div className="text-base font-bold text-blue-600 font-mono">94.8%</div>
                   </div>
                 </div>
               </div>
@@ -423,14 +423,14 @@ export function ProjectDetailModal({
             {/* 6. AI Multi-Agent Simulator */}
             {project.previewType === "ai-copilot" && (
               <div className="space-y-4">
-                <div className="flex items-center justify-between p-3 bg-slate-900 rounded-xl border border-slate-800">
-                  <span className="text-xs font-mono text-slate-300">
+                <div className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                  <span className="text-xs font-mono text-slate-700">
                     Query: &quot;Analyze gateway telemetry spikes & recommend firmware fix&quot;
                   </span>
                   <button
                     onClick={runAiWorkflow}
                     disabled={isAiRunning}
-                    className="px-3 py-1.5 bg-purple-600 hover:bg-purple-500 disabled:opacity-50 text-white rounded-lg text-xs font-semibold cursor-pointer"
+                    className="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white rounded-lg text-xs font-semibold cursor-pointer shadow-xs"
                   >
                     {isAiRunning ? "Agent Thinking..." : "Trigger Multi-Agent"}
                   </button>
@@ -440,8 +440,8 @@ export function ProjectDetailModal({
                   <div
                     className={`p-2.5 rounded-lg border ${
                       aiStep >= 1
-                        ? "bg-purple-950/40 border-purple-800/80 text-purple-200"
-                        : "bg-slate-900 border-slate-800 text-slate-600"
+                        ? "bg-purple-50 border-purple-200 text-purple-900"
+                        : "bg-slate-50 border-slate-200 text-slate-400"
                     }`}
                   >
                     <strong>Agent 1 (Planner):</strong> Decomposed query into time-series query + firmware patch synthesis.
@@ -449,8 +449,8 @@ export function ProjectDetailModal({
                   <div
                     className={`p-2.5 rounded-lg border ${
                       aiStep >= 2
-                        ? "bg-blue-950/40 border-blue-800/80 text-blue-200"
-                        : "bg-slate-900 border-slate-800 text-slate-600"
+                        ? "bg-blue-50 border-blue-200 text-blue-900"
+                        : "bg-slate-50 border-slate-200 text-slate-400"
                     }`}
                   >
                     <strong>Agent 2 (Tool Executor):</strong> Invoked `query_timescale_metrics(metric=&apos;vibration&apos;)`. Spike detected at 14:02 UTC.
@@ -458,8 +458,8 @@ export function ProjectDetailModal({
                   <div
                     className={`p-2.5 rounded-lg border ${
                       aiStep >= 3
-                        ? "bg-emerald-950/40 border-emerald-800/80 text-emerald-200"
-                        : "bg-slate-900 border-slate-800 text-slate-600"
+                        ? "bg-emerald-50 border-emerald-200 text-emerald-900"
+                        : "bg-slate-50 border-slate-200 text-slate-400"
                     }`}
                   >
                     <strong>Agent 3 (Verifier):</strong> Validated proposed FreeRTOS sleep debounce logic against hardware constraints.
@@ -471,25 +471,25 @@ export function ProjectDetailModal({
             {/* 7. Hardware PCB Blueprint Simulator */}
             {project.previewType === "pcb-blueprint" && (
               <div className="space-y-3 font-mono text-xs">
-                <div className="p-4 bg-slate-900 rounded-xl border border-slate-800 space-y-2">
-                  <div className="flex items-center justify-between text-orange-400 font-bold">
+                <div className="p-4 bg-white rounded-xl border border-slate-200 space-y-2 shadow-xs">
+                  <div className="flex items-center justify-between text-orange-600 font-bold">
                     <span>ESP32-S3-WROOM-1 Pinout Matrix</span>
                     <span>Revision: v2.4</span>
                   </div>
-                  <p className="text-slate-400 text-[11px]">
+                  <p className="text-slate-500 text-[11px]">
                     4-Layer FR4 • 1.6mm thickness • ENIG surface finish • Impedance matched 50Ω trace
                   </p>
                   <div className="grid grid-cols-2 sm:grid-cols-4 gap-2 pt-2 text-[11px]">
-                    <span className="p-1.5 bg-slate-950 rounded text-slate-300 border border-slate-800">
+                    <span className="p-1.5 bg-slate-50 rounded text-slate-700 border border-slate-200">
                       GPIO 8: I2C SDA
                     </span>
-                    <span className="p-1.5 bg-slate-950 rounded text-slate-300 border border-slate-800">
+                    <span className="p-1.5 bg-slate-50 rounded text-slate-700 border border-slate-200">
                       GPIO 9: I2C SCL
                     </span>
-                    <span className="p-1.5 bg-slate-950 rounded text-slate-300 border border-slate-800">
+                    <span className="p-1.5 bg-slate-50 rounded text-slate-700 border border-slate-200">
                       GPIO 10: ADC Battery
                     </span>
-                    <span className="p-1.5 bg-slate-950 rounded text-slate-300 border border-slate-800">
+                    <span className="p-1.5 bg-slate-50 rounded text-slate-700 border border-slate-200">
                       GPIO 11: SPI CS (Flash)
                     </span>
                   </div>
@@ -579,7 +579,7 @@ export function ProjectDetailModal({
 
           <button
             onClick={onClose}
-            className="px-5 py-2 bg-slate-900 hover:bg-slate-800 text-white rounded-xl text-xs font-semibold transition-colors cursor-pointer"
+            className="px-5 py-2 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white rounded-xl text-xs font-semibold transition-colors cursor-pointer shadow-xs"
           >
             Close Demo
           </button>

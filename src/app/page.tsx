@@ -75,15 +75,20 @@ export default function HomePage() {
               className="bg-white rounded-2xl border border-slate-200/90 hover:border-blue-400 p-6 flex flex-col justify-between space-y-4 hover:shadow-lg transition-all duration-200 group"
             >
               <div className="space-y-3">
-                <div className="flex items-center justify-between">
+                <div className="flex items-center justify-between gap-2">
                   <div
                     className={`p-3 rounded-xl ${field.accentColor.bg} ${field.accentColor.text} group-hover:scale-105 transition-transform`}
                   >
                     <IconHelper name={field.iconName} className="h-5 w-5" />
                   </div>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
-                    {field.stats.value}
-                  </span>
+                  <div className="flex items-center gap-1.5 flex-wrap justify-end">
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-50 text-blue-700 border border-blue-200">
+                      {field.targetMarket.region}
+                    </span>
+                    <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 text-slate-600">
+                      {field.stats.value}
+                    </span>
+                  </div>
                 </div>
 
                 <div>
@@ -93,6 +98,10 @@ export default function HomePage() {
                   <p className="text-xs text-slate-500 mt-1 line-clamp-2 leading-relaxed">
                     {field.tagline}
                   </p>
+                  <div className="mt-2.5 text-[11px] text-slate-600 bg-slate-50 p-2 rounded-lg border border-slate-100 line-clamp-2">
+                    <span className="font-semibold text-slate-800">Market Focus: </span>
+                    {field.targetMarket.focus}
+                  </div>
                 </div>
               </div>
 
@@ -104,20 +113,20 @@ export default function HomePage() {
           ))}
 
           {/* Quick Custom Scope Card */}
-          <div className="bg-gradient-to-tr from-slate-900 to-blue-950 text-white rounded-2xl border border-slate-800 p-6 flex flex-col justify-between space-y-4">
+          <div className="bg-gradient-to-br from-blue-50 via-indigo-50 to-sky-50 rounded-2xl border border-blue-200 p-6 flex flex-col justify-between space-y-4 shadow-sm">
             <div className="space-y-2">
-              <div className="w-9 h-9 rounded-xl bg-blue-600/30 text-blue-400 flex items-center justify-center">
+              <div className="w-9 h-9 rounded-xl bg-blue-600 text-white flex items-center justify-center shadow-xs">
                 <Sparkles className="h-5 w-5" />
               </div>
-              <h3 className="text-base font-bold">Multi-Disciplinary Need?</h3>
-              <p className="text-xs text-slate-300 leading-relaxed">
+              <h3 className="text-base font-bold text-slate-900">Multi-Disciplinary Need?</h3>
+              <p className="text-xs text-slate-600 leading-relaxed">
                 Need Web + IoT + Hardware + AI in one combined engagement? We will architect a cross-field roadmap for you.
               </p>
             </div>
 
             <button
               onClick={() => openProjectModal(null)}
-              className="py-2.5 px-4 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-md shadow-blue-600/20"
+              className="py-2.5 px-4 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs font-bold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-sm shadow-blue-500/20"
             >
               <span>Start Multi-Discipline Brief</span>
               <ArrowRight className="h-3.5 w-3.5" />
@@ -128,35 +137,35 @@ export default function HomePage() {
 
       {/* 3. The Web Development -> IoT Strategic Bridge Spotlight */}
       <section className="container-custom">
-        <div className="p-8 sm:p-12 rounded-3xl bg-slate-900 text-white relative overflow-hidden shadow-xl">
+        <div className="p-8 sm:p-12 rounded-3xl bg-gradient-to-br from-blue-50/80 via-white to-cyan-50/60 text-slate-900 border border-blue-100 shadow-md relative overflow-hidden">
           {/* Ambient background glows */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-600/15 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-cyan-200/30 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-0 w-80 h-80 bg-blue-200/30 rounded-full blur-3xl pointer-events-none" />
 
           <div className="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 text-cyan-400 text-xs font-semibold">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100/80 border border-blue-200 text-blue-700 text-xs font-semibold">
                 <Zap className="h-3.5 w-3.5" />
                 <span>Strategic Engineering Transition</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-white leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-extrabold tracking-tight text-slate-900 leading-tight">
                 From Web Platforms to Connected IoT & Hardware
               </h2>
-              <p className="text-sm sm:text-base text-slate-300 leading-relaxed max-w-2xl font-normal">
+              <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl font-normal">
                 Discover our interactive 4-stage pipeline demonstrating how modern Next.js web applications evolve into sub-second MQTT telemetry brokers, zero-trust hardware security, and physical sensor silicon.
               </p>
 
               <div className="flex flex-wrap gap-4 pt-2">
                 <Link
                   href="/evolution"
-                  className="px-5 py-2.5 bg-blue-600 hover:bg-blue-500 text-white text-xs font-bold rounded-xl transition-colors flex items-center gap-2 shadow-md shadow-blue-600/20"
+                  className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white text-xs font-bold rounded-xl transition-colors flex items-center gap-2 shadow-sm shadow-blue-500/20"
                 >
                   <span>Experience the Web → IoT Bridge</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
                 <Link
                   href="/projects"
-                  className="px-5 py-2.5 bg-slate-800 hover:bg-slate-700 text-slate-200 border border-slate-700 text-xs font-semibold rounded-xl transition-colors flex items-center gap-2"
+                  className="px-5 py-2.5 bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 text-xs font-semibold rounded-xl transition-colors flex items-center gap-2"
                 >
                   <span>Launch Live System Demos</span>
                 </Link>
@@ -164,26 +173,26 @@ export default function HomePage() {
             </div>
 
             {/* Visual Steps Mini-Widget */}
-            <div className="lg:col-span-4 bg-slate-950/80 p-5 rounded-2xl border border-slate-800 space-y-3 font-mono text-xs">
-              <div className="flex items-center justify-between text-slate-400 pb-2 border-b border-slate-800">
-                <span className="text-[10px] uppercase font-bold text-cyan-400">Pipeline Flow</span>
-                <span>4 Stages</span>
+            <div className="lg:col-span-4 bg-white/95 p-5 rounded-2xl border border-slate-200 shadow-sm space-y-3 font-mono text-xs">
+              <div className="flex items-center justify-between text-slate-500 pb-2 border-b border-slate-100">
+                <span className="text-[10px] uppercase font-bold text-blue-600">Pipeline Flow</span>
+                <span className="text-[11px] font-semibold text-slate-500">4 Stages</span>
               </div>
               <div className="space-y-2 text-[11px]">
-                <div className="flex items-center gap-2 text-blue-400">
-                  <span className="w-5 h-5 rounded-full bg-blue-600/30 text-blue-400 flex items-center justify-center text-[10px] font-bold">1</span>
+                <div className="flex items-center gap-2 text-slate-800">
+                  <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-[10px] font-bold">1</span>
                   <span>Next.js Web SaaS Control Plane</span>
                 </div>
-                <div className="flex items-center gap-2 text-cyan-400">
-                  <span className="w-5 h-5 rounded-full bg-cyan-600/30 text-cyan-400 flex items-center justify-center text-[10px] font-bold">2</span>
+                <div className="flex items-center gap-2 text-slate-800">
+                  <span className="w-5 h-5 rounded-full bg-cyan-100 text-cyan-800 flex items-center justify-center text-[10px] font-bold">2</span>
                   <span>MQTT 5.0 Telemetry Broker</span>
                 </div>
-                <div className="flex items-center gap-2 text-emerald-400">
-                  <span className="w-5 h-5 rounded-full bg-emerald-600/30 text-emerald-400 flex items-center justify-center text-[10px] font-bold">3</span>
+                <div className="flex items-center gap-2 text-slate-800">
+                  <span className="w-5 h-5 rounded-full bg-emerald-100 text-emerald-800 flex items-center justify-center text-[10px] font-bold">3</span>
                   <span>mTLS Cryptographic Handshake</span>
                 </div>
-                <div className="flex items-center gap-2 text-orange-400">
-                  <span className="w-5 h-5 rounded-full bg-orange-600/30 text-orange-400 flex items-center justify-center text-[10px] font-bold">4</span>
+                <div className="flex items-center gap-2 text-slate-800">
+                  <span className="w-5 h-5 rounded-full bg-amber-100 text-amber-800 flex items-center justify-center text-[10px] font-bold">4</span>
                   <span>ESP32-S3 PCB Silicon & Sensors</span>
                 </div>
               </div>

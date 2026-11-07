@@ -49,18 +49,18 @@ export function InsightsSection() {
             onClick={() => setActiveArticle(null)}
           />
           <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 max-h-[88vh] flex flex-col">
-            <div className="p-6 bg-slate-900 text-white flex items-start justify-between">
+            <div className="p-6 bg-slate-50 border-b border-slate-200 flex items-start justify-between">
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-blue-400">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
                   {activeArticle.category}
                 </span>
-                <h3 className="text-xl font-bold tracking-tight text-white mt-1">
+                <h3 className="text-xl font-bold tracking-tight text-slate-900 mt-1">
                   {activeArticle.title}
                 </h3>
               </div>
               <button
                 onClick={() => setActiveArticle(null)}
-                className="p-1.5 text-slate-400 hover:text-white rounded-lg transition-colors cursor-pointer"
+                className="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
@@ -109,7 +109,7 @@ export function InsightsSection() {
             <div className="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
               <button
                 onClick={() => setActiveArticle(null)}
-                className="px-4 py-2 bg-slate-900 text-white text-xs font-semibold rounded-xl hover:bg-slate-800 transition-colors"
+                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors shadow-xs"
               >
                 Close Article
               </button>

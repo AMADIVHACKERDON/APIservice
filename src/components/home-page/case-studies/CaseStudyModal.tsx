@@ -28,19 +28,19 @@ export function CaseStudyModal({
       {/* Modal Dialog */}
       <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 max-h-[90vh] flex flex-col">
         {/* Header */}
-        <div className="p-6 bg-slate-900 text-white flex items-start justify-between">
+        <div className="p-6 bg-slate-50 border-b border-slate-200 text-slate-900 flex items-start justify-between">
           <div className="space-y-1">
-            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-400">
+            <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600">
               <Building className="h-3.5 w-3.5" />
               <span>{caseStudy.client} • {caseStudy.industry}</span>
             </div>
-            <h3 className="text-xl font-bold tracking-tight text-white">
+            <h3 className="text-xl font-bold tracking-tight text-slate-900">
               {caseStudy.title}
             </h3>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-slate-400 hover:text-white rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
             aria-label="Close dialog"
           >
             <X className="h-5 w-5" />

@@ -48,7 +48,7 @@ export function FeaturedCaseStudiesSection({
                 onClick={() => setSelectedIndustry(ind)}
                 className={`px-3 py-1.5 rounded-lg text-xs font-semibold transition-colors cursor-pointer ${
                   selectedIndustry === ind
-                    ? "bg-slate-900 text-white"
+                    ? "bg-blue-600 text-white shadow-xs"
                     : "bg-slate-100 hover:bg-slate-200 text-slate-600"
                 }`}
               >

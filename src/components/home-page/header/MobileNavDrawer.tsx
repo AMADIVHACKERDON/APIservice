@@ -155,10 +155,15 @@ export function MobileNavDrawer({
                         key={f.id}
                         href={`/fields?category=${encodeURIComponent(f.category)}`}
                         onClick={onClose}
-                        className="flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50"
+                        className="flex items-center justify-between gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-slate-600 hover:text-slate-900 hover:bg-slate-50"
                       >
-                        <Icon className="h-3.5 w-3.5 text-slate-400" />
-                        <span>{f.name}</span>
+                        <div className="flex items-center gap-2 truncate">
+                          <Icon className="h-3.5 w-3.5 text-slate-400 shrink-0" />
+                          <span className="truncate">{f.name}</span>
+                        </div>
+                        <span className="text-[9px] font-bold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded border border-blue-200 shrink-0">
+                          {f.targetMarket.region}
+                        </span>
                       </Link>
                     );
                   })}
