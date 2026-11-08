@@ -28,7 +28,7 @@ export function SearchBar({
     <div className="w-full space-y-3">
       {/* Search Input Box */}
       <div className="relative group">
-        <div className="absolute inset-y-0 left-0 pl-4.5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-blue-600 transition-colors">
+        <div className="absolute inset-y-0 left-0 pl-5 flex items-center pointer-events-none text-slate-400 group-focus-within:text-[#5fa8d3] transition-colors">
           <Search className="h-5 w-5" />
         </div>
         <input
@@ -36,15 +36,15 @@ export function SearchBar({
           value={query}
           onChange={(e) => onQueryChange(e.target.value)}
           placeholder="What do you need help with? (e.g., Web App, AI integration, Cloud DevOps, UI/UX...)"
-          className="w-full pl-12 pr-12 py-4 bg-white text-slate-900 placeholder:text-slate-400 text-base rounded-2xl border border-slate-200 shadow-sm focus:outline-none focus:border-blue-600 focus:ring-4 focus:ring-blue-500/10 transition-all"
+          className="w-full pl-13 pr-12 py-3.5 bg-white text-[#1b4965] placeholder:text-slate-400 text-sm sm:text-base rounded-full border border-[#cae9ff] shadow-xs focus:outline-none focus:border-[#5fa8d3] focus:ring-4 focus:ring-[#5fa8d3]/10 transition-all font-medium"
         />
         {query && (
           <button
             onClick={() => onQueryChange("")}
-            className="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-400 hover:text-slate-600 transition-colors cursor-pointer"
+            className="absolute inset-y-0 right-0 pr-4 flex items-center text-slate-400 hover:text-[#1b4965] transition-colors cursor-pointer"
             aria-label="Clear search query"
           >
-            <div className="bg-slate-100 hover:bg-slate-200 rounded-full p-1.5 transition-colors">
+            <div className="bg-[#cae9ff]/50 hover:bg-[#cae9ff] rounded-full p-1.5 transition-colors text-[#1b4965]">
               <X className="h-4 w-4" />
             </div>
           </button>
@@ -53,15 +53,15 @@ export function SearchBar({
 
       {/* Popular suggestions */}
       <div className="flex flex-wrap items-center gap-2 text-xs">
-        <span className="text-slate-400 font-medium flex items-center gap-1">
-          <Sparkles className="h-3.5 w-3.5 text-blue-500" />
+        <span className="text-slate-400 font-medium flex items-center gap-1 font-mono">
+          <Sparkles className="h-3.5 w-3.5 text-[#5fa8d3]" />
           Popular searches:
         </span>
         {POPULAR_SUGGESTIONS.map((tag) => (
           <button
             key={tag}
             onClick={() => onSelectSuggestion(tag)}
-            className="px-2.5 py-1 bg-white hover:bg-slate-100 text-slate-600 hover:text-slate-900 border border-slate-200/80 rounded-lg transition-colors cursor-pointer"
+            className="px-3 py-1 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] border border-[#cae9ff] rounded-full transition-colors cursor-pointer text-xs font-medium"
           >
             {tag}
           </button>

@@ -109,27 +109,27 @@ export function ProjectDetailModal({
       />
 
       {/* Modal Container */}
-      <div className="relative w-full max-w-4xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[92vh]">
+      <div className="relative w-full max-w-4xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 flex flex-col max-h-[92vh]">
         {/* Modal Top Bar */}
-        <div className="p-5 sm:p-6 bg-slate-50 text-slate-900 flex items-center justify-between border-b border-slate-200 shrink-0">
+        <div className="p-5 sm:p-6 bg-[#cae9ff]/30 text-[#1b4965] flex items-center justify-between border-b border-[#cae9ff] shrink-0">
           <div className="space-y-1">
             <div className="flex items-center gap-2">
-              <span className="text-[10px] uppercase font-bold tracking-widest text-blue-700 bg-blue-100 px-2 py-0.5 rounded border border-blue-200">
+              <span className="text-[10px] uppercase font-bold tracking-widest text-[#1b4965] bg-[#cae9ff] px-2.5 py-1 rounded-full border border-[#bee9e8] font-mono">
                 {project.fieldCategory} • {project.subDisciplineTitle}
               </span>
-              <span className="text-[11px] font-semibold text-emerald-700 flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200">
+              <span className="text-[11px] font-semibold text-emerald-700 flex items-center gap-1 bg-emerald-50 px-2 py-0.5 rounded-full border border-emerald-200">
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
                 {project.status}
               </span>
             </div>
-            <h2 className="text-xl sm:text-2xl font-bold text-slate-900 tracking-tight">
+            <h2 className="text-xl sm:text-2xl font-black text-[#1b4965] tracking-tight">
               {project.title}
             </h2>
           </div>
 
           <button
             onClick={onClose}
-            className="p-2 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-xl transition-colors cursor-pointer"
+            className="p-2 text-slate-400 hover:text-[#1b4965] hover:bg-[#cae9ff]/50 rounded-full transition-colors cursor-pointer"
             aria-label="Close modal"
           >
             <X className="h-5 w-5" />
@@ -139,15 +139,15 @@ export function ProjectDetailModal({
         {/* Modal Scrollable Body */}
         <div className="p-6 overflow-y-auto space-y-8">
           {/* INTERACTIVE LIVE FRONTEND SIMULATOR */}
-          <div className="bg-slate-50 rounded-2xl border border-slate-200 p-5 sm:p-6 text-slate-900 space-y-5 shadow-xs">
-            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-3">
+          <div className="bg-[#cae9ff]/10 rounded-2xl border border-[#cae9ff] p-5 sm:p-6 text-slate-900 space-y-5 shadow-xs">
+            <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-[#cae9ff] pb-3">
               <div className="flex items-center gap-2.5">
                 <div className="w-3 h-3 rounded-full bg-emerald-500 animate-pulse" />
-                <span className="text-xs font-mono font-bold uppercase tracking-wider text-slate-800">
+                <span className="text-xs font-mono font-bold uppercase tracking-wider text-[#1b4965]">
                   Live Interactive Frontend Demo Sandbox
                 </span>
               </div>
-              <span className="text-[11px] text-slate-500 font-mono">
+              <span className="text-[11px] text-[#62b6cb] font-mono font-bold">
                 Hosted via NextTechGen Edge
               </span>
             </div>
@@ -156,11 +156,11 @@ export function ProjectDetailModal({
             {project.previewType === "fleet-telematics" && (
               <div className="space-y-4">
                 <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 text-center">
-                  <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                  <div className="p-3 bg-white rounded-xl border border-[#cae9ff] shadow-xs">
                     <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Active Endpoints
                     </span>
-                    <div className="text-lg font-bold text-blue-600 font-mono">2,480 Nodes</div>
+                    <div className="text-lg font-bold text-[#1b4965] font-mono">2,480 Nodes</div>
                   </div>
                   <div className="p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
                     <span className="text-[10px] text-slate-500 uppercase font-mono">
@@ -189,19 +189,19 @@ export function ProjectDetailModal({
                   <div className="flex flex-wrap gap-2">
                     <button
                       onClick={() => handleSendCommand("CALIBRATE_SENSORS")}
-                      className="px-3 py-1.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-xs font-mono transition-colors cursor-pointer shadow-xs"
+                      className="px-4 py-1.5 bg-[#1b4965] hover:bg-[#102d3e] text-white rounded-full text-xs font-mono transition-colors cursor-pointer shadow-xs"
                     >
                       Trigger Auto-Calibration
                     </button>
                     <button
                       onClick={() => handleSendCommand("FLUSH_EDGE_BUFFERS")}
-                      className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-mono border border-slate-200 transition-colors cursor-pointer"
+                      className="px-4 py-1.5 bg-slate-100 hover:bg-[#cae9ff]/30 text-[#1b4965] rounded-full text-xs font-mono border border-[#cae9ff] transition-colors cursor-pointer"
                     >
                       Flush MQTT Buffer
                     </button>
                     <button
                       onClick={() => handleSendCommand("PING_FLEET_GATEWAYS")}
-                      className="px-3 py-1.5 bg-slate-100 hover:bg-slate-200 text-slate-700 rounded-lg text-xs font-mono border border-slate-200 transition-colors cursor-pointer"
+                      className="px-4 py-1.5 bg-slate-100 hover:bg-[#cae9ff]/30 text-[#1b4965] rounded-full text-xs font-mono border border-[#cae9ff] transition-colors cursor-pointer"
                     >
                       Ping All Gateways
                     </button>
@@ -242,7 +242,7 @@ export function ProjectDetailModal({
                     <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Barometric Press.
                     </span>
-                    <div className="text-lg font-bold text-blue-600 font-mono">
+                    <div className="text-lg font-bold text-[#5fa8d3] font-mono">
                       {telemetryValues.pressure} hPa
                     </div>
                   </div>
@@ -261,7 +261,7 @@ export function ProjectDetailModal({
                     <Activity className="h-4 w-4 text-emerald-600 animate-pulse" />
                     Sub-second MQTT 5.0 websocket stream active (TLS 1.3 encrypted)
                   </span>
-                  <span className="text-blue-600 font-semibold">Node: ESP32S3-7FA4</span>
+                  <span className="text-[#5fa8d3] font-semibold">Node: ESP32S3-7FA4</span>
                 </div>
               </div>
             )}
@@ -414,7 +414,7 @@ export function ProjectDetailModal({
                     <span className="text-[10px] text-slate-500 uppercase font-mono">
                       Confidence
                     </span>
-                    <div className="text-base font-bold text-blue-600 font-mono">94.8%</div>
+                    <div className="text-base font-bold text-[#5fa8d3] font-mono">94.8%</div>
                   </div>
                 </div>
               </div>
@@ -423,14 +423,14 @@ export function ProjectDetailModal({
             {/* 6. AI Multi-Agent Simulator */}
             {project.previewType === "ai-copilot" && (
               <div className="space-y-4">
-                <div className="flex items-center justify-between p-3 bg-white rounded-xl border border-slate-200 shadow-xs">
+                <div className="flex items-center justify-between p-3 bg-white rounded-xl border border-[#cae9ff] shadow-xs">
                   <span className="text-xs font-mono text-slate-700">
                     Query: &quot;Analyze gateway telemetry spikes & recommend firmware fix&quot;
                   </span>
                   <button
                     onClick={runAiWorkflow}
                     disabled={isAiRunning}
-                    className="px-3 py-1.5 bg-indigo-600 hover:bg-indigo-700 disabled:opacity-50 text-white rounded-lg text-xs font-semibold cursor-pointer shadow-xs"
+                    className="px-4 py-1.5 bg-[#1b4965] hover:bg-[#102d3e] disabled:opacity-50 text-white rounded-full text-xs font-semibold cursor-pointer shadow-xs transition-colors"
                   >
                     {isAiRunning ? "Agent Thinking..." : "Trigger Multi-Agent"}
                   </button>
@@ -449,7 +449,7 @@ export function ProjectDetailModal({
                   <div
                     className={`p-2.5 rounded-lg border ${
                       aiStep >= 2
-                        ? "bg-blue-50 border-blue-200 text-blue-900"
+                        ? "bg-[#cae9ff]/40 border-[#bee9e8] text-[#1b4965]"
                         : "bg-slate-50 border-slate-200 text-slate-400"
                     }`}
                   >
@@ -533,12 +533,12 @@ export function ProjectDetailModal({
 
           {/* Connected Twin Navigation Link */}
           {project.connectedTwin && (
-            <div className="p-5 rounded-2xl bg-blue-50 border border-blue-200 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="p-5 rounded-2xl bg-[#cae9ff]/20 border border-[#cae9ff] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div className="space-y-1">
-                <span className="text-[10px] font-bold uppercase tracking-wider text-blue-700">
+                <span className="text-[10px] font-bold uppercase tracking-wider text-[#62b6cb] font-mono">
                   Connected Cross-Field Project Twin
                 </span>
-                <h5 className="text-sm font-bold text-slate-900">
+                <h5 className="text-sm font-bold text-[#1b4965]">
                   {project.connectedTwin.projectTitle} ({project.connectedTwin.fieldName})
                 </h5>
                 <p className="text-xs text-slate-600">
@@ -549,10 +549,10 @@ export function ProjectDetailModal({
               {onSelectConnectedTwin && (
                 <button
                   onClick={() => onSelectConnectedTwin(project.connectedTwin!.projectId)}
-                  className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer shrink-0 shadow-xs"
+                  className="px-5 py-2 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors flex items-center justify-center gap-1.5 cursor-pointer shrink-0 shadow-sm shadow-[#1b4965]/20"
                 >
                   <span>Switch to Connected Twin</span>
-                  <ArrowRight className="h-3.5 w-3.5" />
+                  <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
                 </button>
               )}
             </div>
@@ -560,14 +560,14 @@ export function ProjectDetailModal({
         </div>
 
         {/* Modal Bottom Actions */}
-        <div className="p-5 bg-slate-50 border-t border-slate-200 flex items-center justify-between shrink-0">
+        <div className="p-5 bg-[#cae9ff]/10 border-t border-[#cae9ff] flex items-center justify-between shrink-0">
           <div className="flex items-center gap-2">
             {project.githubUrl && (
               <a
                 href={project.githubUrl}
                 target="_blank"
                 rel="noreferrer"
-                className="px-3.5 py-2 bg-white hover:bg-slate-100 border border-slate-200 text-slate-700 rounded-xl text-xs font-semibold transition-colors flex items-center gap-1.5"
+                className="px-4 py-2 bg-white hover:bg-[#cae9ff]/30 border border-[#cae9ff] text-[#1b4965] rounded-full text-xs font-bold transition-colors flex items-center gap-1.5"
               >
                 <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">
                 <path fillRule="evenodd" clipRule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z" />
@@ -579,7 +579,7 @@ export function ProjectDetailModal({
 
           <button
             onClick={onClose}
-            className="px-5 py-2 bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white rounded-xl text-xs font-semibold transition-colors cursor-pointer shadow-xs"
+            className="px-6 py-2 bg-[#1b4965] hover:bg-[#102d3e] active:bg-[#0c2331] text-white rounded-full text-xs font-bold transition-colors cursor-pointer shadow-sm shadow-[#1b4965]/20"
           >
             Close Demo
           </button>

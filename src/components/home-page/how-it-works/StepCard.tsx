@@ -20,20 +20,20 @@ export function StepCard({
   iconName,
 }: StepCardProps) {
   return (
-    <div className="relative bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between card-hover">
+    <div className="relative bg-white rounded-3xl border border-[#cae9ff] hover:border-[#62b6cb] p-6 sm:p-7 flex flex-col justify-between card-hover shadow-xs">
       <div>
         {/* Step Number & Icon */}
         <div className="flex items-center justify-between mb-5">
-          <span className="text-3xl font-extrabold text-slate-200 font-mono tracking-tighter">
+          <span className="text-3xl font-extrabold text-[#5fa8d3] font-mono tracking-tighter">
             {step}
           </span>
-          <div className="w-11 h-11 rounded-xl bg-blue-50 text-blue-600 flex items-center justify-center shadow-2xs">
-            <IconHelper name={iconName} className="h-5 w-5" />
+          <div className="w-12 h-12 rounded-2xl bg-[#cae9ff]/50 border border-[#bee9e8] text-[#1b4965] flex items-center justify-center shadow-2xs">
+            <IconHelper name={iconName} className="h-6 w-6 text-[#1b4965]" />
           </div>
         </div>
 
         {/* Title */}
-        <h3 className="text-lg font-bold text-slate-900 mb-2 tracking-tight">
+        <h3 className="text-xl font-bold text-[#1b4965] mb-2 tracking-tight">
           {title}
         </h3>
 
@@ -44,12 +44,11 @@ export function StepCard({
       </div>
 
       {/* Highlight Pill */}
-      <div className="mt-6 pt-4 border-t border-slate-100">
-        <span className="inline-block text-[11px] font-semibold text-blue-700 bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">
+      <div className="mt-6 pt-4 border-t border-[#cae9ff]/60">
+        <span className="inline-block text-[11px] font-bold text-[#1b4965] bg-[#cae9ff]/50 px-3 py-1 rounded-full border border-[#bee9e8]">
           {highlight}
         </span>
       </div>
     </div>
   );
 }
-

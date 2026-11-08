@@ -44,25 +44,25 @@ export function SolutionFinderModal({
       />
 
       {/* Modal Dialog */}
-      <div className="relative w-full max-w-xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[92vh]">
+      <div className="relative w-full max-w-xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 flex flex-col max-h-[92vh]">
         {/* Header */}
-        <div className="p-6 bg-slate-50 border-b border-slate-200 text-slate-900 flex items-center justify-between">
+        <div className="p-6 bg-[#cae9ff]/30 border-b border-[#cae9ff] text-[#1b4965] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white">
+            <div className="w-10 h-10 rounded-full bg-[#1b4965] flex items-center justify-center text-[#bee9e8]">
               <Sparkles className="h-5 w-5" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-blue-600">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#5fa8d3] font-mono">
                 Guided Solution Finder
               </span>
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight">
+              <h3 className="text-lg font-bold text-[#1b4965] tracking-tight">
                 Find the Right Technical Service
               </h3>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-[#1b4965] hover:bg-[#cae9ff]/50 rounded-full transition-colors cursor-pointer"
             aria-label="Close modal"
           >
             <X className="h-5 w-5" />
@@ -70,16 +70,16 @@ export function SolutionFinderModal({
         </div>
 
         {/* Step Progress Bar */}
-        <div className="px-6 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between text-xs text-slate-500 font-medium">
+        <div className="px-6 py-3 bg-[#cae9ff]/10 border-b border-[#cae9ff] flex items-center justify-between text-xs text-slate-500 font-medium">
           <span className="flex items-center gap-1.5">
-            <span className="w-5 h-5 rounded-full bg-blue-600 text-white flex items-center justify-center text-[10px] font-bold">
+            <span className="w-5 h-5 rounded-full bg-[#1b4965] text-white flex items-center justify-center text-[10px] font-bold">
               {step}
             </span>
             {step === 1 && "Select Organization Type"}
             {step === 2 && "Define Primary Objective"}
             {step === 3 && "Personalized Recommendation"}
           </span>
-          <span className="text-slate-400">Step {step} of 3</span>
+          <span className="text-slate-400 font-mono">Step {step} of 3</span>
         </div>
 
         {/* Content Body */}
@@ -88,7 +88,7 @@ export function SolutionFinderModal({
           {step === 1 && (
             <div className="space-y-4">
               <div>
-                <h4 className="text-base font-bold text-slate-900">
+                <h4 className="text-base font-bold text-[#1b4965]">
                   What type of organization are you representing?
                 </h4>
                 <p className="text-xs text-slate-500 mt-1">
@@ -101,20 +101,20 @@ export function SolutionFinderModal({
                   <button
                     key={b.id}
                     onClick={() => setBusinessType(b.id)}
-                    className={`p-3.5 rounded-xl border text-left transition-all flex items-start justify-between cursor-pointer ${
+                    className={`p-3.5 rounded-2xl border text-left transition-all flex items-start justify-between cursor-pointer ${
                       businessType === b.id
-                        ? "border-blue-600 bg-blue-50/50 shadow-xs ring-1 ring-blue-600"
-                        : "border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                        ? "border-[#5fa8d3] bg-[#cae9ff]/30 shadow-xs ring-1 ring-[#5fa8d3]"
+                        : "border-[#cae9ff] hover:border-[#62b6cb] hover:bg-slate-50"
                     }`}
                   >
                     <div>
-                      <span className="text-sm font-bold text-slate-900 block">
+                      <span className="text-sm font-bold text-[#1b4965] block">
                         {b.label}
                       </span>
                       <span className="text-xs text-slate-500">{b.desc}</span>
                     </div>
                     {businessType === b.id && (
-                      <CheckCircle2 className="h-4 w-4 text-blue-600 shrink-0 mt-0.5" />
+                      <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0 mt-0.5" />
                     )}
                   </button>
                 ))}
@@ -126,7 +126,7 @@ export function SolutionFinderModal({
           {step === 2 && (
             <div className="space-y-4">
               <div>
-                <h4 className="text-base font-bold text-slate-900">
+                <h4 className="text-base font-bold text-[#1b4965]">
                   What is your primary goal or challenge?
                 </h4>
                 <p className="text-xs text-slate-500 mt-1">
@@ -139,17 +139,17 @@ export function SolutionFinderModal({
                   <button
                     key={g.id}
                     onClick={() => setSelectedGoal(g.id)}
-                    className={`p-3 rounded-xl border text-left transition-all flex items-center justify-between cursor-pointer ${
+                    className={`p-3 rounded-2xl border text-left transition-all flex items-center justify-between cursor-pointer ${
                       selectedGoal === g.id
-                        ? "border-blue-600 bg-blue-50/50 ring-1 ring-blue-600"
-                        : "border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                        ? "border-[#5fa8d3] bg-[#cae9ff]/30 ring-1 ring-[#5fa8d3]"
+                        : "border-[#cae9ff] hover:border-[#62b6cb] hover:bg-slate-50"
                     }`}
                   >
-                    <span className="text-xs sm:text-sm font-semibold text-slate-800">
+                    <span className="text-xs sm:text-sm font-semibold text-[#1b4965]">
                       {g.label}
                     </span>
                     {selectedGoal === g.id && (
-                      <CheckCircle2 className="h-4 w-4 text-blue-600 shrink-0" />
+                      <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0" />
                     )}
                   </button>
                 ))}
@@ -164,7 +164,7 @@ export function SolutionFinderModal({
                   value={additionalNotes}
                   onChange={(e) => setAdditionalNotes(e.target.value)}
                   placeholder="e.g., We have Figma designs ready and want to launch in Q4..."
-                  className="w-full p-2.5 text-xs rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                  className="w-full p-2.5 text-xs rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                 />
               </div>
             </div>
@@ -173,13 +173,13 @@ export function SolutionFinderModal({
           {/* STEP 3: Results */}
           {step === 3 && (
             <div className="space-y-6">
-              <div className="p-4 rounded-xl bg-emerald-50 border border-emerald-200/80 flex items-start gap-3">
-                <CheckCircle2 className="h-5 w-5 text-emerald-600 shrink-0 mt-0.5" />
+              <div className="p-4 rounded-2xl bg-[#bee9e8]/30 border border-[#bee9e8] flex items-start gap-3">
+                <CheckCircle2 className="h-5 w-5 text-[#1b4965] shrink-0 mt-0.5" />
                 <div>
-                  <h5 className="text-xs font-bold uppercase tracking-wider text-emerald-900">
+                  <h5 className="text-xs font-bold uppercase tracking-wider text-[#1b4965]">
                     Recommended Primary Service
                   </h5>
-                  <p className="text-xs text-emerald-800 mt-0.5">
+                  <p className="text-xs text-slate-700 mt-0.5">
                     Based on your goal to <strong>{goalObj?.label}</strong> for a{" "}
                     <strong>{businessType}</strong>, we recommend:
                   </p>
@@ -187,16 +187,16 @@ export function SolutionFinderModal({
               </div>
 
               {/* Service Card Highlight */}
-              <div className="p-5 rounded-2xl border border-blue-200 bg-blue-50/30 space-y-4">
+              <div className="p-5 rounded-2xl border border-[#cae9ff] bg-[#cae9ff]/20 space-y-4">
                 <div className="flex items-center gap-3.5">
-                  <div className="w-12 h-12 rounded-xl bg-blue-600 text-white flex items-center justify-center">
-                    <IconHelper name={recommendedService.iconName} className="h-6 w-6" />
+                  <div className="w-12 h-12 rounded-2xl bg-[#1b4965] text-white flex items-center justify-center">
+                    <IconHelper name={recommendedService.iconName} className="h-6 w-6 text-[#bee9e8]" />
                   </div>
                   <div>
-                    <span className="text-[10px] font-bold uppercase tracking-wider text-blue-600">
+                    <span className="text-[10px] font-bold uppercase tracking-wider text-[#62b6cb] font-mono">
                       {recommendedService.category}
                     </span>
-                    <h4 className="text-xl font-bold text-slate-900">
+                    <h4 className="text-xl font-bold text-[#1b4965]">
                       {recommendedService.title}
                     </h4>
                   </div>
@@ -207,20 +207,20 @@ export function SolutionFinderModal({
                 </p>
 
                 <div>
-                  <p className="text-xs font-bold text-slate-700 mb-2">
+                  <p className="text-xs font-bold text-[#1b4965] mb-2">
                     Key Included Deliverables:
                   </p>
                   <div className="space-y-1.5">
                     {recommendedService.deliverables.slice(0, 3).map((d, i) => (
                       <div key={i} className="flex items-center gap-2 text-xs text-slate-700">
-                        <CheckCircle2 className="h-3.5 w-3.5 text-blue-600 shrink-0" />
+                        <CheckCircle2 className="h-3.5 w-3.5 text-[#5fa8d3] shrink-0" />
                         <span>{d}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
-                <div className="pt-2 flex items-center gap-4 text-xs text-slate-500">
+                <div className="pt-2 flex items-center gap-4 text-xs text-slate-500 font-mono">
                   <span>
                     Est. Turnaround: <strong>{recommendedService.turnaround_estimate}</strong>
                   </span>
@@ -235,11 +235,11 @@ export function SolutionFinderModal({
         </div>
 
         {/* Footer Actions */}
-        <div className="p-4 sm:p-6 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
+        <div className="p-4 sm:p-6 bg-[#cae9ff]/10 border-t border-[#cae9ff] flex items-center justify-between">
           {step > 1 ? (
             <button
               onClick={() => (step === 3 ? handleReset() : setStep(1))}
-              className="px-3.5 py-2 text-xs font-semibold text-slate-600 hover:text-slate-900 rounded-lg hover:bg-slate-200/60 transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="px-4 py-2 text-xs font-bold text-[#1b4965] hover:text-[#102d3e] rounded-full hover:bg-[#cae9ff]/40 transition-colors flex items-center gap-1.5 cursor-pointer"
             >
               {step === 3 ? (
                 <>
@@ -257,10 +257,10 @@ export function SolutionFinderModal({
           {step < 3 ? (
             <button
               onClick={() => setStep((s) => (s + 1) as 2 | 3)}
-              className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl shadow-xs transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center gap-1.5 cursor-pointer"
             >
               <span>Continue</span>
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-4 w-4 text-[#bee9e8]" />
             </button>
           ) : (
             <button
@@ -268,10 +268,10 @@ export function SolutionFinderModal({
                 onClose();
                 onSelectRecommendedService(recommendedService);
               }}
-              className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl shadow-md transition-colors flex items-center gap-1.5 cursor-pointer"
+              className="px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center gap-1.5 cursor-pointer"
             >
               <span>Start Project with {recommendedService.title}</span>
-              <ArrowRight className="h-4 w-4" />
+              <ArrowRight className="h-4 w-4 text-[#bee9e8]" />
             </button>
           )}
         </div>

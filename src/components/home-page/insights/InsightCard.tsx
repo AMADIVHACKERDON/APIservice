@@ -2,7 +2,7 @@
 
 import React from "react";
 import { InsightItem } from "../data/mock-data";
-import { ArrowRight, Calendar, Clock, BookOpen } from "lucide-react";
+import { ArrowRight, Calendar, Clock } from "lucide-react";
 
 interface InsightCardProps {
   insight: InsightItem;
@@ -11,21 +11,21 @@ interface InsightCardProps {
 
 export function InsightCard({ insight, onReadArticle }: InsightCardProps) {
   return (
-    <div className="bg-white rounded-2xl border border-slate-200/90 p-6 sm:p-7 flex flex-col justify-between card-hover">
+    <div className="bg-white rounded-3xl border border-[#cae9ff] hover:border-[#62b6cb] p-6 sm:p-7 flex flex-col justify-between card-hover shadow-xs group">
       <div>
         {/* Category & Read Time */}
         <div className="flex items-center justify-between text-xs mb-3.5">
-          <span className="font-bold uppercase tracking-wider text-blue-600 bg-blue-50 px-2.5 py-0.5 rounded-md border border-blue-100">
+          <span className="font-bold uppercase tracking-wider text-[#1b4965] bg-[#cae9ff]/70 px-2.5 py-0.5 rounded-full border border-[#bee9e8]">
             {insight.category}
           </span>
-          <span className="flex items-center gap-1 text-slate-400 font-medium">
+          <span className="flex items-center gap-1 text-slate-400 font-medium font-mono text-[11px]">
             <Clock className="h-3 w-3" />
             {insight.read_time}
           </span>
         </div>
 
         {/* Title */}
-        <h3 className="text-lg font-bold text-slate-900 mb-2.5 tracking-tight leading-snug group-hover:text-blue-600 transition-colors">
+        <h3 className="text-lg sm:text-xl font-bold text-[#1b4965] mb-2.5 tracking-tight leading-snug group-hover:text-[#5fa8d3] transition-colors">
           {insight.title}
         </h3>
 
@@ -39,7 +39,7 @@ export function InsightCard({ insight, onReadArticle }: InsightCardProps) {
           {insight.tags.map((t, idx) => (
             <span
               key={idx}
-              className="text-[11px] font-medium bg-slate-100 text-slate-600 px-2 py-0.5 rounded"
+              className="text-[11px] font-semibold bg-[#cae9ff]/30 text-[#1b4965] border border-[#bee9e8]/50 px-2.5 py-0.5 rounded-md"
             >
               #{t}
             </span>
@@ -48,10 +48,10 @@ export function InsightCard({ insight, onReadArticle }: InsightCardProps) {
       </div>
 
       {/* Author & Footer Action */}
-      <div className="pt-4 border-t border-slate-100 flex items-center justify-between">
+      <div className="pt-4 border-t border-[#cae9ff]/60 flex items-center justify-between">
         <div className="text-xs">
-          <p className="font-bold text-slate-900">{insight.author.name}</p>
-          <div className="flex items-center gap-1.5 text-slate-400">
+          <p className="font-bold text-[#1b4965]">{insight.author.name}</p>
+          <div className="flex items-center gap-1.5 text-slate-400 text-[11px]">
             <Calendar className="h-3 w-3" />
             <span>{insight.published_at}</span>
           </div>
@@ -59,13 +59,12 @@ export function InsightCard({ insight, onReadArticle }: InsightCardProps) {
 
         <button
           onClick={() => onReadArticle(insight)}
-          className="text-xs font-semibold text-blue-600 hover:text-blue-700 flex items-center gap-1 group cursor-pointer"
+          className="text-xs font-bold text-[#1b4965] hover:text-[#5fa8d3] flex items-center gap-1 cursor-pointer"
         >
-          <span>Read</span>
-          <ArrowRight className="h-3.5 w-3.5 group-hover:translate-x-1 transition-transform" />
+          <span>Read Brief</span>
+          <ArrowRight className="h-3.5 w-3.5 text-[#5fa8d3] group-hover:translate-x-1 transition-transform" />
         </button>
       </div>
     </div>
   );
 }
-

@@ -32,18 +32,18 @@ interface CategoryMeta {
   type: CategoryFilterType;
   label: string;
   icon: React.ComponentType<{ className?: string }>;
-  region?: string;
+  code?: string;
 }
 
 const CATEGORIES: CategoryMeta[] = [
-  { type: "All", label: "All 7 Fields", icon: LayoutGrid },
-  { type: "Web Development", label: "Web Development", icon: Globe, region: "South America" },
-  { type: "Cybersecurity", label: "Cybersecurity", icon: ShieldCheck, region: "Australia" },
-  { type: "IoT", label: "IoT", icon: Wifi, region: "Asia" },
-  { type: "Robotics", label: "Robotics", icon: Bot, region: "Africa" },
-  { type: "ML", label: "ML", icon: BarChart3, region: "Antarctica" },
-  { type: "AI", label: "AI", icon: Sparkles, region: "Europe" },
-  { type: "Hardware", label: "Embedded Hardware", icon: Layers, region: "North America" },
+  { type: "All", label: "All 7 Fields", icon: LayoutGrid, code: "00" },
+  { type: "Web Development", label: "Web Development", icon: Globe, code: "01" },
+  { type: "Cybersecurity", label: "Cybersecurity", icon: ShieldCheck, code: "02" },
+  { type: "IoT", label: "IoT", icon: Wifi, code: "03" },
+  { type: "Robotics", label: "Robotics", icon: Bot, code: "04" },
+  { type: "ML", label: "ML", icon: BarChart3, code: "05" },
+  { type: "AI", label: "AI", icon: Sparkles, code: "06" },
+  { type: "Hardware", label: "Embedded Hardware", icon: Layers, code: "07" },
 ];
 
 export function CategoryFilter({
@@ -53,7 +53,7 @@ export function CategoryFilter({
 }: CategoryFilterProps) {
   return (
     <div className="flex items-center gap-2 overflow-x-auto pb-2 scrollbar-none">
-      {CATEGORIES.map(({ type, label, icon: Icon, region }) => {
+      {CATEGORIES.map(({ type, label, icon: Icon, code }) => {
         const isActive = selectedCategory === type;
         const count = counts[type] || 0;
 
@@ -61,34 +61,34 @@ export function CategoryFilter({
           <button
             key={type}
             onClick={() => onSelectCategory(type)}
-            className={`px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold whitespace-nowrap transition-all flex items-center gap-2 cursor-pointer ${
+            className={`px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all flex items-center gap-2 cursor-pointer ${
               isActive
-                ? "bg-blue-600 text-white shadow-sm shadow-blue-500/25"
-                : "bg-white text-slate-600 hover:text-slate-900 hover:bg-slate-100 border border-slate-200/80"
+                ? "bg-[#1b4965] text-white shadow-md shadow-[#1b4965]/20"
+                : "bg-white text-[#1b4965] hover:bg-[#cae9ff]/30 border border-[#cae9ff] hover:border-[#62b6cb]"
             }`}
           >
             <Icon
               className={`h-4 w-4 ${
-                isActive ? "text-white" : "text-slate-400 group-hover:text-slate-600"
+                isActive ? "text-[#bee9e8]" : "text-[#5fa8d3]"
               }`}
             />
             <span>{label}</span>
-            {region && (
+            {code && (
               <span
-                className={`text-[9px] font-semibold px-1.5 py-0.5 rounded ${
+                className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded-full ${
                   isActive
-                    ? "bg-blue-700/80 text-blue-100"
-                    : "bg-slate-100 text-slate-500"
+                    ? "bg-[#102d3e] text-[#bee9e8]"
+                    : "bg-[#cae9ff]/60 text-[#1b4965]"
                 }`}
               >
-                {region}
+                {code}
               </span>
             )}
             <span
-              className={`text-[10px] font-bold px-1.5 py-0.5 rounded-full ${
+              className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                 isActive
-                  ? "bg-blue-700 text-blue-100"
-                  : "bg-slate-100 text-slate-500"
+                  ? "bg-[#5fa8d3] text-[#1b4965]"
+                  : "bg-[#cae9ff]/40 text-[#1b4965]"
               }`}
             >
               {count}

@@ -103,11 +103,11 @@ export function ServiceDiscoverySection({
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-3 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold">
-              <Layers className="h-3.5 w-3.5" />
+            <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
+              <Layers className="h-3.5 w-3.5 text-[#5fa8d3]" />
               The 7 Core Disciplines
             </div>
-            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
+            <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1b4965]">
               Technology Disciplines & Capabilities
             </h2>
             <p className="text-base text-slate-600">
@@ -118,9 +118,9 @@ export function ServiceDiscoverySection({
           {/* Quick Custom Request Shortcut */}
           <button
             onClick={onOpenCustomRequest}
-            className="self-start md:self-auto px-4 py-2.5 bg-white hover:bg-slate-100 text-slate-800 text-xs font-semibold rounded-xl border border-slate-200/90 shadow-2xs transition-colors flex items-center gap-2 cursor-pointer"
+            className="self-start md:self-auto px-6 py-2.5 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] text-xs font-bold rounded-full border border-[#cae9ff] shadow-xs transition-colors flex items-center gap-2 cursor-pointer"
           >
-            <PlusCircle className="h-4 w-4 text-blue-600" />
+            <PlusCircle className="h-4 w-4 text-[#5fa8d3]" />
             <span>Request Custom Solution</span>
           </button>
         </div>
@@ -149,7 +149,7 @@ export function ServiceDiscoverySection({
               <select
                 value={sortBy}
                 onChange={(e) => setSortBy(e.target.value as "recommended" | "title")}
-                className="bg-slate-50 border border-slate-200 text-slate-800 rounded-lg px-2.5 py-1 text-xs font-semibold focus:outline-none focus:border-blue-600"
+                className="bg-slate-50 border border-[#cae9ff] text-[#1b4965] rounded-full px-3 py-1 text-xs font-semibold focus:outline-none focus:border-[#5fa8d3]"
               >
                 <option value="recommended">Featured First</option>
                 <option value="title">Alphabetical (A-Z)</option>
@@ -160,25 +160,25 @@ export function ServiceDiscoverySection({
 
         {/* Active Field Highlight Banner when a specific field is filtered */}
         {activeFieldMeta && (
-          <div className="p-6 rounded-2xl border border-slate-200 bg-gradient-to-r from-white via-slate-50 to-blue-50/40 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-6">
+          <div className="p-6 rounded-3xl border border-[#cae9ff] bg-gradient-to-r from-white via-slate-50 to-[#cae9ff]/30 shadow-xs flex flex-col md:flex-row md:items-center justify-between gap-6">
             <div className="flex items-start gap-4">
-              <div className={`p-3 rounded-xl ${activeFieldMeta.accentColor.bg} ${activeFieldMeta.accentColor.text} shrink-0`}>
+              <div className={`p-3 rounded-2xl ${activeFieldMeta.accentColor.bg} ${activeFieldMeta.accentColor.text} shrink-0`}>
                 <IconHelper name={activeFieldMeta.iconName} className="h-6 w-6" />
               </div>
               <div className="space-y-1">
                 <div className="flex items-center gap-2 flex-wrap">
-                  <h3 className="text-lg font-bold text-slate-900">{activeFieldMeta.name}</h3>
-                  <span className="text-[10px] font-bold px-2 py-0.5 rounded-full bg-blue-100 text-blue-800 border border-blue-200">
+                  <h3 className="text-lg font-bold text-[#1b4965]">{activeFieldMeta.name}</h3>
+                  <span className="text-[10px] font-bold px-2.5 py-0.5 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] font-mono">
                     Target Market: {activeFieldMeta.targetMarket.region}
                   </span>
-                  <span className={`text-[10px] font-bold px-2 py-0.5 rounded-full border ${activeFieldMeta.accentColor.badge}`}>
+                  <span className={`text-[10px] font-bold px-2.5 py-0.5 rounded-full border ${activeFieldMeta.accentColor.badge}`}>
                     {activeFieldMeta.stats.value}
                   </span>
                 </div>
                 <p className="text-xs text-slate-600 max-w-2xl">{activeFieldMeta.description}</p>
-                <div className="text-[11px] text-slate-600 bg-white/80 p-2.5 rounded-xl border border-slate-200/80 max-w-2xl space-y-1 mt-1">
+                <div className="text-[11px] text-slate-600 bg-white/80 p-3 rounded-2xl border border-[#cae9ff] max-w-2xl space-y-1 mt-1">
                   <p>
-                    <strong className="text-slate-800">Target Audience Focus: </strong>
+                    <strong className="text-[#1b4965]">Target Audience Focus: </strong>
                     <span>{activeFieldMeta.targetMarket.focus}</span>
                   </p>
                   <p className="text-slate-500">
@@ -186,27 +186,27 @@ export function ServiceDiscoverySection({
                     <span>{activeFieldMeta.targetMarket.strategicValue}</span>
                   </p>
                 </div>
-                <p className="text-[11px] text-blue-600 font-medium pt-1">
-                  💡 <span className="font-semibold">IoT & System Link:</span> {activeFieldMeta.bridgeToIoT}
+                <p className="text-[11px] text-[#5fa8d3] font-medium pt-1 font-mono">
+                  💡 <span className="font-semibold text-[#1b4965]">IoT & System Link:</span> {activeFieldMeta.bridgeToIoT}
                 </p>
               </div>
             </div>
 
             <button
               onClick={scrollToProjects}
-              className="shrink-0 px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center gap-2 cursor-pointer shadow-xs self-start md:self-center"
+              className="shrink-0 px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors flex items-center gap-2 cursor-pointer shadow-sm shadow-[#1b4965]/20 self-start md:self-center"
             >
               <span>See Hosted Projects in {activeFieldMeta.shortTitle}</span>
-              <ArrowRight className="h-3.5 w-3.5" />
+              <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
             </button>
           </div>
         )}
 
         {/* Results Metadata */}
-        <div className="flex items-center justify-between text-xs text-slate-500 px-1">
+        <div className="flex items-center justify-between text-xs text-slate-500 px-1 font-mono">
           <span>
-            Showing <strong className="text-slate-900 font-semibold">{filteredServices.length}</strong> of{" "}
-            <strong className="text-slate-900 font-semibold">{SERVICES_CATALOG.length}</strong> sub-disciplines
+            Showing <strong className="text-[#1b4965] font-semibold">{filteredServices.length}</strong> of{" "}
+            <strong className="text-[#1b4965] font-semibold">{SERVICES_CATALOG.length}</strong> sub-disciplines
             {selectedCategory !== "All" && ` under ${selectedCategory}`}
             {searchQuery && ` matching "${searchQuery}"`}
           </span>
@@ -214,7 +214,7 @@ export function ServiceDiscoverySection({
           {(searchQuery || selectedCategory !== "All") && (
             <button
               onClick={handleClearFilters}
-              className="text-blue-600 font-semibold hover:underline cursor-pointer"
+              className="text-[#5fa8d3] font-bold hover:underline cursor-pointer"
             >
               Show all 7 fields
             </button>
@@ -235,26 +235,26 @@ export function ServiceDiscoverySection({
           </div>
         ) : (
           /* Empty State */
-          <div className="bg-white rounded-2xl border border-dashed border-slate-300 p-12 text-center max-w-lg mx-auto space-y-4">
-            <div className="w-12 h-12 rounded-full bg-slate-100 text-slate-400 mx-auto flex items-center justify-center">
-              <Sparkles className="h-6 w-6" />
+          <div className="bg-white rounded-3xl border border-dashed border-[#cae9ff] p-12 text-center max-w-lg mx-auto space-y-4">
+            <div className="w-12 h-12 rounded-full bg-[#cae9ff]/30 text-[#1b4965] mx-auto flex items-center justify-center">
+              <Sparkles className="h-6 w-6 text-[#5fa8d3]" />
             </div>
-            <h3 className="text-lg font-bold text-slate-900">
+            <h3 className="text-lg font-bold text-[#1b4965]">
               No matching capabilities found
             </h3>
             <p className="text-xs text-slate-500 leading-relaxed">
-              We couldn't find a discipline matching &ldquo;{searchQuery}&rdquo;. You can submit a custom project request or reset your filters.
+              We couldn&apos;t find a discipline matching &ldquo;{searchQuery}&rdquo;. You can submit a custom project request or reset your filters.
             </p>
             <div className="flex items-center justify-center gap-3 pt-2">
               <button
                 onClick={handleClearFilters}
-                className="px-4 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+                className="px-5 py-2 bg-slate-100 hover:bg-slate-200 text-slate-800 text-xs font-bold rounded-full transition-colors cursor-pointer"
               >
                 Clear Filters
               </button>
               <button
                 onClick={onOpenCustomRequest}
-                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors cursor-pointer"
+                className="px-6 py-2 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors cursor-pointer shadow-sm shadow-[#1b4965]/20"
               >
                 Submit Custom Request
               </button>

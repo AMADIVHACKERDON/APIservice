@@ -10,17 +10,17 @@ export default function CaseStudiesPage() {
   const { openProjectModal } = useModals();
 
   return (
-    <div className="py-12 md:py-16 space-y-8">
+    <div className="py-12 md:py-16 space-y-8 bg-white text-[#1b4965]">
       <div className="container-custom">
         {/* Page Hero Header */}
-        <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold">
-            <Briefcase className="h-3.5 w-3.5" />
+        <div className="max-w-3xl space-y-5">
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
+            <Briefcase className="h-3.5 w-3.5 text-[#5fa8d3]" />
             <span>Proven Engineering Impact</span>
           </div>
-          <h1 className="text-4xl sm:text-5xl font-extrabold tracking-tight text-slate-900 leading-tight">
-            Case Studies &{" "}
-            <span className="text-blue-600">Enterprise Deployments</span>
+          <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black tracking-tight text-[#1b4965] leading-tight">
+            Case Studies &amp;{" "}
+            <span className="text-[#5fa8d3]">Enterprise Deployments</span>
           </h1>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
             Discover how The NextTechGen Foundation architects production web platforms, low-latency telemetry gateways, autonomous robotics fleets, and zero-trust security postures for our partners.
@@ -29,14 +29,14 @@ export default function CaseStudiesPage() {
           <div className="flex flex-wrap gap-3 pt-2">
             <button
               onClick={() => openProjectModal(null)}
-              className="px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold rounded-xl shadow-md shadow-blue-500/20 transition-all flex items-center gap-2 cursor-pointer"
+              className="px-7 py-3 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center gap-2 cursor-pointer"
             >
               <span>Commission a Similar Solution</span>
-              <ArrowRight className="h-3.5 w-3.5" />
+              <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
             </button>
             <Link
               href="/projects"
-              className="px-5 py-2.5 bg-white hover:bg-slate-50 text-slate-700 border border-slate-300 text-xs font-semibold rounded-xl transition-all flex items-center gap-2"
+              className="px-7 py-3 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] border border-[#bee9e8] text-xs font-bold rounded-full transition-all flex items-center gap-2"
             >
               <span>Explore Live Hosted Projects</span>
             </Link>

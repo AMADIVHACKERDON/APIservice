@@ -123,25 +123,25 @@ export function ProjectRequestModal({
       />
 
       {/* Modal Card */}
-      <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 flex flex-col max-h-[94vh]">
+      <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 flex flex-col max-h-[94vh]">
         {/* Top Header */}
-        <div className="p-5 sm:p-6 bg-slate-50 border-b border-slate-200 text-slate-900 flex items-center justify-between">
+        <div className="p-5 sm:p-6 bg-[#cae9ff]/30 border-b border-[#cae9ff] text-[#1b4965] flex items-center justify-between">
           <div className="flex items-center gap-3">
-            <div className="w-10 h-10 rounded-xl bg-blue-600 flex items-center justify-center text-white shadow-xs">
+            <div className="w-10 h-10 rounded-full bg-[#1b4965] flex items-center justify-center text-[#bee9e8] shadow-xs">
               <Layers className="h-5 w-5" />
             </div>
             <div>
-              <span className="text-[10px] font-bold uppercase tracking-widest text-blue-600">
+              <span className="text-[10px] font-bold uppercase tracking-widest text-[#5fa8d3] font-mono">
                 Guided Project Brief
               </span>
-              <h3 className="text-lg font-bold text-slate-900 tracking-tight">
+              <h3 className="text-lg font-bold text-[#1b4965] tracking-tight">
                 {currentStep === 7 ? "Request Submitted" : "Define Your Service Requirements"}
               </h3>
             </div>
           </div>
           <button
             onClick={handleResetAndClose}
-            className="p-1.5 text-slate-400 hover:text-slate-700 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-[#1b4965] hover:bg-[#cae9ff]/50 rounded-full transition-colors cursor-pointer"
             aria-label="Close brief"
           >
             <X className="h-5 w-5" />
@@ -150,12 +150,12 @@ export function ProjectRequestModal({
 
         {/* Step Indicator (Steps 1 to 6) */}
         {currentStep <= 6 && (
-          <div className="px-6 py-3 bg-slate-50 border-b border-slate-200 flex items-center justify-between text-xs font-semibold text-slate-600">
+          <div className="px-6 py-3 bg-[#cae9ff]/10 border-b border-[#cae9ff] flex items-center justify-between text-xs font-semibold text-slate-600">
             <div className="flex items-center gap-2">
-              <span className="w-5 h-5 rounded-full bg-blue-600 text-white flex items-center justify-center text-[10px]">
+              <span className="w-5 h-5 rounded-full bg-[#1b4965] text-white flex items-center justify-center text-[10px] font-bold">
                 {currentStep}
               </span>
-              <span>
+              <span className="text-[#1b4965]">
                 {currentStep === 1 && "Select Service Discipline"}
                 {currentStep === 2 && "Project Goals & Scope"}
                 {currentStep === 3 && "Technical Requirements"}
@@ -193,58 +193,58 @@ export function ProjectRequestModal({
                       setServiceId(svc.id);
                       setIsCustomService(false);
                     }}
-                    className={`p-3 rounded-xl border text-left transition-all flex items-center justify-between cursor-pointer ${
+                    className={`p-3 rounded-2xl border text-left transition-all flex items-center justify-between cursor-pointer ${
                       serviceId === svc.id && !isCustomService
-                        ? "border-blue-600 bg-blue-50/60 shadow-xs ring-1 ring-blue-600"
-                        : "border-slate-200 hover:border-slate-300 hover:bg-slate-50"
+                        ? "border-[#5fa8d3] bg-[#cae9ff]/30 shadow-xs ring-1 ring-[#5fa8d3]"
+                        : "border-[#cae9ff] hover:border-[#62b6cb] hover:bg-slate-50"
                     }`}
                   >
                     <div className="flex items-center gap-2.5">
-                      <div className="w-8 h-8 rounded-lg bg-blue-100 text-blue-700 flex items-center justify-center shrink-0">
-                        <IconHelper name={svc.iconName} className="h-4 w-4" />
+                      <div className="w-8 h-8 rounded-xl bg-[#cae9ff] text-[#1b4965] flex items-center justify-center shrink-0">
+                        <IconHelper name={svc.iconName} className="h-4 w-4 text-[#5fa8d3]" />
                       </div>
                       <div>
-                        <div className="text-xs font-bold text-slate-900 leading-tight">
+                        <div className="text-xs font-bold text-[#1b4965] leading-tight">
                           {svc.title}
                         </div>
-                        <span className="text-[10px] text-slate-400 font-medium">
+                        <span className="text-[10px] text-[#62b6cb] font-semibold font-mono">
                           {svc.category}
                         </span>
                       </div>
                     </div>
                     {serviceId === svc.id && !isCustomService && (
-                      <CheckCircle2 className="h-4 w-4 text-blue-600 shrink-0" />
+                      <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0" />
                     )}
                   </button>
                 ))}
               </div>
 
               {/* Custom option */}
-              <div className="pt-2 border-t border-slate-100">
+              <div className="pt-2 border-t border-[#cae9ff]/60">
                 <button
                   type="button"
                   onClick={() => setIsCustomService(true)}
-                  className={`w-full p-3 rounded-xl border text-left transition-all flex items-center justify-between cursor-pointer ${
+                  className={`w-full p-3 rounded-2xl border text-left transition-all flex items-center justify-between cursor-pointer ${
                     isCustomService
-                      ? "border-blue-600 bg-blue-50/60 ring-1 ring-blue-600"
-                      : "border-slate-200 hover:bg-slate-50"
+                      ? "border-[#5fa8d3] bg-[#cae9ff]/30 ring-1 ring-[#5fa8d3]"
+                      : "border-[#cae9ff] hover:bg-slate-50"
                   }`}
                 >
                   <div className="flex items-center gap-2.5">
-                    <div className="w-8 h-8 rounded-lg bg-purple-100 text-purple-700 flex items-center justify-center shrink-0">
-                      <Sparkles className="h-4 w-4" />
+                    <div className="w-8 h-8 rounded-xl bg-[#bee9e8] text-[#1b4965] flex items-center justify-center shrink-0">
+                      <Sparkles className="h-4 w-4 text-[#1b4965]" />
                     </div>
                     <div>
-                      <div className="text-xs font-bold text-slate-900">
+                      <div className="text-xs font-bold text-[#1b4965]">
                         Custom Multi-Disciplinary Service
                       </div>
-                      <span className="text-[10px] text-slate-400">
+                      <span className="text-[10px] text-slate-500 font-mono">
                         Need web + AI + cloud design in one combined project
                       </span>
                     </div>
                   </div>
                   {isCustomService && (
-                    <CheckCircle2 className="h-4 w-4 text-blue-600 shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0" />
                   )}
                 </button>
 
@@ -255,7 +255,7 @@ export function ProjectRequestModal({
                       placeholder="e.g., Full stack AI platform with mobile companion app..."
                       value={customServiceName}
                       onChange={(e) => setCustomServiceName(e.target.value)}
-                      className="w-full p-2.5 text-xs rounded-xl border border-blue-300 focus:outline-none focus:ring-2 focus:ring-blue-500/20"
+                      className="w-full p-2.5 text-xs rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                     />
                   </div>
                 )}
@@ -284,7 +284,7 @@ export function ProjectRequestModal({
                   placeholder="e.g., Customer Portal Redesign or Real-Time Dispatch System"
                   value={projectTitle}
                   onChange={(e) => setProjectTitle(e.target.value)}
-                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                 />
               </div>
 
@@ -297,7 +297,7 @@ export function ProjectRequestModal({
                   placeholder="Describe your current bottleneck, business objective, or the user experience you want to create..."
                   value={projectGoals}
                   onChange={(e) => setProjectGoals(e.target.value)}
-                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600 leading-relaxed"
+                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3] leading-relaxed"
                 />
               </div>
 
@@ -316,10 +316,10 @@ export function ProjectRequestModal({
                         key={st.id}
                         type="button"
                         onClick={() => setProjectType(st.id as any)}
-                        className={`w-full text-left p-2 rounded-lg text-xs font-medium border cursor-pointer ${
+                        className={`w-full text-left p-2 rounded-xl text-xs font-medium border cursor-pointer transition-all ${
                           projectType === st.id
-                            ? "border-blue-600 bg-blue-50/50 text-blue-800"
-                            : "border-slate-200 text-slate-700 hover:bg-slate-50"
+                            ? "border-[#5fa8d3] bg-[#cae9ff]/30 text-[#1b4965]"
+                            : "border-[#cae9ff] text-slate-700 hover:bg-slate-50"
                         }`}
                       >
                         {st.label}
@@ -337,7 +337,7 @@ export function ProjectRequestModal({
                     placeholder="e.g., B2B clients, internal staff, mobile consumers"
                     value={targetAudience}
                     onChange={(e) => setTargetAudience(e.target.value)}
-                    className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                    className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                   />
                 </div>
               </div>
@@ -348,12 +348,12 @@ export function ProjectRequestModal({
           {currentStep === 3 && (
             <div className="space-y-4">
               <div>
-                <h4 className="text-base font-bold text-slate-900">
+                <h4 className="text-base font-bold text-[#1b4965]">
                   Required Features & Specifications
                 </h4>
                 <p className="text-xs text-slate-500 mt-1">
                   Select the key modules you anticipate needing for{" "}
-                  <strong>{isCustomService ? "Custom Request" : currentService.title}</strong>.
+                  <strong className="text-[#1b4965]">{isCustomService ? "Custom Request" : currentService.title}</strong>.
                 </p>
               </div>
 
@@ -378,15 +378,15 @@ export function ProjectRequestModal({
                         key={feat}
                         type="button"
                         onClick={() => toggleFeature(feat)}
-                        className={`p-2.5 rounded-xl border text-left text-xs font-medium flex items-center justify-between cursor-pointer transition-colors ${
+                        className={`p-2.5 rounded-2xl border text-left text-xs font-medium flex items-center justify-between cursor-pointer transition-colors ${
                           isChecked
-                            ? "border-blue-600 bg-blue-50/60 text-blue-900"
-                            : "border-slate-200 hover:bg-slate-50 text-slate-700"
+                            ? "border-[#5fa8d3] bg-[#cae9ff]/30 text-[#1b4965]"
+                            : "border-[#cae9ff] hover:bg-slate-50 text-slate-700"
                         }`}
                       >
                         <span>{feat}</span>
                         {isChecked && (
-                          <CheckCircle2 className="h-4 w-4 text-blue-600 shrink-0 ml-2" />
+                          <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0 ml-2" />
                         )}
                       </button>
                     );
@@ -403,7 +403,7 @@ export function ProjectRequestModal({
                   placeholder="e.g., Must integrate with existing PostgreSQL DB, host on AWS, or comply with specific API specs..."
                   value={technicalNotes}
                   onChange={(e) => setTechnicalNotes(e.target.value)}
-                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                  className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                 />
               </div>
             </div>
@@ -413,7 +413,7 @@ export function ProjectRequestModal({
           {currentStep === 4 && (
             <div className="space-y-4">
               <div>
-                <h4 className="text-base font-bold text-slate-900">
+                <h4 className="text-base font-bold text-[#1b4965]">
                   Budget & Timeline Parameters
                 </h4>
                 <p className="text-xs text-slate-500 mt-1">
@@ -438,10 +438,10 @@ export function ProjectRequestModal({
                       key={range}
                       type="button"
                       onClick={() => setBudgetRange(range)}
-                      className={`p-2.5 rounded-xl border text-center text-xs font-bold transition-colors cursor-pointer ${
+                      className={`p-2.5 rounded-full border text-center text-xs font-bold transition-colors cursor-pointer ${
                         budgetRange === range
-                          ? "border-blue-600 bg-blue-600 text-white shadow-xs"
-                          : "border-slate-200 hover:bg-slate-50 text-slate-800"
+                          ? "border-[#1b4965] bg-[#1b4965] text-white shadow-xs"
+                          : "border-[#cae9ff] hover:bg-[#cae9ff]/20 text-[#1b4965]"
                       }`}
                     >
                       {range}
@@ -452,13 +452,13 @@ export function ProjectRequestModal({
 
               <div className="grid sm:grid-cols-2 gap-3 pt-2">
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                  <label className="block text-xs font-semibold text-slate-700 mb-1.5 font-mono">
                     Target Timeframe
                   </label>
                   <select
                     value={timelineTarget}
                     onChange={(e) => setTimelineTarget(e.target.value)}
-                    className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-slate-200 bg-white font-medium text-slate-800 focus:outline-none focus:border-blue-600"
+                    className="w-full p-2.5 text-xs sm:text-sm rounded-xl border border-[#cae9ff] bg-white font-medium text-[#1b4965] focus:outline-none focus:border-[#5fa8d3]"
                   >
                     <option value="Under 4 weeks">Under 4 weeks (Fast-track MVP)</option>
                     <option value="1 - 2 months">1 - 2 months (Standard sprint)</option>
@@ -468,7 +468,7 @@ export function ProjectRequestModal({
                 </div>
 
                 <div>
-                  <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                  <label className="block text-xs font-semibold text-slate-700 mb-1.5 font-mono">
                     Project Urgency
                   </label>
                   <div className="grid grid-cols-3 gap-1.5">
@@ -477,10 +477,10 @@ export function ProjectRequestModal({
                         key={urg}
                         type="button"
                         onClick={() => setUrgency(urg)}
-                        className={`py-2 rounded-lg text-xs font-semibold uppercase tracking-wider border cursor-pointer ${
+                        className={`py-2 rounded-full text-xs font-bold uppercase tracking-wider border cursor-pointer transition-colors ${
                           urgency === urg
-                            ? "border-blue-600 bg-blue-50 text-blue-700"
-                            : "border-slate-200 text-slate-600 hover:bg-slate-50"
+                            ? "border-[#5fa8d3] bg-[#cae9ff] text-[#1b4965]"
+                            : "border-[#cae9ff] text-slate-600 hover:bg-slate-50"
                         }`}
                       >
                         {urg}
@@ -517,7 +517,7 @@ export function ProjectRequestModal({
                       placeholder="Alex Taylor"
                       value={fullName}
                       onChange={(e) => setFullName(e.target.value)}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                     />
                   </div>
                 </div>
@@ -534,7 +534,7 @@ export function ProjectRequestModal({
                       placeholder="alex@company.com"
                       value={email}
                       onChange={(e) => setEmail(e.target.value)}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                     />
                   </div>
                 </div>
@@ -552,7 +552,7 @@ export function ProjectRequestModal({
                       placeholder="TechCorp Global"
                       value={company}
                       onChange={(e) => setCompany(e.target.value)}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                     />
                   </div>
                 </div>
@@ -568,14 +568,14 @@ export function ProjectRequestModal({
                       placeholder="+1 (555) 000-1234"
                       value={phone}
                       onChange={(e) => setPhone(e.target.value)}
-                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-slate-200 focus:outline-none focus:border-blue-600"
+                      className="w-full pl-9 pr-3 py-2 text-xs sm:text-sm rounded-xl border border-[#cae9ff] focus:outline-none focus:border-[#5fa8d3]"
                     />
                   </div>
                 </div>
               </div>
 
               <div>
-                <label className="block text-xs font-semibold text-slate-700 mb-1.5">
+                <label className="block text-xs font-semibold text-slate-700 mb-1.5 font-mono">
                   Preferred Communication Channel
                 </label>
                 <div className="grid grid-cols-3 gap-2">
@@ -588,10 +588,10 @@ export function ProjectRequestModal({
                       key={ch.id}
                       type="button"
                       onClick={() => setPreferredContact(ch.id as any)}
-                      className={`py-2 rounded-xl text-xs font-semibold border cursor-pointer ${
+                      className={`py-2 rounded-full text-xs font-bold border cursor-pointer transition-colors ${
                         preferredContact === ch.id
-                          ? "border-blue-600 bg-blue-50 text-blue-800"
-                          : "border-slate-200 text-slate-700 hover:bg-slate-50"
+                          ? "border-[#5fa8d3] bg-[#cae9ff] text-[#1b4965]"
+                          : "border-[#cae9ff] text-slate-700 hover:bg-slate-50"
                       }`}
                     >
                       {ch.label}
@@ -606,7 +606,7 @@ export function ProjectRequestModal({
           {currentStep === 6 && (
             <div className="space-y-5">
               <div>
-                <h4 className="text-base font-bold text-slate-900">
+                <h4 className="text-base font-bold text-[#1b4965]">
                   Review Your Project Request
                 </h4>
                 <p className="text-xs text-slate-500 mt-1">
@@ -614,11 +614,11 @@ export function ProjectRequestModal({
                 </p>
               </div>
 
-              <div className="p-4 rounded-xl bg-slate-50 border border-slate-200/90 text-xs space-y-3.5">
-                <div className="flex justify-between items-center pb-2 border-b border-slate-200">
-                  <span className="text-slate-500">Service Category:</span>
+              <div className="p-4 rounded-2xl bg-[#cae9ff]/20 border border-[#cae9ff] text-xs space-y-3.5">
+                <div className="flex justify-between items-center pb-2 border-b border-[#cae9ff]/60">
+                  <span className="text-slate-500 font-mono">Service Category:</span>
                   <div className="flex items-center gap-2">
-                    <span className="font-bold text-slate-900">
+                    <span className="font-bold text-[#1b4965]">
                       {isCustomService
                         ? customServiceName || "Custom Multi-Service Request"
                         : currentService.title}
@@ -626,39 +626,39 @@ export function ProjectRequestModal({
                     <button
                       type="button"
                       onClick={() => setCurrentStep(1)}
-                      className="text-blue-600 underline font-semibold cursor-pointer"
+                      className="text-[#5fa8d3] underline font-bold cursor-pointer"
                     >
                       Edit
                     </button>
                   </div>
                 </div>
 
-                <div className="flex justify-between items-center pb-2 border-b border-slate-200">
-                  <span className="text-slate-500">Project Goals:</span>
+                <div className="flex justify-between items-center pb-2 border-b border-[#cae9ff]/60">
+                  <span className="text-slate-500 font-mono">Project Goals:</span>
                   <div className="flex items-center gap-2">
-                    <span className="font-medium text-slate-900 line-clamp-1 max-w-[200px]">
+                    <span className="font-medium text-[#1b4965] line-clamp-1 max-w-[200px]">
                       {projectTitle || "Not specified"}
                     </span>
                     <button
                       type="button"
                       onClick={() => setCurrentStep(2)}
-                      className="text-blue-600 underline font-semibold cursor-pointer"
+                      className="text-[#5fa8d3] underline font-bold cursor-pointer"
                     >
                       Edit
                     </button>
                   </div>
                 </div>
 
-                <div className="flex justify-between items-center pb-2 border-b border-slate-200">
-                  <span className="text-slate-500">Budget & Timeline:</span>
+                <div className="flex justify-between items-center pb-2 border-b border-[#cae9ff]/60">
+                  <span className="text-slate-500 font-mono">Budget & Timeline:</span>
                   <div className="flex items-center gap-2">
-                    <span className="font-medium text-slate-900">
+                    <span className="font-medium text-[#1b4965]">
                       {budgetRange} ({timelineTarget})
                     </span>
                     <button
                       type="button"
                       onClick={() => setCurrentStep(4)}
-                      className="text-blue-600 underline font-semibold cursor-pointer"
+                      className="text-[#5fa8d3] underline font-bold cursor-pointer"
                     >
                       Edit
                     </button>
@@ -666,15 +666,15 @@ export function ProjectRequestModal({
                 </div>
 
                 <div className="flex justify-between items-center">
-                  <span className="text-slate-500">Contact:</span>
+                  <span className="text-slate-500 font-mono">Contact:</span>
                   <div className="flex items-center gap-2">
-                    <span className="font-medium text-slate-900">
+                    <span className="font-medium text-[#1b4965]">
                       {fullName || "Client"} ({email || "Email provided"})
                     </span>
                     <button
                       type="button"
                       onClick={() => setCurrentStep(5)}
-                      className="text-blue-600 underline font-semibold cursor-pointer"
+                      className="text-[#5fa8d3] underline font-bold cursor-pointer"
                     >
                       Edit
                     </button>
@@ -688,7 +688,7 @@ export function ProjectRequestModal({
                   id="confirm-acc"
                   checked={accuracyConfirmed}
                   onChange={(e) => setAccuracyConfirmed(e.target.checked)}
-                  className="mt-0.5 rounded text-blue-600 focus:ring-blue-500 cursor-pointer"
+                  className="mt-0.5 rounded text-[#1b4965] focus:ring-[#5fa8d3] cursor-pointer"
                 />
                 <label
                   htmlFor="confirm-acc"
@@ -703,15 +703,15 @@ export function ProjectRequestModal({
           {/* STEP 7: Confirmation Screen */}
           {currentStep === 7 && (
             <div className="text-center py-6 space-y-5">
-              <div className="w-16 h-16 rounded-full bg-emerald-100 text-emerald-600 flex items-center justify-center mx-auto shadow-xs">
-                <CheckCircle2 className="h-9 w-9" />
+              <div className="w-16 h-16 rounded-full bg-[#bee9e8]/50 text-[#1b4965] border border-[#bee9e8] flex items-center justify-center mx-auto shadow-xs">
+                <CheckCircle2 className="h-9 w-9 text-[#5fa8d3]" />
               </div>
 
               <div className="space-y-1.5">
-                <span className="text-xs font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-3 py-1 rounded-full border border-emerald-100">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#1b4965] bg-[#cae9ff] px-3.5 py-1 rounded-full border border-[#bee9e8] font-mono">
                   Request Successfully Recorded
                 </span>
-                <h4 className="text-2xl font-extrabold text-slate-900">
+                <h4 className="text-2xl font-black text-[#1b4965]">
                   Your Project Brief is in Triage
                 </h4>
                 <p className="text-xs sm:text-sm text-slate-600 max-w-md mx-auto leading-relaxed">
@@ -719,14 +719,14 @@ export function ProjectRequestModal({
                 </p>
               </div>
 
-              <div className="p-5 rounded-2xl bg-slate-50 border border-slate-200/90 text-left text-xs max-w-md mx-auto space-y-2.5">
+              <div className="p-5 rounded-2xl bg-[#cae9ff]/20 border border-[#cae9ff] text-left text-xs max-w-md mx-auto space-y-2.5 font-mono">
                 <div className="flex justify-between">
                   <span className="text-slate-500">Project Reference:</span>
-                  <span className="font-mono font-bold text-slate-900">{mockReference}</span>
+                  <span className="font-bold text-[#1b4965]">{mockReference}</span>
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Requested Discipline:</span>
-                  <span className="font-semibold text-slate-900">
+                  <span className="font-semibold text-[#1b4965]">
                     {isCustomService
                       ? customServiceName || "Custom Service"
                       : currentService.title}
@@ -734,14 +734,14 @@ export function ProjectRequestModal({
                 </div>
                 <div className="flex justify-between">
                   <span className="text-slate-500">Expected Response:</span>
-                  <span className="font-semibold text-emerald-700">Within 24 business hours</span>
+                  <span className="font-semibold text-[#5fa8d3]">Within 24 business hours</span>
                 </div>
               </div>
 
               <div className="flex flex-col sm:flex-row items-center justify-center gap-3 pt-3">
                 <button
                   onClick={handleResetAndClose}
-                  className="w-full sm:w-auto px-5 py-2.5 bg-white hover:bg-slate-100 text-slate-800 text-xs font-semibold rounded-xl border border-slate-300 transition-colors cursor-pointer"
+                  className="w-full sm:w-auto px-6 py-2.5 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] text-xs font-bold rounded-full border border-[#cae9ff] transition-colors cursor-pointer"
                 >
                   Back to Services
                 </button>
@@ -751,9 +751,9 @@ export function ProjectRequestModal({
                       handleResetAndClose();
                       onOpenConsultation();
                     }}
-                    className="w-full sm:w-auto px-5 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors flex items-center justify-center gap-1.5 cursor-pointer"
+                    className="w-full sm:w-auto px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors flex items-center justify-center gap-1.5 cursor-pointer shadow-md shadow-[#1b4965]/20"
                   >
-                    <Calendar className="h-4 w-4" />
+                    <Calendar className="h-4 w-4 text-[#bee9e8]" />
                     <span>Book Immediate Consultation</span>
                   </button>
                 )}
@@ -764,12 +764,12 @@ export function ProjectRequestModal({
 
         {/* Footer Navigation Buttons (Steps 1 to 6) */}
         {currentStep <= 6 && (
-          <div className="p-4 sm:p-6 bg-slate-50 border-t border-slate-200 flex items-center justify-between">
+          <div className="p-4 sm:p-6 bg-[#cae9ff]/10 border-t border-[#cae9ff] flex items-center justify-between">
             {currentStep > 1 ? (
               <button
                 type="button"
                 onClick={handleBack}
-                className="px-4 py-2.5 text-xs font-semibold text-slate-600 hover:text-slate-900 rounded-xl hover:bg-slate-200/60 transition-colors flex items-center gap-1.5 cursor-pointer"
+                className="px-5 py-2.5 text-xs font-bold text-[#1b4965] hover:text-[#102d3e] rounded-full hover:bg-[#cae9ff]/40 transition-colors flex items-center gap-1.5 cursor-pointer"
               >
                 <ArrowLeft className="h-4 w-4" />
                 <span>Back</span>
@@ -782,7 +782,7 @@ export function ProjectRequestModal({
               type="button"
               disabled={isSubmitting || (currentStep === 6 && !accuracyConfirmed)}
               onClick={handleNext}
-              className={`px-6 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-semibold rounded-xl shadow-md transition-all flex items-center gap-1.5 cursor-pointer ${
+              className={`px-7 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs sm:text-sm font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center gap-1.5 cursor-pointer ${
                 isSubmitting ? "opacity-75 cursor-not-allowed" : ""
               }`}
             >
@@ -791,12 +791,12 @@ export function ProjectRequestModal({
               ) : currentStep === 6 ? (
                 <>
                   <span>Submit Project Request</span>
-                  <Send className="h-4 w-4" />
+                  <Send className="h-4 w-4 text-[#bee9e8]" />
                 </>
               ) : (
                 <>
                   <span>Continue</span>
-                  <ArrowRight className="h-4 w-4" />
+                  <ArrowRight className="h-4 w-4 text-[#bee9e8]" />
                 </>
               )}
             </button>

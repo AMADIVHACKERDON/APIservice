@@ -10,17 +10,17 @@ export function InsightsSection() {
 
   return (
     <>
-      <section id="insights" className="py-20 md:py-24 bg-slate-50/50 border-t border-slate-200/80">
+      <section id="insights" className="py-20 md:py-24 bg-[#cae9ff]/15 border-t border-[#cae9ff]">
         <div className="container-custom space-y-12">
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
-            <div className="space-y-3 max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-blue-100/70 text-blue-700 text-xs font-semibold">
-                <BookOpen className="h-3.5 w-3.5" />
-                Knowledge Base & Insights
+            <div className="space-y-4 max-w-2xl">
+              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
+                <BookOpen className="h-3.5 w-3.5 text-[#5fa8d3]" />
+                <span>Knowledge Base &amp; Insights</span>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-slate-900">
-                Engineering Insights & Architecture Guides
+              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-[#1b4965]">
+                Engineering Insights &amp; Architecture Guides
               </h2>
               <p className="text-base text-slate-600">
                 Practical perspectives on artificial intelligence, cloud architectures, and modern product engineering.
@@ -45,60 +45,59 @@ export function InsightsSection() {
       {activeArticle && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
           <div
-            className="fixed inset-0 bg-slate-900/60 backdrop-blur-xs transition-opacity"
+            className="fixed inset-0 bg-[#1b4965]/60 backdrop-blur-xs transition-opacity"
             onClick={() => setActiveArticle(null)}
           />
-          <div className="relative w-full max-w-2xl bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden z-10 max-h-[88vh] flex flex-col">
-            <div className="p-6 bg-slate-50 border-b border-slate-200 flex items-start justify-between">
+          <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 max-h-[88vh] flex flex-col">
+            <div className="p-6 bg-[#cae9ff]/20 border-b border-[#cae9ff] flex items-start justify-between">
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#62b6cb]">
                   {activeArticle.category}
                 </span>
-                <h3 className="text-xl font-bold tracking-tight text-slate-900 mt-1">
+                <h3 className="text-xl font-bold tracking-tight text-[#1b4965] mt-1">
                   {activeArticle.title}
                 </h3>
               </div>
               <button
                 onClick={() => setActiveArticle(null)}
-                className="p-1.5 text-slate-500 hover:text-slate-900 hover:bg-slate-200/60 rounded-lg transition-colors cursor-pointer"
+                className="p-1.5 text-slate-400 hover:text-[#1b4965] hover:bg-white rounded-lg transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
             </div>
 
-            <div className="p-6 overflow-y-auto space-y-5">
-              <div className="flex items-center gap-4 text-xs text-slate-500 pb-4 border-b border-slate-100">
-                <span className="flex items-center gap-1 font-semibold text-slate-800">
-                  <User className="h-3.5 w-3.5 text-slate-400" />
+            <div className="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
+              <div className="flex items-center gap-4 text-xs text-slate-400 pb-3 border-b border-[#cae9ff]/50">
+                <span className="flex items-center gap-1">
+                  <User className="h-3.5 w-3.5 text-[#5fa8d3]" />
                   {activeArticle.author.name} ({activeArticle.author.role})
                 </span>
                 <span className="flex items-center gap-1">
-                  <Calendar className="h-3.5 w-3.5 text-slate-400" />
+                  <Calendar className="h-3.5 w-3.5" />
                   {activeArticle.published_at}
                 </span>
-                <span className="flex items-center gap-1">
-                  <Clock className="h-3.5 w-3.5 text-slate-400" />
+                <span className="flex items-center gap-1 font-mono">
+                  <Clock className="h-3.5 w-3.5" />
                   {activeArticle.read_time}
                 </span>
               </div>
 
-              <div className="prose text-sm text-slate-700 leading-relaxed space-y-4">
-                <p className="font-medium text-slate-900">
-                  {activeArticle.excerpt}
-                </p>
-                <p>
-                  In modern software engineering, evaluating technical trade-offs early in the development lifecycle prevents costly rewrites and operational bottlenecks. Whether architecting distributed microservices, implementing RAG pipelines, or scaling design tokens, pragmatic decisions rooted in business outcomes outperform trend-chasing.
-                </p>
-                <p>
-                  Key considerations explored by our team include deterministic evaluation frameworks, latency benchmarks, edge caching strategies, and total cost of ownership over 24-month horizon.
-                </p>
+              <div className="p-4 bg-[#cae9ff]/20 border-l-4 border-[#5fa8d3] rounded-r-xl italic text-slate-700">
+                &quot;{activeArticle.excerpt}&quot;
               </div>
 
-              <div className="pt-4 border-t border-slate-100 flex flex-wrap gap-2">
+              <p>
+                In production environments across The NextTechGen Foundation, we constantly balance developer velocity with reliability, auditability, and edge latency constraints.
+              </p>
+              <p>
+                Whether designing high-volume event ingestion pipelines or building sub-second MQTT brokers for remote field rovers, deterministic engineering standards ensure that systems remain maintainable over decades rather than months.
+              </p>
+
+              <div className="pt-2 flex flex-wrap gap-1.5">
                 {activeArticle.tags.map((t, idx) => (
                   <span
                     key={idx}
-                    className="text-xs font-semibold bg-slate-100 text-slate-700 px-2.5 py-1 rounded-md"
+                    className="text-[11px] font-semibold bg-[#cae9ff]/40 text-[#1b4965] border border-[#bee9e8] px-2.5 py-0.5 rounded-full"
                   >
                     #{t}
                   </span>
@@ -106,10 +105,10 @@ export function InsightsSection() {
               </div>
             </div>
 
-            <div className="p-4 bg-slate-50 border-t border-slate-200 flex justify-end">
+            <div className="p-4 bg-slate-50 border-t border-[#cae9ff] flex items-center justify-end">
               <button
                 onClick={() => setActiveArticle(null)}
-                className="px-4 py-2 bg-blue-600 hover:bg-blue-700 text-white text-xs font-semibold rounded-xl transition-colors shadow-xs"
+                className="px-5 py-2 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors cursor-pointer"
               >
                 Close Article
               </button>
@@ -120,4 +119,3 @@ export function InsightsSection() {
     </>
   );
 }
-
