@@ -77,7 +77,7 @@ export function Header({
   const isWorkActive = pathname === "/projects";
   const isCaseStudiesActive = pathname === "/case-studies";
   const isHowItWorksActive = pathname === "/how-it-works";
-  const isAboutActive = pathname === "/about";
+  const isAboutActive = pathname === "/" || pathname === "/about";
   const isContactActive = pathname === "/contact";
 
   return (
@@ -103,9 +103,9 @@ export function Header({
 
             {/* 2. Desktop Navigation Links */}
             <nav className="hidden lg:flex items-center gap-6 xl:gap-8">
-              {/* About */}
+              {/* About (Company Landing) */}
               <Link
-                href="/about"
+                href="/"
                 className={`text-sm font-semibold transition-colors ${
                   isAboutActive
                     ? "text-[#1b4965] font-bold"

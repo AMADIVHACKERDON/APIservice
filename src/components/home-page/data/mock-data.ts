@@ -135,6 +135,100 @@ export interface InsightItem {
   tags: string[];
 }
 
+export interface MissionPillar {
+  id: string;
+  number: string;
+  title: string;
+  statement: string;
+  description: string;
+  iconName: string;
+}
+
+export interface FoundationIdentity {
+  name: string;
+  legalName: string;
+  tagline: string;
+  summary: string;
+  founder: {
+    name: string;
+    role: string;
+    image: string;
+    bio: string;
+    quote: string;
+  };
+  vision: {
+    title: string;
+    statement: string;
+    keyThemes: string[];
+  };
+  mission: {
+    title: string;
+    pillars: MissionPillar[];
+  };
+}
+
+export const FOUNDATION_IDENTITY: FoundationIdentity = {
+  name: "The NextTechGen Foundation",
+  legalName: "The NextTechGen Foundation",
+  tagline: "Bridging Software, Silicon & Global Technology Fields",
+  summary:
+    "An engineering foundation established to bridge the divide between software platforms and physical hardware, uniting seven core technology disciplines across seven continents.",
+  founder: {
+    name: "Victory Amadi",
+    role: "Founder & Lead Systems Architect",
+    image: "/ceo.jpeg",
+    bio: "Under the technical leadership of Victory Amadi, our foundation has established an integrated architecture where responsive web applications directly serve as the command-and-control planes for real-time IoT sensors, autonomous robotics, and custom circuit boards.",
+    quote:
+      "We are taking the best of modern web development and carrying it directly into the physical world of IoT and autonomous robotics.",
+  },
+  vision: {
+    title: "Vision of The NextTechGen Foundation",
+    statement:
+      "Taking every sector and business with any technology system to bridge the different fields and building every technology field around the world as a foundation for the control of global market space",
+    keyThemes: [
+      "Cross-Field Technology Integration",
+      "Foundational Control of Global Market Space",
+      "Bridging Every Sector and Business",
+      "Worldwide Systems Architecture",
+    ],
+  },
+  mission: {
+    title: "Mission of The NextTechGen Foundation",
+    pillars: [
+      {
+        id: "foundational-integration",
+        number: "01",
+        title: "Foundational Design & Field Integration",
+        statement:
+          "when fields appear to be advance we implement design and development skills for making it foundational and build the fields to integration",
+        description:
+          "Demystifying advanced technologies by applying robust design and development disciplines to make them foundational, interoperable, and fully integrated from software down to physical hardware.",
+        iconName: "Layers",
+      },
+      {
+        id: "continental-network",
+        number: "02",
+        title: "Cross-Continental Network & Global Partnerships",
+        statement:
+          "To building network with several continent and across continent with the professional expertise in building partnership and resources for the world",
+        description:
+          "Cultivating high-impact engineering bridges across seven continents (South America, Australia, Asia, Africa, Antarctica, Europe, North America) to share technical mastery, resources, and sustainable partnerships worldwide.",
+        iconName: "Globe",
+      },
+      {
+        id: "human-capacity",
+        number: "03",
+        title: "Human Capacity, Ownership & Confidence",
+        statement:
+          "To build men and women in the difference aspect of technology with ownership, capacity and confidence for any given project and career path",
+        description:
+          "Nurturing men and women with hands-on technical ownership, engineering capacity, and unshakeable career confidence to lead and build any project across any technological discipline.",
+        iconName: "Users",
+      },
+    ],
+  },
+};
+
 // ----------------------------------------------------------------------
 // CATALOG OF SERVICES (Organized cleanly under the 7 Core Fields)
 // ----------------------------------------------------------------------
