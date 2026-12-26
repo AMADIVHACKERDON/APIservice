@@ -23,16 +23,16 @@ export function FeaturedCaseStudiesSection({
     : FEATURED_CASE_STUDIES.filter((c) => c.industry === selectedIndustry);
 
   return (
-    <section id="case-studies" className="py-20 md:py-24 bg-white border-t border-[#cae9ff]">
+    <section id="case-studies" className="py-20 md:py-24 bg-white border-t border-[#e4e4e7]">
       <div className="container-custom space-y-10">
         
         {/* Section Header: Title + Lead Copy */}
         <div className="space-y-4 max-w-3xl">
-          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold">
-            <Briefcase className="h-3.5 w-3.5 text-[#1b4965]" />
+          <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#e4e4e7] text-[#171717] border border-[#d4d4d8] text-xs font-bold">
+            <Briefcase className="h-3.5 w-3.5 text-[#171717]" />
             <span>Proven Impact</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#1b4965]">
+          <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#171717]">
             Featured Case Studies
           </h2>
           <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -42,7 +42,7 @@ export function FeaturedCaseStudiesSection({
 
         {/* Tab Switcher - Placed prominently BELOW the title and description */}
         <div className="pt-1">
-          <div className="flex flex-wrap items-center gap-2 p-1.5 bg-[#cae9ff]/50 rounded-2xl border border-[#bee9e8] w-fit shadow-xs">
+          <div className="flex flex-wrap items-center gap-2 p-1.5 bg-[#e4e4e7]/50 rounded-2xl border border-[#d4d4d8] w-fit shadow-xs">
             {industries.map((ind) => {
               const isSelected = selectedIndustry === ind;
               return (
@@ -51,8 +51,8 @@ export function FeaturedCaseStudiesSection({
                   onClick={() => setSelectedIndustry(ind)}
                   className={`px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer whitespace-nowrap ${
                     isSelected
-                      ? "bg-[#1b4965] text-white shadow-sm shadow-[#1b4965]/25"
-                      : "text-[#1b4965] hover:text-[#1b4965] hover:bg-white/80"
+                      ? "bg-[#171717] text-white shadow-sm shadow-[#171717]/25"
+                      : "text-[#171717] hover:text-[#171717] hover:bg-white/80"
                   }`}
                 >
                   {ind}
@@ -77,10 +77,10 @@ export function FeaturedCaseStudiesSection({
         <div className="text-center pt-4">
           <button
             onClick={onStartSimilarProject}
-            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#1b4965] hover:text-[#5fa8d3] transition-colors cursor-pointer group"
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#171717] hover:text-[#52525b] transition-colors cursor-pointer group"
           >
             <span>Have a similar challenge? Let&apos;s build your solution</span>
-            <ArrowRight className="h-4 w-4 text-[#5fa8d3] group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="h-4 w-4 text-[#52525b] group-hover:translate-x-1 transition-transform" />
           </button>
         </div>
       </div>

@@ -165,11 +165,11 @@ export function SevenFieldsCustomerExperience({
     <section id="customer-experience" className="container-custom space-y-12">
       {/* 1. Header with Badge & Title */}
       <div className="space-y-4 max-w-3xl">
-        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono uppercase tracking-wider">
+        <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#e4e4e7] text-[#171717] border border-[#d4d4d8] text-xs font-bold font-mono uppercase tracking-wider">
           <span>✦</span>
           <span>INTERACTIVE CUSTOMER EXPERIENCE</span>
         </div>
-        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#1b4965] leading-[1.08]">
+        <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight text-[#171717] leading-[1.08]">
           Experience Each of Our 7 Technology Fields
         </h2>
         <p className="text-base sm:text-lg text-slate-600 leading-relaxed font-normal">
@@ -189,13 +189,13 @@ export function SevenFieldsCustomerExperience({
               onClick={() => setActiveFieldId(field.id)}
               className={`shrink-0 flex items-center gap-3 px-4 sm:px-5 py-3 rounded-2xl border text-xs font-bold transition-all cursor-pointer ${
                 isActive
-                  ? "bg-[#1b4965] text-white border-[#1b4965] shadow-md shadow-[#1b4965]/20"
-                  : "bg-white text-slate-600 border-[#cae9ff] hover:border-[#62b6cb] hover:bg-[#cae9ff]/20"
+                  ? "bg-[#171717] text-white border-[#171717] shadow-md shadow-[#171717]/20"
+                  : "bg-white text-slate-600 border-[#e4e4e7] hover:border-[#71717a] hover:bg-[#e4e4e7]/20"
               }`}
             >
               <span
                 className={`text-[10px] font-mono px-1.5 py-0.5 rounded-md ${
-                  isActive ? "bg-white/20 text-[#bee9e8]" : "bg-[#cae9ff]/60 text-[#1b4965]"
+                  isActive ? "bg-white/20 text-[#d4d4d8]" : "bg-[#e4e4e7]/60 text-[#171717]"
                 }`}
               >
                 {numStr}
@@ -203,7 +203,7 @@ export function SevenFieldsCustomerExperience({
               <span className="whitespace-nowrap">{field.name}</span>
               <span
                 className={`text-[10px] hidden md:inline px-2 py-0.5 rounded-full ${
-                  isActive ? "bg-[#5fa8d3]/30 text-[#bee9e8]" : "bg-[#bee9e8]/40 text-[#62b6cb]"
+                  isActive ? "bg-[#52525b]/30 text-[#d4d4d8]" : "bg-[#d4d4d8]/40 text-[#71717a]"
                 }`}
               >
                 {field.targetMarket.region}
@@ -214,9 +214,9 @@ export function SevenFieldsCustomerExperience({
       </div>
 
       {/* 3. Main Interactive Experience Card: Two-Column Layout */}
-      <div className="bg-white rounded-3xl border border-[#cae9ff] p-6 sm:p-8 lg:p-10 shadow-sm relative overflow-hidden">
+      <div className="bg-white rounded-3xl border border-[#e4e4e7] p-6 sm:p-8 lg:p-10 shadow-sm relative overflow-hidden">
         {/* Subtle background ambient wash */}
-        <div className="absolute top-0 right-0 w-96 h-96 bg-[#cae9ff]/20 rounded-full blur-3xl pointer-events-none" />
+        <div className="absolute top-0 right-0 w-96 h-96 bg-[#e4e4e7]/20 rounded-full blur-3xl pointer-events-none" />
 
         <div className="relative z-10 grid lg:grid-cols-12 gap-8 lg:gap-12 items-start">
           
@@ -224,18 +224,18 @@ export function SevenFieldsCustomerExperience({
           <div className="lg:col-span-5 space-y-6">
             <div className="space-y-3">
               <div className="flex items-center gap-2">
-                <span className="text-xs font-mono font-bold text-[#5fa8d3] bg-[#cae9ff]/60 px-2.5 py-1 rounded-full border border-[#bee9e8]">
+                <span className="text-xs font-mono font-bold text-[#52525b] bg-[#e4e4e7]/60 px-2.5 py-1 rounded-full border border-[#d4d4d8]">
                   DISCIPLINE {String(CORE_FIELDS.findIndex((f) => f.id === activeFieldId) + 1).padStart(2, "0")}
                 </span>
-                <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#bee9e8]/60 text-[#1b4965] border border-[#bee9e8]">
+                <span className="text-xs font-bold px-2.5 py-1 rounded-full bg-[#d4d4d8]/60 text-[#171717] border border-[#d4d4d8]">
                   Hub: {activeField.targetMarket.region}
                 </span>
               </div>
 
-              <h3 className="text-2xl sm:text-3xl font-black text-[#1b4965] tracking-tight leading-tight">
+              <h3 className="text-2xl sm:text-3xl font-black text-[#171717] tracking-tight leading-tight">
                 {activeField.name}
               </h3>
-              <p className="text-sm font-semibold text-[#62b6cb]">
+              <p className="text-sm font-semibold text-[#71717a]">
                 {activeField.tagline}
               </p>
             </div>
@@ -245,9 +245,9 @@ export function SevenFieldsCustomerExperience({
             </p>
 
             {/* Bridge to IoT / Physical hardware context */}
-            <div className="p-4 rounded-2xl bg-[#cae9ff]/20 border border-[#bee9e8] space-y-1">
-              <span className="text-[10px] font-mono uppercase font-bold text-[#1b4965] flex items-center gap-1.5">
-                <Zap className="h-3 w-3 text-[#5fa8d3]" />
+            <div className="p-4 rounded-2xl bg-[#e4e4e7]/20 border border-[#d4d4d8] space-y-1">
+              <span className="text-[10px] font-mono uppercase font-bold text-[#171717] flex items-center gap-1.5">
+                <Zap className="h-3 w-3 text-[#52525b]" />
                 <span>Foundational Cross-Field Integration</span>
               </span>
               <p className="text-xs text-slate-600 leading-relaxed">
@@ -257,13 +257,13 @@ export function SevenFieldsCustomerExperience({
 
             {/* Key Deliverables & Commercial Specs */}
             <div className="space-y-2 pt-2">
-              <span className="text-[11px] font-mono uppercase font-bold text-[#62b6cb] tracking-wider block">
+              <span className="text-[11px] font-mono uppercase font-bold text-[#71717a] tracking-wider block">
                 Standard Customer Deliverables
               </span>
               <div className="space-y-1.5 text-xs text-slate-700">
                 {activeField.subDisciplines[0]?.deliverables.slice(0, 3).map((item, dIdx) => (
                   <div key={dIdx} className="flex items-start gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0 mt-0.5" />
+                    <CheckCircle2 className="h-4 w-4 text-[#52525b] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </div>
                 ))}
@@ -271,21 +271,21 @@ export function SevenFieldsCustomerExperience({
             </div>
 
             {/* Direct Customer Action CTAs */}
-            <div className="flex flex-wrap gap-3 pt-4 border-t border-[#cae9ff]">
+            <div className="flex flex-wrap gap-3 pt-4 border-t border-[#e4e4e7]">
               <button
                 type="button"
                 onClick={() => onOpenProjectModal(activeField.subDisciplines[0] || null)}
-                className="px-6 py-3 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center gap-2 cursor-pointer"
+                className="px-6 py-3 bg-[#171717] hover:bg-[#0a0a0a] text-white text-xs font-bold rounded-full shadow-md shadow-[#171717]/20 transition-all flex items-center gap-2 cursor-pointer"
               >
                 <span>Start {activeField.shortTitle} Project Brief</span>
-                <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
+                <ArrowRight className="h-3.5 w-3.5 text-[#d4d4d8]" />
               </button>
               <button
                 type="button"
                 onClick={onOpenConsultationModal}
-                className="px-5 py-3 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] border border-[#bee9e8] text-xs font-bold rounded-full transition-all flex items-center gap-2 cursor-pointer"
+                className="px-5 py-3 bg-white hover:bg-[#e4e4e7]/30 text-[#171717] border border-[#d4d4d8] text-xs font-bold rounded-full transition-all flex items-center gap-2 cursor-pointer"
               >
-                <Calendar className="h-3.5 w-3.5 text-[#5fa8d3]" />
+                <Calendar className="h-3.5 w-3.5 text-[#52525b]" />
                 <span>Book Consultation</span>
               </button>
             </div>
@@ -316,7 +316,7 @@ export function SevenFieldsCustomerExperience({
                     <button
                       onClick={() => setWebPreset("saas")}
                       className={`px-3 py-1 text-[11px] font-bold rounded-lg transition-colors cursor-pointer ${
-                        webPreset === "saas" ? "bg-[#5fa8d3] text-slate-900" : "text-slate-400 hover:text-white"
+                        webPreset === "saas" ? "bg-[#52525b] text-slate-900" : "text-slate-400 hover:text-white"
                       }`}
                     >
                       B2B SaaS Portal
@@ -324,7 +324,7 @@ export function SevenFieldsCustomerExperience({
                     <button
                       onClick={() => setWebPreset("fintech")}
                       className={`px-3 py-1 text-[11px] font-bold rounded-lg transition-colors cursor-pointer ${
-                        webPreset === "fintech" ? "bg-[#5fa8d3] text-slate-900" : "text-slate-400 hover:text-white"
+                        webPreset === "fintech" ? "bg-[#52525b] text-slate-900" : "text-slate-400 hover:text-white"
                       }`}
                     >
                       Fintech Checkout
@@ -332,7 +332,7 @@ export function SevenFieldsCustomerExperience({
                     <button
                       onClick={() => setWebPreset("mobile")}
                       className={`px-3 py-1 text-[11px] font-bold rounded-lg transition-colors cursor-pointer ${
-                        webPreset === "mobile" ? "bg-[#5fa8d3] text-slate-900" : "text-slate-400 hover:text-white"
+                        webPreset === "mobile" ? "bg-[#52525b] text-slate-900" : "text-slate-400 hover:text-white"
                       }`}
                     >
                       Mobile Control Plane
@@ -558,14 +558,14 @@ export function SevenFieldsCustomerExperience({
                       <div />
                       <button
                         onClick={() => setRoverState("forward")}
-                        className="p-2 bg-slate-800 hover:bg-[#5fa8d3] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
+                        className="p-2 bg-slate-800 hover:bg-[#52525b] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
                       >
                         ▲
                       </button>
                       <div />
                       <button
                         onClick={() => setRoverState("left")}
-                        className="p-2 bg-slate-800 hover:bg-[#5fa8d3] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
+                        className="p-2 bg-slate-800 hover:bg-[#52525b] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
                       >
                         ◀
                       </button>
@@ -577,7 +577,7 @@ export function SevenFieldsCustomerExperience({
                       </button>
                       <button
                         onClick={() => setRoverState("right")}
-                        className="p-2 bg-slate-800 hover:bg-[#5fa8d3] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
+                        className="p-2 bg-slate-800 hover:bg-[#52525b] hover:text-slate-900 rounded-lg text-xs font-bold text-center cursor-pointer"
                       >
                         ▶
                       </button>

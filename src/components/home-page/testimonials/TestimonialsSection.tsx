@@ -10,11 +10,11 @@ export function TestimonialsSection() {
       <div className="container-custom space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
-            <MessageSquareQuote className="h-3.5 w-3.5 text-[#5fa8d3]" />
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#e4e4e7] text-[#171717] border border-[#d4d4d8] text-xs font-bold font-mono">
+            <MessageSquareQuote className="h-3.5 w-3.5 text-[#52525b]" />
             Client Feedback
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1b4965]">
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#171717]">
             Trusted by Leaders & Engineering Teams
           </h2>
           <p className="text-base text-slate-600 leading-relaxed">

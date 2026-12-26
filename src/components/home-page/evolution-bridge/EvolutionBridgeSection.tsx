@@ -45,7 +45,7 @@ const STAGES: EvolutionStage[] = [
     subtitle: "Software Control Plane",
     field: "Web Development",
     icon: Globe,
-    accentColor: "from-[#1b4965] to-[#5fa8d3]",
+    accentColor: "from-[#171717] to-[#52525b]",
     description:
       "Modern full-stack web applications and responsive customer portals built with Next.js 16 and React 19. This is where operators view telematics, calibrate parameters, and issue operational commands.",
     keyTechnologies: ["Next.js 16", "React 19", "WebSockets", "Tailwind CSS", "TypeScript"],
@@ -75,7 +75,7 @@ export function useDeviceTelemetry(deviceId: string) {
     subtitle: "Real-time Edge Ingestion",
     field: "IoT",
     icon: Wifi,
-    accentColor: "from-[#5fa8d3] to-[#62b6cb]",
+    accentColor: "from-[#52525b] to-[#71717a]",
     description:
       "Sub-second event pipeline routing high-frequency sensor readings, telemetry batches, and remote actuation packets across distributed broker clusters.",
     keyTechnologies: ["MQTT 5.0", "EMQX Cluster", "Kafka", "Protocol Buffers", "Go Broker"],
@@ -102,7 +102,7 @@ func HandlePacket(client mqtt.Client, msg mqtt.Message) {
     subtitle: "Hardware Cryptographic Authentication",
     field: "Cybersecurity",
     icon: ShieldCheck,
-    accentColor: "from-[#62b6cb] to-[#1b4965]",
+    accentColor: "from-[#71717a] to-[#171717]",
     description:
       "Mutual TLS handshakes and hardware-backed cryptographic certificates (ATECC608A) ensuring that every physical sensor node is cryptographically verified before touching the network.",
     keyTechnologies: ["mTLS 1.3", "X.509 Certificates", "Hardware Secure Element", "AES-256-GCM"],
@@ -131,7 +131,7 @@ int verify_device_certificate(uint8_t *cert_der, size_t cert_len) {
     subtitle: "Silicon & Embedded Sensors",
     field: "Hardware",
     icon: Cpu,
-    accentColor: "from-[#1b4965] to-[#62b6cb]",
+    accentColor: "from-[#171717] to-[#71717a]",
     description:
       "Custom 4-layer PCB circuits powered by ESP32-S3 and ARM Cortex microcontrollers, sampling precision vibration, temperature, and motion sensors in IP67 rugged field enclosures.",
     keyTechnologies: ["ESP32-S3", "FreeRTOS", "Embedded C++", "KiCad 8", "I2C / SPI"],
@@ -175,22 +175,22 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
   return (
     <section
       id="evolution-bridge"
-      className="py-20 md:py-24 bg-white text-[#1b4965] relative overflow-hidden border-y border-[#cae9ff]"
+      className="py-20 md:py-24 bg-white text-[#171717] relative overflow-hidden border-y border-[#e4e4e7]"
     >
       {/* Background ambient lighting */}
-      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#cae9ff]/30 rounded-full blur-3xl pointer-events-none" />
-      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#bee9e8]/25 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute top-0 left-1/4 w-96 h-96 bg-[#e4e4e7]/30 rounded-full blur-3xl pointer-events-none" />
+      <div className="absolute bottom-0 right-1/4 w-96 h-96 bg-[#d4d4d8]/25 rounded-full blur-3xl pointer-events-none" />
 
       <div className="container-custom relative z-10 space-y-12">
         {/* Section Header */}
         <div className="max-w-3xl space-y-4">
-          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#cae9ff] border border-[#bee9e8] text-[#1b4965] text-xs font-bold font-mono">
-            <Zap className="h-3.5 w-3.5 text-[#5fa8d3]" />
+          <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-[#e4e4e7] border border-[#d4d4d8] text-[#171717] text-xs font-bold font-mono">
+            <Zap className="h-3.5 w-3.5 text-[#52525b]" />
             <span>Strategic Technology Transition</span>
           </div>
-          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-[#1b4965] leading-tight">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight text-[#171717] leading-tight">
             How Web Development Evolves into{" "}
-            <span className="text-[#5fa8d3]">
+            <span className="text-[#52525b]">
               Connected IoT &amp; Hardware
             </span>
           </h2>
@@ -200,7 +200,7 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
         </div>
 
         {/* 4-Stage Interactive Pipeline Navigation Bar */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 p-1.5 bg-[#cae9ff]/20 rounded-3xl border border-[#cae9ff] shadow-sm">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 p-1.5 bg-[#e4e4e7]/20 rounded-3xl border border-[#e4e4e7] shadow-sm">
           {STAGES.map((stage) => {
             const Icon = stage.icon;
             const isSelected = activeStage.id === stage.id;
@@ -211,18 +211,18 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
                 onClick={() => setActiveStageId(stage.id)}
                 className={`p-4 sm:p-5 rounded-2xl text-left transition-all flex flex-col justify-between gap-3 cursor-pointer group relative overflow-hidden ${
                   isSelected
-                    ? "bg-white shadow-md shadow-[#1b4965]/10 border border-[#62b6cb]"
+                    ? "bg-white shadow-md shadow-[#171717]/10 border border-[#71717a]"
                     : "hover:bg-white/60 border border-transparent"
                 }`}
               >
                 {isSelected && (
-                  <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#1b4965] via-[#5fa8d3] to-[#62b6cb]" />
+                  <div className="absolute top-0 left-0 right-0 h-1.5 bg-gradient-to-r from-[#171717] via-[#52525b] to-[#71717a]" />
                 )}
                 <div className="flex items-center justify-between w-full">
                   <span
                     className={`text-[10px] font-mono font-bold px-2.5 py-0.5 rounded-full border ${
                       isSelected
-                        ? "bg-[#cae9ff] text-[#1b4965] border-[#bee9e8]"
+                        ? "bg-[#e4e4e7] text-[#171717] border-[#d4d4d8]"
                         : "bg-slate-100 text-slate-600 border-slate-200"
                     }`}
                   >
@@ -230,7 +230,7 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
                   </span>
                   <div
                     className={`w-8 h-8 rounded-xl flex items-center justify-center transition-transform group-hover:scale-110 ${
-                      isSelected ? "bg-[#1b4965] text-white" : "bg-[#cae9ff]/40 text-[#1b4965]"
+                      isSelected ? "bg-[#171717] text-white" : "bg-[#e4e4e7]/40 text-[#171717]"
                     }`}
                   >
                     <Icon className="h-4 w-4" />
@@ -238,10 +238,10 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
                 </div>
 
                 <div>
-                  <div className="text-xs sm:text-sm font-bold text-[#1b4965] group-hover:text-[#5fa8d3] transition-colors leading-snug">
+                  <div className="text-xs sm:text-sm font-bold text-[#171717] group-hover:text-[#52525b] transition-colors leading-snug">
                     {stage.title}
                   </div>
-                  <div className="text-[11px] text-[#62b6cb] font-medium">{stage.subtitle}</div>
+                  <div className="text-[11px] text-[#71717a] font-medium">{stage.subtitle}</div>
                 </div>
               </button>
             );
@@ -251,23 +251,23 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
         {/* Detailed Stage Exploration Card */}
         <div className="grid lg:grid-cols-12 gap-8 items-stretch">
           {/* Left: Stage Deep-Dive & Project Connection (7 cols) */}
-          <div className="lg:col-span-7 bg-white rounded-3xl border border-[#cae9ff] shadow-sm p-6 sm:p-8 flex flex-col justify-between space-y-6">
+          <div className="lg:col-span-7 bg-white rounded-3xl border border-[#e4e4e7] shadow-sm p-6 sm:p-8 flex flex-col justify-between space-y-6">
             <div className="space-y-4">
               <div className="flex items-center gap-3.5">
-                <div className="p-3.5 rounded-2xl bg-[#cae9ff]/50 text-[#1b4965] border border-[#bee9e8]">
-                  <activeStage.icon className="h-7 w-7 text-[#1b4965]" />
+                <div className="p-3.5 rounded-2xl bg-[#e4e4e7]/50 text-[#171717] border border-[#d4d4d8]">
+                  <activeStage.icon className="h-7 w-7 text-[#171717]" />
                 </div>
                 <div>
                   <div className="flex items-center gap-2">
-                    <span className="text-xs font-bold uppercase tracking-wider text-[#62b6cb]">
+                    <span className="text-xs font-bold uppercase tracking-wider text-[#71717a]">
                       Stage {activeStage.step} • {activeStage.field}
                     </span>
-                    <span className="inline-flex items-center gap-1 text-[10px] text-[#1b4965] bg-[#bee9e8]/60 px-2.5 py-0.5 rounded-full border border-[#bee9e8] font-bold">
-                      <CheckCircle2 className="h-2.5 w-2.5 text-[#62b6cb]" />
+                    <span className="inline-flex items-center gap-1 text-[10px] text-[#171717] bg-[#d4d4d8]/60 px-2.5 py-0.5 rounded-full border border-[#d4d4d8] font-bold">
+                      <CheckCircle2 className="h-2.5 w-2.5 text-[#71717a]" />
                       In Production
                     </span>
                   </div>
-                  <h3 className="text-2xl font-black text-[#1b4965] tracking-tight">
+                  <h3 className="text-2xl font-black text-[#171717] tracking-tight">
                     {activeStage.title}
                   </h3>
                 </div>
@@ -279,14 +279,14 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
 
               {/* Technologies */}
               <div className="space-y-2 pt-2">
-                <span className="text-xs font-bold uppercase tracking-wider text-[#1b4965]">
+                <span className="text-xs font-bold uppercase tracking-wider text-[#171717]">
                   Core Technologies &amp; Standards
                 </span>
                 <div className="flex flex-wrap gap-2">
                   {activeStage.keyTechnologies.map((tech) => (
                     <span
                       key={tech}
-                      className="px-3 py-1 rounded-full text-xs font-semibold bg-[#cae9ff]/40 text-[#1b4965] border border-[#bee9e8]"
+                      className="px-3 py-1 rounded-full text-xs font-semibold bg-[#e4e4e7]/40 text-[#171717] border border-[#d4d4d8]"
                     >
                       {tech}
                     </span>
@@ -296,57 +296,57 @@ export function EvolutionBridgeSection({ onSelectProject }: EvolutionBridgeSecti
             </div>
 
             {/* Connected Foundation Hosted Project Action Box */}
-            <div className="p-4 sm:p-5 rounded-2xl bg-[#cae9ff]/20 border border-[#cae9ff] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div className="p-4 sm:p-5 rounded-2xl bg-[#e4e4e7]/20 border border-[#e4e4e7] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
               <div>
-                <span className="text-[10px] uppercase font-bold tracking-wider text-[#62b6cb]">
+                <span className="text-[10px] uppercase font-bold tracking-wider text-[#71717a]">
                   Corresponding Foundation Project:
                 </span>
-                <div className="text-sm font-bold text-[#1b4965] mt-0.5">
+                <div className="text-sm font-bold text-[#171717] mt-0.5">
                   {activeStage.connectedProjectTitle}
                 </div>
               </div>
 
               <button
                 onClick={() => handleJumpToProject(activeStage.connectedProjectId)}
-                className="px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] active:bg-[#0c2331] text-white text-xs font-bold rounded-full transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm shadow-[#1b4965]/20 shrink-0"
+                className="px-6 py-2.5 bg-[#171717] hover:bg-[#0a0a0a] active:bg-[#000000] text-white text-xs font-bold rounded-full transition-colors flex items-center justify-center gap-2 cursor-pointer shadow-sm shadow-[#171717]/20 shrink-0"
               >
                 <span>Explore Project Demo</span>
-                <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
+                <ArrowRight className="h-3.5 w-3.5 text-[#d4d4d8]" />
               </button>
             </div>
           </div>
 
           {/* Right: Real-time Code & Protocol Visualizer (5 cols) */}
-          <div className="lg:col-span-5 bg-white rounded-3xl border border-[#cae9ff] shadow-sm overflow-hidden flex flex-col">
+          <div className="lg:col-span-5 bg-white rounded-3xl border border-[#e4e4e7] shadow-sm overflow-hidden flex flex-col">
             {/* Window header */}
-            <div className="px-4 py-3 bg-[#cae9ff]/30 border-b border-[#cae9ff] flex items-center justify-between">
+            <div className="px-4 py-3 bg-[#e4e4e7]/30 border-b border-[#e4e4e7] flex items-center justify-between">
               <div className="flex items-center gap-2">
                 <div className="flex gap-1.5">
                   <div className="w-2.5 h-2.5 rounded-full bg-red-400" />
                   <div className="w-2.5 h-2.5 rounded-full bg-amber-400" />
                   <div className="w-2.5 h-2.5 rounded-full bg-emerald-400" />
                 </div>
-                <span className="text-xs text-[#1b4965] font-mono ml-2 flex items-center gap-1.5 font-bold">
-                  <Terminal className="h-3.5 w-3.5 text-[#5fa8d3]" />
+                <span className="text-xs text-[#171717] font-mono ml-2 flex items-center gap-1.5 font-bold">
+                  <Terminal className="h-3.5 w-3.5 text-[#52525b]" />
                   {activeStage.codeSnippet.filename}
                 </span>
               </div>
-              <span className="text-[10px] font-mono text-[#1b4965] bg-white border border-[#cae9ff] px-2 py-0.5 rounded-full font-bold">
+              <span className="text-[10px] font-mono text-[#171717] bg-white border border-[#e4e4e7] px-2 py-0.5 rounded-full font-bold">
                 {activeStage.codeSnippet.language}
               </span>
             </div>
 
             {/* Code Content */}
-            <div className="p-5 font-mono text-xs text-[#1b4965] overflow-x-auto leading-relaxed flex-1 flex flex-col justify-center bg-[#cae9ff]/10">
+            <div className="p-5 font-mono text-xs text-[#171717] overflow-x-auto leading-relaxed flex-1 flex flex-col justify-center bg-[#e4e4e7]/10">
               <pre>
                 <code>{activeStage.codeSnippet.code}</code>
               </pre>
             </div>
 
             {/* Bottom status line */}
-            <div className="px-4 py-2.5 bg-[#cae9ff]/30 border-t border-[#cae9ff] text-[11px] text-[#1b4965] flex items-center justify-between font-mono font-medium">
+            <div className="px-4 py-2.5 bg-[#e4e4e7]/30 border-t border-[#e4e4e7] text-[11px] text-[#171717] flex items-center justify-between font-mono font-medium">
               <span className="flex items-center gap-1.5">
-                <Activity className="h-3 w-3 text-[#62b6cb] animate-pulse" />
+                <Activity className="h-3 w-3 text-[#71717a] animate-pulse" />
                 Stream Status: Active (0% Packet Loss)
               </span>
               <span>NextTechGen / v2.4</span>

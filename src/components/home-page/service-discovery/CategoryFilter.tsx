@@ -63,13 +63,13 @@ export function CategoryFilter({
             onClick={() => onSelectCategory(type)}
             className={`px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold whitespace-nowrap transition-all flex items-center gap-2 cursor-pointer ${
               isActive
-                ? "bg-[#1b4965] text-white shadow-md shadow-[#1b4965]/20"
-                : "bg-white text-[#1b4965] hover:bg-[#cae9ff]/30 border border-[#cae9ff] hover:border-[#62b6cb]"
+                ? "bg-[#171717] text-white shadow-md shadow-[#171717]/20"
+                : "bg-white text-[#171717] hover:bg-[#e4e4e7]/30 border border-[#e4e4e7] hover:border-[#71717a]"
             }`}
           >
             <Icon
               className={`h-4 w-4 ${
-                isActive ? "text-[#bee9e8]" : "text-[#5fa8d3]"
+                isActive ? "text-[#d4d4d8]" : "text-[#52525b]"
               }`}
             />
             <span>{label}</span>
@@ -77,8 +77,8 @@ export function CategoryFilter({
               <span
                 className={`text-[9px] font-mono font-bold px-1.5 py-0.5 rounded-full ${
                   isActive
-                    ? "bg-[#102d3e] text-[#bee9e8]"
-                    : "bg-[#cae9ff]/60 text-[#1b4965]"
+                    ? "bg-[#0a0a0a] text-[#d4d4d8]"
+                    : "bg-[#e4e4e7]/60 text-[#171717]"
                 }`}
               >
                 {code}
@@ -87,8 +87,8 @@ export function CategoryFilter({
             <span
               className={`text-[10px] font-bold px-2 py-0.5 rounded-full ${
                 isActive
-                  ? "bg-[#5fa8d3] text-[#1b4965]"
-                  : "bg-[#cae9ff]/40 text-[#1b4965]"
+                  ? "bg-[#52525b] text-[#171717]"
+                  : "bg-[#e4e4e7]/40 text-[#171717]"
               }`}
             >
               {count}

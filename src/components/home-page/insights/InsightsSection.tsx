@@ -10,16 +10,16 @@ export function InsightsSection() {
 
   return (
     <>
-      <section id="insights" className="py-20 md:py-24 bg-[#cae9ff]/15 border-t border-[#cae9ff]">
+      <section id="insights" className="py-20 md:py-24 bg-[#e4e4e7]/15 border-t border-[#e4e4e7]">
         <div className="container-custom space-y-12">
           {/* Section Header */}
           <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
             <div className="space-y-4 max-w-2xl">
-              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
-                <BookOpen className="h-3.5 w-3.5 text-[#5fa8d3]" />
+              <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#e4e4e7] text-[#171717] border border-[#d4d4d8] text-xs font-bold font-mono">
+                <BookOpen className="h-3.5 w-3.5 text-[#52525b]" />
                 <span>Knowledge Base &amp; Insights</span>
               </div>
-              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-[#1b4965]">
+              <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-[#171717]">
                 Engineering Insights &amp; Architecture Guides
               </h2>
               <p className="text-base text-slate-600">
@@ -45,31 +45,31 @@ export function InsightsSection() {
       {activeArticle && (
         <div className="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto">
           <div
-            className="fixed inset-0 bg-[#1b4965]/60 backdrop-blur-xs transition-opacity"
+            className="fixed inset-0 bg-[#171717]/60 backdrop-blur-xs transition-opacity"
             onClick={() => setActiveArticle(null)}
           />
-          <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 max-h-[88vh] flex flex-col">
-            <div className="p-6 bg-[#cae9ff]/20 border-b border-[#cae9ff] flex items-start justify-between">
+          <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#e4e4e7] overflow-hidden z-10 max-h-[88vh] flex flex-col">
+            <div className="p-6 bg-[#e4e4e7]/20 border-b border-[#e4e4e7] flex items-start justify-between">
               <div>
-                <span className="text-[11px] font-bold uppercase tracking-wider text-[#62b6cb]">
+                <span className="text-[11px] font-bold uppercase tracking-wider text-[#71717a]">
                   {activeArticle.category}
                 </span>
-                <h3 className="text-xl font-bold tracking-tight text-[#1b4965] mt-1">
+                <h3 className="text-xl font-bold tracking-tight text-[#171717] mt-1">
                   {activeArticle.title}
                 </h3>
               </div>
               <button
                 onClick={() => setActiveArticle(null)}
-                className="p-1.5 text-slate-400 hover:text-[#1b4965] hover:bg-white rounded-lg transition-colors cursor-pointer"
+                className="p-1.5 text-slate-400 hover:text-[#171717] hover:bg-white rounded-lg transition-colors cursor-pointer"
               >
                 <X className="h-5 w-5" />
               </button>
             </div>
 
             <div className="p-6 overflow-y-auto space-y-4 text-xs sm:text-sm text-slate-600 leading-relaxed">
-              <div className="flex items-center gap-4 text-xs text-slate-400 pb-3 border-b border-[#cae9ff]/50">
+              <div className="flex items-center gap-4 text-xs text-slate-400 pb-3 border-b border-[#e4e4e7]/50">
                 <span className="flex items-center gap-1">
-                  <User className="h-3.5 w-3.5 text-[#5fa8d3]" />
+                  <User className="h-3.5 w-3.5 text-[#52525b]" />
                   {activeArticle.author.name} ({activeArticle.author.role})
                 </span>
                 <span className="flex items-center gap-1">
@@ -82,7 +82,7 @@ export function InsightsSection() {
                 </span>
               </div>
 
-              <div className="p-4 bg-[#cae9ff]/20 border-l-4 border-[#5fa8d3] rounded-r-xl italic text-slate-700">
+              <div className="p-4 bg-[#e4e4e7]/20 border-l-4 border-[#52525b] rounded-r-xl italic text-slate-700">
                 &quot;{activeArticle.excerpt}&quot;
               </div>
 
@@ -97,7 +97,7 @@ export function InsightsSection() {
                 {activeArticle.tags.map((t, idx) => (
                   <span
                     key={idx}
-                    className="text-[11px] font-semibold bg-[#cae9ff]/40 text-[#1b4965] border border-[#bee9e8] px-2.5 py-0.5 rounded-full"
+                    className="text-[11px] font-semibold bg-[#e4e4e7]/40 text-[#171717] border border-[#d4d4d8] px-2.5 py-0.5 rounded-full"
                   >
                     #{t}
                   </span>
@@ -105,10 +105,10 @@ export function InsightsSection() {
               </div>
             </div>
 
-            <div className="p-4 bg-slate-50 border-t border-[#cae9ff] flex items-center justify-end">
+            <div className="p-4 bg-slate-50 border-t border-[#e4e4e7] flex items-center justify-end">
               <button
                 onClick={() => setActiveArticle(null)}
-                className="px-5 py-2 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs font-bold rounded-full transition-colors cursor-pointer"
+                className="px-5 py-2 bg-[#171717] hover:bg-[#0a0a0a] text-white text-xs font-bold rounded-full transition-colors cursor-pointer"
               >
                 Close Article
               </button>

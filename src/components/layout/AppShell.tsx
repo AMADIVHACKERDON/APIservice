@@ -23,7 +23,7 @@ function ShellInner({ children }: { children: React.ReactNode }) {
   } = useModals();
 
   return (
-    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#1b4965] selection:text-white">
+    <div className="min-h-screen flex flex-col bg-slate-50 text-slate-900 selection:bg-[#171717] selection:text-white">
       {/* Global Navigation Header */}
       <Header
         onOpenProjectModal={() => openProjectModal(null)}

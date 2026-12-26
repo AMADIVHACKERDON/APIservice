@@ -29,7 +29,7 @@ export default function HomePage() {
   const previewProjects = ACTIVE_PROJECTS.slice(0, 3);
 
   return (
-    <div className="space-y-16 md:space-y-24 bg-white text-[#1b4965]">
+    <div className="space-y-16 md:space-y-24 bg-white text-[#171717]">
       {/* 1. About Company Foundation Hero */}
       <HeroSection
         onOpenProjectModal={() => openProjectModal(null)}
@@ -51,18 +51,18 @@ export default function HomePage() {
 
       {/* 4. Strategic Engineering Bridge: Web Platforms -> IoT & Hardware Silicon */}
       <section className="container-custom">
-        <div className="p-8 sm:p-12 rounded-3xl bg-white text-[#1b4965] border border-[#cae9ff] shadow-sm relative overflow-hidden">
+        <div className="p-8 sm:p-12 rounded-3xl bg-white text-[#171717] border border-[#e4e4e7] shadow-sm relative overflow-hidden">
           {/* Ambient background glows */}
-          <div className="absolute top-0 right-0 w-80 h-80 bg-[#cae9ff]/30 rounded-full blur-3xl pointer-events-none" />
-          <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#bee9e8]/30 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute top-0 right-0 w-80 h-80 bg-[#e4e4e7]/30 rounded-full blur-3xl pointer-events-none" />
+          <div className="absolute bottom-0 left-0 w-80 h-80 bg-[#d4d4d8]/30 rounded-full blur-3xl pointer-events-none" />
 
           <div className="relative z-10 grid lg:grid-cols-12 gap-8 items-center">
             <div className="lg:col-span-8 space-y-4">
-              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#cae9ff] border border-[#bee9e8] text-[#1b4965] text-xs font-bold">
+              <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#e4e4e7] border border-[#d4d4d8] text-[#171717] text-xs font-bold">
                 <Zap className="h-3.5 w-3.5 text-[#5fa8d3]" />
                 <span>Strategic Engineering Transition</span>
               </div>
-              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-[#1b4965] leading-tight">
+              <h2 className="text-2xl sm:text-3xl md:text-4xl font-black tracking-tight text-[#171717] leading-tight">
                 From Web Platforms to Connected IoT &amp; Hardware
               </h2>
               <p className="text-sm sm:text-base text-slate-600 leading-relaxed max-w-2xl font-normal">
@@ -72,14 +72,14 @@ export default function HomePage() {
               <div className="flex flex-wrap gap-3.5 pt-2">
                 <Link
                   href="/evolution"
-                  className="px-6 py-3 bg-[#1b4965] hover:bg-[#102d3e] active:bg-[#0c2331] text-white text-xs font-bold rounded-full transition-colors flex items-center gap-2 shadow-sm shadow-[#1b4965]/20"
+                  className="px-6 py-3 bg-[#171717] hover:bg-[#0a0a0a] active:bg-[#000000] text-white text-xs font-bold rounded-full transition-colors flex items-center gap-2 shadow-sm shadow-[#171717]/20"
                 >
                   <span>Experience the Web → IoT Bridge</span>
-                  <ArrowRight className="h-3.5 w-3.5 text-[#bee9e8]" />
+                  <ArrowRight className="h-3.5 w-3.5 text-[#d4d4d8]" />
                 </Link>
                 <Link
                   href="/projects"
-                  className="px-6 py-3 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] border border-[#bee9e8] text-xs font-bold rounded-full transition-colors flex items-center gap-2"
+                  className="px-6 py-3 bg-white hover:bg-[#e4e4e7]/30 text-[#171717] border border-[#d4d4d8] text-xs font-bold rounded-full transition-colors flex items-center gap-2"
                 >
                   <span>Launch Live System Demos</span>
                 </Link>
@@ -87,26 +87,26 @@ export default function HomePage() {
             </div>
 
             {/* Visual Steps Mini-Widget */}
-            <div className="lg:col-span-4 bg-[#cae9ff]/20 p-5 rounded-2xl border border-[#cae9ff] space-y-3 font-mono text-xs">
-              <div className="flex items-center justify-between text-slate-500 pb-2 border-b border-[#cae9ff]">
-                <span className="text-[10px] uppercase font-bold text-[#1b4965]">Pipeline Flow</span>
-                <span className="text-[11px] font-semibold text-[#62b6cb]">4 Stages</span>
+            <div className="lg:col-span-4 bg-[#e4e4e7]/20 p-5 rounded-2xl border border-[#e4e4e7] space-y-3 font-mono text-xs">
+              <div className="flex items-center justify-between text-slate-500 pb-2 border-b border-[#e4e4e7]">
+                <span className="text-[10px] uppercase font-bold text-[#171717]">Pipeline Flow</span>
+                <span className="text-[11px] font-semibold text-[#71717a]">4 Stages</span>
               </div>
               <div className="space-y-2.5 text-[11px]">
-                <div className="flex items-center gap-2.5 text-[#1b4965] bg-white p-2.5 rounded-xl border border-[#cae9ff]">
-                  <span className="w-5 h-5 rounded-full bg-[#cae9ff] text-[#1b4965] flex items-center justify-center text-[10px] font-bold">1</span>
+                <div className="flex items-center gap-2.5 text-[#171717] bg-white p-2.5 rounded-xl border border-[#e4e4e7]">
+                  <span className="w-5 h-5 rounded-full bg-[#e4e4e7] text-[#171717] flex items-center justify-center text-[10px] font-bold">1</span>
                   <span className="font-sans font-medium">Next.js Web SaaS Control Plane</span>
                 </div>
-                <div className="flex items-center gap-2.5 text-[#1b4965] bg-white p-2.5 rounded-xl border border-[#cae9ff]">
-                  <span className="w-5 h-5 rounded-full bg-[#bee9e8] text-[#1b4965] flex items-center justify-center text-[10px] font-bold">2</span>
+                <div className="flex items-center gap-2.5 text-[#171717] bg-white p-2.5 rounded-xl border border-[#e4e4e7]">
+                  <span className="w-5 h-5 rounded-full bg-[#d4d4d8] text-[#171717] flex items-center justify-center text-[10px] font-bold">2</span>
                   <span className="font-sans font-medium">MQTT 5.0 Telemetry Broker</span>
                 </div>
-                <div className="flex items-center gap-2.5 text-[#1b4965] bg-white p-2.5 rounded-xl border border-[#cae9ff]">
-                  <span className="w-5 h-5 rounded-full bg-[#62b6cb]/30 text-[#1b4965] flex items-center justify-center text-[10px] font-bold">3</span>
+                <div className="flex items-center gap-2.5 text-[#171717] bg-white p-2.5 rounded-xl border border-[#e4e4e7]">
+                  <span className="w-5 h-5 rounded-full bg-[#cae9ff] text-[#1b4965] flex items-center justify-center text-[10px] font-bold">3</span>
                   <span className="font-sans font-medium">mTLS Cryptographic Handshake</span>
                 </div>
-                <div className="flex items-center gap-2.5 text-[#1b4965] bg-white p-2.5 rounded-xl border border-[#cae9ff]">
-                  <span className="w-5 h-5 rounded-full bg-[#5fa8d3]/30 text-[#1b4965] flex items-center justify-center text-[10px] font-bold">4</span>
+                <div className="flex items-center gap-2.5 text-[#171717] bg-white p-2.5 rounded-xl border border-[#e4e4e7]">
+                  <span className="w-5 h-5 rounded-full bg-[#52525b]/30 text-[#171717] flex items-center justify-center text-[10px] font-bold">4</span>
                   <span className="font-sans font-medium">ESP32-S3 PCB Silicon &amp; Sensors</span>
                 </div>
               </div>
@@ -119,11 +119,11 @@ export default function HomePage() {
       <section className="container-custom space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div className="space-y-2 max-w-2xl">
-            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#bee9e8]/50 text-[#1b4965] border border-[#bee9e8] text-xs font-bold">
-              <Sparkles className="h-3.5 w-3.5 text-[#5fa8d3]" />
+            <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#d4d4d8]/50 text-[#171717] border border-[#d4d4d8] text-xs font-bold">
+              <Sparkles className="h-3.5 w-3.5 text-[#52525b]" />
               <span>Tested &amp; Hosted on Frontend</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-[#1b4965]">
+            <h2 className="text-3xl sm:text-4xl font-black tracking-tight text-[#171717]">
               Active Projects &amp; Hosted Systems
             </h2>
             <p className="text-base text-slate-600">
@@ -133,10 +133,10 @@ export default function HomePage() {
 
           <Link
             href="/projects"
-            className="self-start md:self-auto text-xs font-bold text-[#1b4965] hover:text-[#5fa8d3] flex items-center gap-1.5 group"
+            className="self-start md:self-auto text-xs font-bold text-[#171717] hover:text-[#52525b] flex items-center gap-1.5 group"
           >
             <span>Explore All {ACTIVE_PROJECTS.length} Hosted Projects</span>
-            <ArrowRight className="h-3.5 w-3.5 text-[#5fa8d3] group-hover:translate-x-1 transition-transform" />
+            <ArrowRight className="h-3.5 w-3.5 text-[#52525b] group-hover:translate-x-1 transition-transform" />
           </Link>
         </div>
 

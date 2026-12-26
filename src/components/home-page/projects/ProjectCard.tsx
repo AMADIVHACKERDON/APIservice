@@ -24,27 +24,27 @@ export function ProjectCard({
   onNavigateToTwin,
 }: ProjectCardProps) {
   return (
-    <div className="bg-white rounded-3xl border border-[#cae9ff] hover:border-[#62b6cb] shadow-xs hover:shadow-xl hover:shadow-[#1b4965]/8 transition-all duration-300 flex flex-col justify-between overflow-hidden group">
+    <div className="bg-white rounded-3xl border border-[#e4e4e7] hover:border-[#71717a] shadow-xs hover:shadow-xl hover:shadow-[#171717]/8 transition-all duration-300 flex flex-col justify-between overflow-hidden group">
       {/* Top Banner & Metadata */}
       <div className="p-6 sm:p-7 space-y-4">
         {/* Badges row */}
         <div className="flex items-center justify-between gap-2">
-          <span className="text-[11px] font-bold px-3 py-1 rounded-full border border-[#bee9e8] bg-[#cae9ff]/60 text-[#1b4965]">
+          <span className="text-[11px] font-bold px-3 py-1 rounded-full border border-[#d4d4d8] bg-[#e4e4e7]/60 text-[#171717]">
             {project.fieldCategory}
           </span>
 
-          <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold px-2.5 py-0.5 rounded-full bg-[#bee9e8]/50 text-[#1b4965] border border-[#bee9e8]">
-            <span className="w-1.5 h-1.5 rounded-full bg-[#62b6cb] animate-pulse" />
+          <span className="inline-flex items-center gap-1.5 text-[10px] font-mono font-semibold px-2.5 py-0.5 rounded-full bg-[#d4d4d8]/50 text-[#171717] border border-[#d4d4d8]">
+            <span className="w-1.5 h-1.5 rounded-full bg-[#5fa8d3] animate-pulse" />
             <span>{project.status}</span>
           </span>
         </div>
 
         {/* Project Title & Subtitle */}
         <div className="space-y-1.5">
-          <h3 className="text-xl font-bold text-[#1b4965] group-hover:text-[#5fa8d3] transition-colors leading-snug">
+          <h3 className="text-xl font-bold text-[#171717] group-hover:text-[#52525b] transition-colors leading-snug">
             {project.title}
           </h3>
-          <p className="text-xs font-semibold text-[#62b6cb]">{project.tagline}</p>
+          <p className="text-xs font-semibold text-[#71717a]">{project.tagline}</p>
         </div>
 
         {/* Summary Description */}
@@ -57,12 +57,12 @@ export function ProjectCard({
           {project.metrics.slice(0, 2).map((m, idx) => (
             <div
               key={idx}
-              className="p-2.5 rounded-xl bg-[#cae9ff]/25 border border-[#cae9ff] space-y-0.5"
+              className="p-2.5 rounded-xl bg-[#e4e4e7]/25 border border-[#e4e4e7] space-y-0.5"
             >
               <div className="text-[10px] font-mono text-slate-500 uppercase tracking-wider">
                 {m.label}
               </div>
-              <div className="text-sm font-extrabold text-[#1b4965] font-mono">
+              <div className="text-sm font-extrabold text-[#171717] font-mono">
                 {m.value}
               </div>
             </div>
@@ -74,7 +74,7 @@ export function ProjectCard({
           {project.techStack.slice(0, 4).map((tech, idx) => (
             <span
               key={idx}
-              className="text-[10px] font-semibold bg-[#cae9ff]/40 text-[#1b4965] border border-[#bee9e8]/80 px-2.5 py-0.5 rounded-lg"
+              className="text-[10px] font-semibold bg-[#e4e4e7]/40 text-[#171717] border border-[#d4d4d8]/80 px-2.5 py-0.5 rounded-lg"
             >
               {tech}
             </span>
@@ -91,11 +91,11 @@ export function ProjectCard({
       <div className="px-6 pb-6 pt-2 space-y-3">
         {/* Connected Twin / Evolution Bridge Link */}
         {project.connectedTwin && (
-          <div className="p-2.5 rounded-xl bg-[#cae9ff]/30 border border-[#cae9ff] text-xs flex items-center justify-between gap-2">
+          <div className="p-2.5 rounded-xl bg-[#e4e4e7]/30 border border-[#e4e4e7] text-xs flex items-center justify-between gap-2">
             <div className="flex items-center gap-1.5 min-w-0">
-              <Link2 className="h-3.5 w-3.5 text-[#5fa8d3] shrink-0" />
+              <Link2 className="h-3.5 w-3.5 text-[#52525b] shrink-0" />
               <span className="text-[11px] text-slate-700 truncate">
-                Connects to: <strong className="text-[#1b4965] font-semibold">{project.connectedTwin.projectTitle}</strong>
+                Connects to: <strong className="text-[#171717] font-semibold">{project.connectedTwin.projectTitle}</strong>
               </span>
             </div>
             {onNavigateToTwin && (
@@ -104,22 +104,22 @@ export function ProjectCard({
                   e.stopPropagation();
                   onNavigateToTwin(project.connectedTwin!.projectId);
                 }}
-                className="text-[11px] font-bold text-[#1b4965] hover:text-[#5fa8d3] hover:underline shrink-0 cursor-pointer flex items-center gap-0.5"
+                className="text-[11px] font-bold text-[#171717] hover:text-[#52525b] hover:underline shrink-0 cursor-pointer flex items-center gap-0.5"
               >
                 <span>Jump</span>
-                <ArrowRight className="h-2.5 w-2.5 text-[#5fa8d3]" />
+                <ArrowRight className="h-2.5 w-2.5 text-[#52525b]" />
               </button>
             )}
           </div>
         )}
 
         {/* Action Buttons */}
-        <div className="flex items-center gap-2 pt-2 border-t border-[#cae9ff]/70">
+        <div className="flex items-center gap-2 pt-2 border-t border-[#e4e4e7]/70">
           <button
             onClick={() => onOpenDetails(project)}
-            className="flex-1 py-3 px-4 bg-[#1b4965] hover:bg-[#102d3e] active:bg-[#0c2331] text-white text-xs font-bold rounded-full transition-all flex items-center justify-center gap-2 cursor-pointer shadow-sm shadow-[#1b4965]/20"
+            className="flex-1 py-3 px-4 bg-[#171717] hover:bg-[#0a0a0a] active:bg-[#000000] text-white text-xs font-bold rounded-full transition-all flex items-center justify-center gap-2 cursor-pointer shadow-sm shadow-[#171717]/20"
           >
-            <Play className="h-3 w-3 fill-current text-[#bee9e8]" />
+            <Play className="h-3 w-3 fill-current text-[#d4d4d8]" />
             <span>Launch Interactive Demo</span>
           </button>
 
@@ -128,7 +128,7 @@ export function ProjectCard({
               href={project.githubUrl}
               target="_blank"
               rel="noreferrer"
-              className="p-3 rounded-full border border-[#bee9e8] text-[#1b4965] hover:text-[#5fa8d3] hover:bg-[#cae9ff]/30 transition-colors shadow-2xs"
+              className="p-3 rounded-full border border-[#d4d4d8] text-[#171717] hover:text-[#52525b] hover:bg-[#e4e4e7]/30 transition-colors shadow-2xs"
               title="View Repository"
             >
               <svg className="h-4 w-4 fill-current" viewBox="0 0 24 24">

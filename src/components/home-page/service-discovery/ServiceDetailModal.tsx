@@ -27,25 +27,25 @@ export function ServiceDetailModal({
       />
 
       {/* Modal Dialog */}
-      <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#cae9ff] overflow-hidden z-10 max-h-[90vh] flex flex-col">
+      <div className="relative w-full max-w-2xl bg-white rounded-3xl shadow-2xl border border-[#e4e4e7] overflow-hidden z-10 max-h-[90vh] flex flex-col">
         {/* Header */}
-        <div className="p-6 bg-[#cae9ff]/30 border-b border-[#cae9ff] text-[#1b4965] flex items-start justify-between">
+        <div className="p-6 bg-[#e4e4e7]/30 border-b border-[#e4e4e7] text-[#171717] flex items-start justify-between">
           <div className="flex items-center gap-4">
-            <div className="h-12 w-12 rounded-2xl bg-[#1b4965] text-[#bee9e8] flex items-center justify-center shadow-sm">
+            <div className="h-12 w-12 rounded-2xl bg-[#171717] text-[#d4d4d8] flex items-center justify-center shadow-sm">
               <IconHelper name={service.iconName} className="h-6 w-6" />
             </div>
             <div>
-              <span className="text-[11px] font-bold uppercase tracking-wider text-[#62b6cb] font-mono">
+              <span className="text-[11px] font-bold uppercase tracking-wider text-[#71717a] font-mono">
                 {service.category} Discipline
               </span>
-              <h3 className="text-xl font-black tracking-tight text-[#1b4965]">
+              <h3 className="text-xl font-black tracking-tight text-[#171717]">
                 {service.title}
               </h3>
             </div>
           </div>
           <button
             onClick={onClose}
-            className="p-1.5 text-slate-400 hover:text-[#1b4965] hover:bg-[#cae9ff]/50 rounded-full transition-colors cursor-pointer"
+            className="p-1.5 text-slate-400 hover:text-[#171717] hover:bg-[#e4e4e7]/50 rounded-full transition-colors cursor-pointer"
             aria-label="Close dialog"
           >
             <X className="h-5 w-5" />
@@ -56,7 +56,7 @@ export function ServiceDetailModal({
         <div className="p-6 overflow-y-auto space-y-6">
           {/* Overview */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#62b6cb] mb-2 font-mono">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#71717a] mb-2 font-mono">
               Overview & Capabilities
             </h4>
             <p className="text-sm text-slate-700 leading-relaxed">
@@ -79,17 +79,17 @@ export function ServiceDetailModal({
 
           {/* Deliverables Grid */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1b4965] mb-3 flex items-center gap-1.5 font-mono">
-              <Layers className="h-4 w-4 text-[#5fa8d3]" />
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#171717] mb-3 flex items-center gap-1.5 font-mono">
+              <Layers className="h-4 w-4 text-[#52525b]" />
               What This Service Includes
             </h4>
             <div className="grid sm:grid-cols-2 gap-2.5">
               {service.deliverables.map((item, idx) => (
                 <div
                   key={idx}
-                  className="flex items-start gap-2.5 p-3 rounded-2xl bg-[#cae9ff]/20 border border-[#cae9ff] text-xs text-[#1b4965] font-medium"
+                  className="flex items-start gap-2.5 p-3 rounded-2xl bg-[#e4e4e7]/20 border border-[#e4e4e7] text-xs text-[#171717] font-medium"
                 >
-                  <CheckCircle2 className="h-4 w-4 text-[#5fa8d3] shrink-0 mt-0.5" />
+                  <CheckCircle2 className="h-4 w-4 text-[#52525b] shrink-0 mt-0.5" />
                   <span>{item}</span>
                 </div>
               ))}
@@ -98,7 +98,7 @@ export function ServiceDetailModal({
 
           {/* Use Cases */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#62b6cb] mb-2.5 font-mono">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#71717a] mb-2.5 font-mono">
               Common Use Cases
             </h4>
             <div className="flex flex-wrap gap-2">
@@ -115,15 +115,15 @@ export function ServiceDetailModal({
 
           {/* Tech Stack */}
           <div>
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#1b4965] mb-2.5 flex items-center gap-1.5 font-mono">
-              <Wrench className="h-4 w-4 text-[#62b6cb]" />
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#171717] mb-2.5 flex items-center gap-1.5 font-mono">
+              <Wrench className="h-4 w-4 text-[#71717a]" />
               Supported Frameworks & Technologies
             </h4>
             <div className="flex flex-wrap gap-1.5">
               {service.tech_stack.map((tech, idx) => (
                 <span
                   key={idx}
-                  className="text-xs bg-[#cae9ff] text-[#1b4965] px-3 py-1 rounded-full border border-[#bee9e8] font-bold font-mono"
+                  className="text-xs bg-[#e4e4e7] text-[#171717] px-3 py-1 rounded-full border border-[#d4d4d8] font-bold font-mono"
                 >
                   {tech}
                 </span>
@@ -133,13 +133,13 @@ export function ServiceDetailModal({
         </div>
 
         {/* Footer Actions */}
-        <div className="p-4 sm:p-6 bg-[#cae9ff]/10 border-t border-[#cae9ff] flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="p-4 sm:p-6 bg-[#e4e4e7]/10 border-t border-[#e4e4e7] flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-4 text-xs text-slate-500 w-full sm:w-auto font-mono">
             <span className="flex items-center gap-1 font-medium">
-              <Clock className="h-4 w-4 text-[#5fa8d3]" />
+              <Clock className="h-4 w-4 text-[#52525b]" />
               Est. {service.turnaround_estimate}
             </span>
-            <span className="font-bold text-[#1b4965] bg-white px-3 py-1 rounded-full border border-[#cae9ff]">
+            <span className="font-bold text-[#171717] bg-white px-3 py-1 rounded-full border border-[#e4e4e7]">
               {service.starting_price_hint}
             </span>
           </div>
@@ -147,7 +147,7 @@ export function ServiceDetailModal({
           <div className="flex items-center gap-2 w-full sm:w-auto">
             <button
               onClick={onClose}
-              className="w-1/2 sm:w-auto px-5 py-2.5 bg-white hover:bg-[#cae9ff]/30 text-[#1b4965] font-bold text-xs rounded-full border border-[#cae9ff] transition-colors cursor-pointer"
+              className="w-1/2 sm:w-auto px-5 py-2.5 bg-white hover:bg-[#e4e4e7]/30 text-[#171717] font-bold text-xs rounded-full border border-[#e4e4e7] transition-colors cursor-pointer"
             >
               Close
             </button>
@@ -156,10 +156,10 @@ export function ServiceDetailModal({
                 onClose();
                 onGetStarted(service);
               }}
-              className="w-1/2 sm:w-auto px-6 py-2.5 bg-[#1b4965] hover:bg-[#102d3e] text-white font-bold text-xs rounded-full shadow-md shadow-[#1b4965]/20 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
+              className="w-1/2 sm:w-auto px-6 py-2.5 bg-[#171717] hover:bg-[#0a0a0a] text-white font-bold text-xs rounded-full shadow-md shadow-[#171717]/20 transition-all flex items-center justify-center gap-1.5 cursor-pointer"
             >
               <span>Start Project with {service.title}</span>
-              <ArrowRight className="h-4 w-4 text-[#bee9e8]" />
+              <ArrowRight className="h-4 w-4 text-[#d4d4d8]" />
             </button>
           </div>
         </div>

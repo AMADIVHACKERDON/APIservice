@@ -15,11 +15,11 @@ export function HowItWorksSection({ onOpenProjectModal }: HowItWorksSectionProps
       <div className="container-custom space-y-12">
         {/* Section Header */}
         <div className="text-center max-w-2xl mx-auto space-y-3">
-          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#cae9ff] text-[#1b4965] border border-[#bee9e8] text-xs font-bold font-mono">
-            <Workflow className="h-3.5 w-3.5 text-[#5fa8d3]" />
+          <div className="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-[#e4e4e7] text-[#171717] border border-[#d4d4d8] text-xs font-bold font-mono">
+            <Workflow className="h-3.5 w-3.5 text-[#52525b]" />
             Clear Engagement Journey
           </div>
-          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#1b4965]">
+          <h2 className="text-3xl sm:text-4xl font-extrabold tracking-tight text-[#171717]">
             How It Works
           </h2>
           <p className="text-base text-slate-600 leading-relaxed">
@@ -46,10 +46,10 @@ export function HowItWorksSection({ onOpenProjectModal }: HowItWorksSectionProps
         <div className="text-center pt-4">
           <button
             onClick={onOpenProjectModal}
-            className="inline-flex items-center gap-2 px-7 py-3 bg-[#1b4965] hover:bg-[#102d3e] text-white text-xs sm:text-sm font-bold rounded-full shadow-md shadow-[#1b4965]/20 transition-all cursor-pointer"
+            className="inline-flex items-center gap-2 px-7 py-3 bg-[#171717] hover:bg-[#0a0a0a] text-white text-xs sm:text-sm font-bold rounded-full shadow-md shadow-[#171717]/20 transition-all cursor-pointer"
           >
             <span>Start Step 1: Submit Your Project Brief</span>
-            <ArrowRight className="h-4 w-4 text-[#bee9e8]" />
+            <ArrowRight className="h-4 w-4 text-[#d4d4d8]" />
           </button>
         </div>
       </div>
